@@ -1,0 +1,679 @@
+layer	matrix_file	sample_id	genotype	repository	accession	raw_files
+lung RNA	rna_lung_matrix.tsv	L1	WT	GEO	GSE356615	L1_1.fq.gz;L1_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L2	WT	GEO	GSE356615	L2_1.fq.gz;L2_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L4	WT	GEO	GSE356615	L4_1.fq.gz;L4_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L6	WT	GEO	GSE356615	L6_1.fq.gz;L6_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L7	WT	GEO	GSE356615	L7_1.fq.gz;L7_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L8	WT	GEO	GSE356615	L8_1.fq.gz;L8_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L9	WT	GEO	GSE356615	L9_1.fq.gz;L9_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L11	WT	GEO	GSE356615	L11_1.fq.gz;L11_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L12	WT	GEO	GSE356615	L12_1.fq.gz;L12_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L13	WT	GEO	GSE356615	L13_1.fq.gz;L13_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L14	WT	GEO	GSE356615	L14_1.fq.gz;L14_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L16	WT	GEO	GSE356615	L16_1.fq.gz;L16_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L17	WT	GEO	GSE356615	L17_1.fq.gz;L17_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L18	WT	GEO	GSE356615	L18_1.fq.gz;L18_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L19	WT	GEO	GSE356615	L19_1.fq.gz;L19_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L21	WT	GEO	GSE356615	L21_1.fq.gz;L21_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L22	WT	GEO	GSE356615	L22_1.fq.gz;L22_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L24	WT	GEO	GSE356615	L24_1.fq.gz;L24_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L26	WT	GEO	GSE356615	L26_1.fq.gz;L26_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L27	WT	GEO	GSE356615	L27_1.fq.gz;L27_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L28	WT	GEO	GSE356615	L28_1.fq.gz;L28_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L31	WT	GEO	GSE356615	L31_1.fq.gz;L31_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L32	WT	GEO	GSE356615	L32_1.fq.gz;L32_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L34	WT	GEO	GSE356615	L34_1.fq.gz;L34_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L35	WT	GEO	GSE356615	L35_1.fq.gz;L35_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L36	WT	GEO	GSE356615	L36_1.fq.gz;L36_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L38	WT	GEO	GSE356615	L38_1.fq.gz;L38_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L39	WT	GEO	GSE356615	L39_1.fq.gz;L39_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L40	WT	GEO	GSE356615	L40_1.fq.gz;L40_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L41	WT	GEO	GSE356615	L41_1.fq.gz;L41_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L44	WT	GEO	GSE356615	L44_1.fq.gz;L44_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L45	WT	GEO	GSE356615	L45_1.fq.gz;L45_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L46	WT	GEO	GSE356615	L46_1.fq.gz;L46_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L47	WT	GEO	GSE356615	L47_1.fq.gz;L47_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L48	WT	GEO	GSE356615	L48_1.fq.gz;L48_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L50	WT	GEO	GSE356615	L50_1.fq.gz;L50_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L51	WT	GEO	GSE356615	L51_1.fq.gz;L51_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L53	WT	GEO	GSE356615	L53_1.fq.gz;L53_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L54	WT	GEO	GSE356615	L54_1.fq.gz;L54_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L56	WT	GEO	GSE356615	L56_1.fq.gz;L56_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L57	WT	GEO	GSE356615	L57_1.fq.gz;L57_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L58	WT	GEO	GSE356615	L58_1.fq.gz;L58_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L59	WT	GEO	GSE356615	L59_1.fq.gz;L59_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L60	WT	GEO	GSE356615	L60_1.fq.gz;L60_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L61	WT	GEO	GSE356615	L61_1.fq.gz;L61_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L62	WT	GEO	GSE356615	L62_1.fq.gz;L62_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L63	WT	GEO	GSE356615	L63_1.fq.gz;L63_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L64	WT	GEO	GSE356615	L64_1.fq.gz;L64_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L66	WT	GEO	GSE356615	L66_1.fq.gz;L66_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L68	WT	GEO	GSE356615	L68_1.fq.gz;L68_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	L69	WT	GEO	GSE356615	L69_1.fq.gz;L69_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF1	IFNAR_KO	GEO	GSE356615	LF1_1.fq.gz;LF1_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF2	IFNAR_KO	GEO	GSE356615	LF2_1.fq.gz;LF2_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF3	IFNAR_KO	GEO	GSE356615	LF3_1.fq.gz;LF3_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF4	IFNAR_KO	GEO	GSE356615	LF4_1.fq.gz;LF4_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF5	IFNAR_KO	GEO	GSE356615	LF5_1.fq.gz;LF5_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF6	IFNAR_KO	GEO	GSE356615	LF6_1.fq.gz;LF6_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF7	IFNAR_KO	GEO	GSE356615	LF7_1.fq.gz;LF7_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF8	IFNAR_KO	GEO	GSE356615	LF8_1.fq.gz;LF8_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF9	IFNAR_KO	GEO	GSE356615	LF9_1.fq.gz;LF9_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF10	IFNAR_KO	GEO	GSE356615	LF10_1.fq.gz;LF10_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF11	IFNAR_KO	GEO	GSE356615	LF11_1.fq.gz;LF11_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF12	IFNAR_KO	GEO	GSE356615	LF12_1.fq.gz;LF12_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF13	IFNAR_KO	GEO	GSE356615	LF13_1.fq.gz;LF13_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF14	IFNAR_KO	GEO	GSE356615	LF14_1.fq.gz;LF14_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF15	IFNAR_KO	GEO	GSE356615	LF15_1.fq.gz;LF15_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF16	IFNAR_KO	GEO	GSE356615	LF16_1.fq.gz;LF16_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF17	IFNAR_KO	GEO	GSE356615	LF17_1.fq.gz;LF17_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF18	IFNAR_KO	GEO	GSE356615	LF18_1.fq.gz;LF18_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF19	IFNAR_KO	GEO	GSE356615	LF19_1.fq.gz;LF19_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF20	IFNAR_KO	GEO	GSE356615	LF20_1.fq.gz;LF20_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF21	IFNAR_KO	GEO	GSE356615	LF21_1.fq.gz;LF21_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF31	IFNAR_KO	GEO	GSE356615	LF31_1.fq.gz;LF31_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF32	IFNAR_KO	GEO	GSE356615	LF32_1.fq.gz;LF32_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF33	IFNAR_KO	GEO	GSE356615	LF33_1.fq.gz;LF33_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF34	IFNAR_KO	GEO	GSE356615	LF34_1.fq.gz;LF34_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF35	IFNAR_KO	GEO	GSE356615	LF35_1.fq.gz;LF35_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF36	IFNAR_KO	GEO	GSE356615	LF36_1.fq.gz;LF36_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF37	IFNAR_KO	GEO	GSE356615	LF37_1.fq.gz;LF37_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF38	IFNAR_KO	GEO	GSE356615	LF38_1.fq.gz;LF38_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF39	IFNAR_KO	GEO	GSE356615	LF39_1.fq.gz;LF39_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF40	IFNAR_KO	GEO	GSE356615	LF40_1.fq.gz;LF40_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF41	IFNAR_KO	GEO	GSE356615	LF41_1.fq.gz;LF41_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF42	IFNAR_KO	GEO	GSE356615	LF42_1.fq.gz;LF42_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF43	IFNAR_KO	GEO	GSE356615	LF43_1.fq.gz;LF43_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF44	IFNAR_KO	GEO	GSE356615	LF44_1.fq.gz;LF44_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF45	IFNAR_KO	GEO	GSE356615	LF45_1.fq.gz;LF45_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF46	IFNAR_KO	GEO	GSE356615	LF46_1.fq.gz;LF46_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF47	IFNAR_KO	GEO	GSE356615	LF47_1.fq.gz;LF47_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF48	IFNAR_KO	GEO	GSE356615	LF48_1.fq.gz;LF48_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF49	IFNAR_KO	GEO	GSE356615	LF49_1.fq.gz;LF49_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF50	IFNAR_KO	GEO	GSE356615	LF50_1.fq.gz;LF50_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF51	IFNAR_KO	GEO	GSE356615	LF51_1.fq.gz;LF51_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF52	IFNAR_KO	GEO	GSE356615	LF52_1.fq.gz;LF52_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF53	IFNAR_KO	GEO	GSE356615	LF53_1.fq.gz;LF53_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF54	IFNAR_KO	GEO	GSE356615	LF54_1.fq.gz;LF54_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF55	IFNAR_KO	GEO	GSE356615	LF55_1.fq.gz;LF55_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF56	IFNAR_KO	GEO	GSE356615	LF56_1.fq.gz;LF56_2.fq.gz
+lung RNA	rna_lung_matrix.tsv	LF57	IFNAR_KO	GEO	GSE356615	LF57_1.fq.gz;LF57_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W1	WT	GEO	GSE356615	W1_1.fq.gz;W1_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W2	WT	GEO	GSE356615	W2_1.fq.gz;W2_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W4	WT	GEO	GSE356615	W4_1.fq.gz;W4_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W6	WT	GEO	GSE356615	W6_1.fq.gz;W6_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W7	WT	GEO	GSE356615	W7_1.fq.gz;W7_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W8	WT	GEO	GSE356615	W8_1.fq.gz;W8_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W9	WT	GEO	GSE356615	W9_1.fq.gz;W9_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W11	WT	GEO	GSE356615	W11_1.fq.gz;W11_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W12	WT	GEO	GSE356615	W12_1.fq.gz;W12_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W13	WT	GEO	GSE356615	W13_1.fq.gz;W13_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W14	WT	GEO	GSE356615	W14_1.fq.gz;W14_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W16	WT	GEO	GSE356615	W16_1.fq.gz;W16_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W17	WT	GEO	GSE356615	W17_1.fq.gz;W17_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W18	WT	GEO	GSE356615	W18_1.fq.gz;W18_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W19	WT	GEO	GSE356615	W19_1.fq.gz;W19_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W21	WT	GEO	GSE356615	W21_1.fq.gz;W21_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W22	WT	GEO	GSE356615	W22_1.fq.gz;W22_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W24	WT	GEO	GSE356615	W24_1.fq.gz;W24_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W26	WT	GEO	GSE356615	W26_1.fq.gz;W26_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W27	WT	GEO	GSE356615	W27_1.fq.gz;W27_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W28	WT	GEO	GSE356615	W28_1.fq.gz;W28_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W31	WT	GEO	GSE356615	W31_1.fq.gz;W31_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W32	WT	GEO	GSE356615	W32_1.fq.gz;W32_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W34	WT	GEO	GSE356615	W34_1.fq.gz;W34_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W35	WT	GEO	GSE356615	W35_1.fq.gz;W35_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W36	WT	GEO	GSE356615	W36_1.fq.gz;W36_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W38	WT	GEO	GSE356615	W38_1.fq.gz;W38_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W39	WT	GEO	GSE356615	W39_1.fq.gz;W39_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W40	WT	GEO	GSE356615	W40_1.fq.gz;W40_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W41	WT	GEO	GSE356615	W41_1.fq.gz;W41_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W44	WT	GEO	GSE356615	W44_1.fq.gz;W44_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W45	WT	GEO	GSE356615	W45_1.fq.gz;W45_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W46	WT	GEO	GSE356615	W46_1.fq.gz;W46_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W47	WT	GEO	GSE356615	W47_1.fq.gz;W47_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W48	WT	GEO	GSE356615	W48_1.fq.gz;W48_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W50	WT	GEO	GSE356615	W50_1.fq.gz;W50_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W51	WT	GEO	GSE356615	W51_1.fq.gz;W51_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W53	WT	GEO	GSE356615	W53_1.fq.gz;W53_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W54	WT	GEO	GSE356615	W54_1.fq.gz;W54_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W56	WT	GEO	GSE356615	W56_1.fq.gz;W56_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W57	WT	GEO	GSE356615	W57_1.fq.gz;W57_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W58	WT	GEO	GSE356615	W58_1.fq.gz;W58_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W59	WT	GEO	GSE356615	W59_1.fq.gz;W59_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W60	WT	GEO	GSE356615	W60_1.fq.gz;W60_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W61	WT	GEO	GSE356615	W61_1.fq.gz;W61_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W62	WT	GEO	GSE356615	W62_1.fq.gz;W62_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W63	WT	GEO	GSE356615	W63_1.fq.gz;W63_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W64	WT	GEO	GSE356615	W64_1.fq.gz;W64_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W66	WT	GEO	GSE356615	W66_1.fq.gz;W66_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W68	WT	GEO	GSE356615	W68_1.fq.gz;W68_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	W69	WT	GEO	GSE356615	W69_1.fq.gz;W69_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF1	IFNAR_KO	GEO	GSE356615	WF1_1.fq.gz;WF1_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF2	IFNAR_KO	GEO	GSE356615	WF2_1.fq.gz;WF2_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF3	IFNAR_KO	GEO	GSE356615	WF3_1.fq.gz;WF3_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF4	IFNAR_KO	GEO	GSE356615	WF4_1.fq.gz;WF4_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF5	IFNAR_KO	GEO	GSE356615	WF5_1.fq.gz;WF5_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF6	IFNAR_KO	GEO	GSE356615	WF6_1.fq.gz;WF6_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF7	IFNAR_KO	GEO	GSE356615	WF7_1.fq.gz;WF7_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF8	IFNAR_KO	GEO	GSE356615	WF8_1.fq.gz;WF8_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF9	IFNAR_KO	GEO	GSE356615	WF9_1.fq.gz;WF9_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF10	IFNAR_KO	GEO	GSE356615	WF10_1.fq.gz;WF10_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF11	IFNAR_KO	GEO	GSE356615	WF11_1.fq.gz;WF11_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF12	IFNAR_KO	GEO	GSE356615	WF12_1.fq.gz;WF12_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF13	IFNAR_KO	GEO	GSE356615	WF13_1.fq.gz;WF13_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF14	IFNAR_KO	GEO	GSE356615	WF14_1.fq.gz;WF14_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF15	IFNAR_KO	GEO	GSE356615	WF15_1.fq.gz;WF15_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF16	IFNAR_KO	GEO	GSE356615	WF16_1.fq.gz;WF16_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF17	IFNAR_KO	GEO	GSE356615	WF17_1.fq.gz;WF17_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF18	IFNAR_KO	GEO	GSE356615	WF18_1.fq.gz;WF18_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF19	IFNAR_KO	GEO	GSE356615	WF19_1.fq.gz;WF19_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF20	IFNAR_KO	GEO	GSE356615	WF20_1.fq.gz;WF20_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF21	IFNAR_KO	GEO	GSE356615	WF21_1.fq.gz;WF21_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF31	IFNAR_KO	GEO	GSE356615	WF31_1.fq.gz;WF31_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF32	IFNAR_KO	GEO	GSE356615	WF32_1.fq.gz;WF32_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF33	IFNAR_KO	GEO	GSE356615	WF33_1.fq.gz;WF33_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF34	IFNAR_KO	GEO	GSE356615	WF34_1.fq.gz;WF34_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF35	IFNAR_KO	GEO	GSE356615	WF35_1.fq.gz;WF35_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF36	IFNAR_KO	GEO	GSE356615	WF36_1.fq.gz;WF36_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF37	IFNAR_KO	GEO	GSE356615	WF37_1.fq.gz;WF37_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF38	IFNAR_KO	GEO	GSE356615	WF38_1.fq.gz;WF38_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF39	IFNAR_KO	GEO	GSE356615	WF39_1.fq.gz;WF39_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF40	IFNAR_KO	GEO	GSE356615	WF40_1.fq.gz;WF40_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF41	IFNAR_KO	GEO	GSE356615	WF41_1.fq.gz;WF41_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF42	IFNAR_KO	GEO	GSE356615	WF42_1.fq.gz;WF42_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF43	IFNAR_KO	GEO	GSE356615	WF43_1.fq.gz;WF43_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF44	IFNAR_KO	GEO	GSE356615	WF44_1.fq.gz;WF44_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF45	IFNAR_KO	GEO	GSE356615	WF45_1.fq.gz;WF45_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF46	IFNAR_KO	GEO	GSE356615	WF46_1.fq.gz;WF46_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF47	IFNAR_KO	GEO	GSE356615	WF47_1.fq.gz;WF47_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF48	IFNAR_KO	GEO	GSE356615	WF48_1.fq.gz;WF48_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF49	IFNAR_KO	GEO	GSE356615	WF49_1.fq.gz;WF49_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF50	IFNAR_KO	GEO	GSE356615	WF50_1.fq.gz;WF50_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF51	IFNAR_KO	GEO	GSE356615	WF51_1.fq.gz;WF51_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF52	IFNAR_KO	GEO	GSE356615	WF52_1.fq.gz;WF52_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF53	IFNAR_KO	GEO	GSE356615	WF53_1.fq.gz;WF53_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF54	IFNAR_KO	GEO	GSE356615	WF54_1.fq.gz;WF54_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF55	IFNAR_KO	GEO	GSE356615	WF55_1.fq.gz;WF55_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF56	IFNAR_KO	GEO	GSE356615	WF56_1.fq.gz;WF56_2.fq.gz
+blood RNA	rna_pbmc_matrix.tsv	WF57	IFNAR_KO	GEO	GSE356615	WF57_1.fq.gz;WF57_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N6	WT	GEO	GSE356615	N6_1.fq.gz;N6_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N7	WT	GEO	GSE356615	N7_1.fq.gz;N7_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N8	WT	GEO	GSE356615	N8_1.fq.gz;N8_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N9	WT	GEO	GSE356615	N9_1.fq.gz;N9_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N11	WT	GEO	GSE356615	N11_1.fq.gz;N11_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N12	WT	GEO	GSE356615	N12_1.fq.gz;N12_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N13	WT	GEO	GSE356615	N13_1.fq.gz;N13_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N14	WT	GEO	GSE356615	N14_1.fq.gz;N14_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N15	WT	GEO	GSE356615	N15_1.fq.gz;N15_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N17	WT	GEO	GSE356615	N17_1.fq.gz;N17_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N18	WT	GEO	GSE356615	N18_1.fq.gz;N18_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N19	WT	GEO	GSE356615	N19_1.fq.gz;N19_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N21	WT	GEO	GSE356615	N21_1.fq.gz;N21_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N22	WT	GEO	GSE356615	N22_1.fq.gz;N22_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N24	WT	GEO	GSE356615	N24_1.fq.gz;N24_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N26	WT	GEO	GSE356615	N26_1.fq.gz;N26_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N27	WT	GEO	GSE356615	N27_1.fq.gz;N27_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N28	WT	GEO	GSE356615	N28_1.fq.gz;N28_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N39	WT	GEO	GSE356615	N39_1.fq.gz;N39_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N41	WT	GEO	GSE356615	N41_1.fq.gz;N41_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N42	WT	GEO	GSE356615	N42_1.fq.gz;N42_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N44	WT	GEO	GSE356615	N44_1.fq.gz;N44_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N45	WT	GEO	GSE356615	N45_1.fq.gz;N45_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N46	WT	GEO	GSE356615	N46_1.fq.gz;N46_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N47	WT	GEO	GSE356615	N47_1.fq.gz;N47_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N48	WT	GEO	GSE356615	N48_1.fq.gz;N48_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N50	WT	GEO	GSE356615	N50_1.fq.gz;N50_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N51	WT	GEO	GSE356615	N51_1.fq.gz;N51_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N53	WT	GEO	GSE356615	N53_1.fq.gz;N53_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N54	WT	GEO	GSE356615	N54_1.fq.gz;N54_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N56	WT	GEO	GSE356615	N56_1.fq.gz;N56_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N57	WT	GEO	GSE356615	N57_1.fq.gz;N57_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N58	WT	GEO	GSE356615	N58_1.fq.gz;N58_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N59	WT	GEO	GSE356615	N59_1.fq.gz;N59_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N60	WT	GEO	GSE356615	N60_1.fq.gz;N60_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N61	WT	GEO	GSE356615	N61_1.fq.gz;N61_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N62	WT	GEO	GSE356615	N62_1.fq.gz;N62_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N63	WT	GEO	GSE356615	N63_1.fq.gz;N63_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N64	WT	GEO	GSE356615	N64_1.fq.gz;N64_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N66	WT	GEO	GSE356615	N66_1.fq.gz;N66_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N68	WT	GEO	GSE356615	N68_1.fq.gz;N68_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	N69	WT	GEO	GSE356615	N69_1.fq.gz;N69_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF1	IFNAR_KO	GEO	GSE356615	LNF1_1.fq.gz;LNF1_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF2	IFNAR_KO	GEO	GSE356615	LNF2_1.fq.gz;LNF2_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF3	IFNAR_KO	GEO	GSE356615	LNF3_1.fq.gz;LNF3_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF7	IFNAR_KO	GEO	GSE356615	LNF7_1.fq.gz;LNF7_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF8	IFNAR_KO	GEO	GSE356615	LNF8_1.fq.gz;LNF8_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF9	IFNAR_KO	GEO	GSE356615	LNF9_1.fq.gz;LNF9_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF10	IFNAR_KO	GEO	GSE356615	LNF10_1.fq.gz;LNF10_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF11	IFNAR_KO	GEO	GSE356615	LNF11_1.fq.gz;LNF11_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF12	IFNAR_KO	GEO	GSE356615	LNF12_1.fq.gz;LNF12_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF13	IFNAR_KO	GEO	GSE356615	LNF13_1.fq.gz;LNF13_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF14	IFNAR_KO	GEO	GSE356615	LNF14_1.fq.gz;LNF14_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF15	IFNAR_KO	GEO	GSE356615	LNF15_1.fq.gz;LNF15_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF16	IFNAR_KO	GEO	GSE356615	LNF16_1.fq.gz;LNF16_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF17	IFNAR_KO	GEO	GSE356615	LNF17_1.fq.gz;LNF17_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF18	IFNAR_KO	GEO	GSE356615	LNF18_1.fq.gz;LNF18_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF19	IFNAR_KO	GEO	GSE356615	LNF19_1.fq.gz;LNF19_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF20	IFNAR_KO	GEO	GSE356615	LNF20_1.fq.gz;LNF20_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF21	IFNAR_KO	GEO	GSE356615	LNF21_1.fq.gz;LNF21_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF31	IFNAR_KO	GEO	GSE356615	LNF31_1.fq.gz;LNF31_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF32	IFNAR_KO	GEO	GSE356615	LNF32_1.fq.gz;LNF32_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF33	IFNAR_KO	GEO	GSE356615	LNF33_1.fq.gz;LNF33_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF37	IFNAR_KO	GEO	GSE356615	LNF37_1.fq.gz;LNF37_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF38	IFNAR_KO	GEO	GSE356615	LNF38_1.fq.gz;LNF38_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF39	IFNAR_KO	GEO	GSE356615	LNF39_1.fq.gz;LNF39_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF40	IFNAR_KO	GEO	GSE356615	LNF40_1.fq.gz;LNF40_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF41	IFNAR_KO	GEO	GSE356615	LNF41_1.fq.gz;LNF41_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF42	IFNAR_KO	GEO	GSE356615	LNF42_1.fq.gz;LNF42_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF43	IFNAR_KO	GEO	GSE356615	LNF43_1.fq.gz;LNF43_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF44	IFNAR_KO	GEO	GSE356615	LNF44_1.fq.gz;LNF44_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF45	IFNAR_KO	GEO	GSE356615	LNF45_1.fq.gz;LNF45_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF46	IFNAR_KO	GEO	GSE356615	LNF46_1.fq.gz;LNF46_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF47	IFNAR_KO	GEO	GSE356615	LNF47_1.fq.gz;LNF47_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF48	IFNAR_KO	GEO	GSE356615	LNF48_1.fq.gz;LNF48_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF49	IFNAR_KO	GEO	GSE356615	LNF49_1.fq.gz;LNF49_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF50	IFNAR_KO	GEO	GSE356615	LNF50_1.fq.gz;LNF50_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF51	IFNAR_KO	GEO	GSE356615	LNF51_1.fq.gz;LNF51_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF52	IFNAR_KO	GEO	GSE356615	LNF52_1.fq.gz;LNF52_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF53	IFNAR_KO	GEO	GSE356615	LNF53_1.fq.gz;LNF53_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF54	IFNAR_KO	GEO	GSE356615	LNF54_1.fq.gz;LNF54_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF55	IFNAR_KO	GEO	GSE356615	LNF55_1.fq.gz;LNF55_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF56	IFNAR_KO	GEO	GSE356615	LNF56_1.fq.gz;LNF56_2.fq.gz
+lymph node RNA	rna_mln_matrix.tsv	LNF57	IFNAR_KO	GEO	GSE356615	LNF57_1.fq.gz;LNF57_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF1	WT	SRA	PRJNA1570149	WF1_1.fq.gz;WF1_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF2	WT	SRA	PRJNA1570149	WF2_1.fq.gz;WF2_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF4	WT	SRA	PRJNA1570149	WF4_1.fq.gz;WF4_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF6	WT	SRA	PRJNA1570149	WF6_1.fq.gz;WF6_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF7	WT	SRA	PRJNA1570149	WF7_1.fq.gz;WF7_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF8	WT	SRA	PRJNA1570149	WF8_1.fq.gz;WF8_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF9	WT	SRA	PRJNA1570149	WF9_1.fq.gz;WF9_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF11	WT	SRA	PRJNA1570149	WF11_1.fq.gz;WF11_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF12	WT	SRA	PRJNA1570149	WF12_1.fq.gz;WF12_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF13	WT	SRA	PRJNA1570149	WF13_1.fq.gz;WF13_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF14	WT	SRA	PRJNA1570149	WF14_1.fq.gz;WF14_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF16	WT	SRA	PRJNA1570149	WF16_1.fq.gz;WF16_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF17	WT	SRA	PRJNA1570149	WF17_1.fq.gz;WF17_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF18	WT	SRA	PRJNA1570149	WF18_1.fq.gz;WF18_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF19	WT	SRA	PRJNA1570149	WF19_1.fq.gz;WF19_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF21	WT	SRA	PRJNA1570149	WF21_1.fq.gz;WF21_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF22	WT	SRA	PRJNA1570149	WF22_1.fq.gz;WF22_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF24	WT	SRA	PRJNA1570149	WF24_1.fq.gz;WF24_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF26	WT	SRA	PRJNA1570149	WF26_1.fq.gz;WF26_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF27	WT	SRA	PRJNA1570149	WF27_1.fq.gz;WF27_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF28	WT	SRA	PRJNA1570149	WF28_1.fq.gz;WF28_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF31	WT	SRA	PRJNA1570149	WF31_1.fq.gz;WF31_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF32	WT	SRA	PRJNA1570149	WF32_1.fq.gz;WF32_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF34	WT	SRA	PRJNA1570149	WF34_1.fq.gz;WF34_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF35	WT	SRA	PRJNA1570149	WF35_1.fq.gz;WF35_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF36	WT	SRA	PRJNA1570149	WF36_1.fq.gz;WF36_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF38	WT	SRA	PRJNA1570149	WF38_1.fq.gz;WF38_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF39	WT	SRA	PRJNA1570149	WF39_1.fq.gz;WF39_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF40	WT	SRA	PRJNA1570149	WF40_1.fq.gz;WF40_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF41	WT	SRA	PRJNA1570149	WF41_1.fq.gz;WF41_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF44	WT	SRA	PRJNA1570149	WF44_1.fq.gz;WF44_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF45	WT	SRA	PRJNA1570149	WF45_1.fq.gz;WF45_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF46	WT	SRA	PRJNA1570149	WF46_1.fq.gz;WF46_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF47	WT	SRA	PRJNA1570149	WF47_1.fq.gz;WF47_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF48	WT	SRA	PRJNA1570149	WF48_1.fq.gz;WF48_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF50	WT	SRA	PRJNA1570149	WF50_1.fq.gz;WF50_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF51	WT	SRA	PRJNA1570149	WF51_1.fq.gz;WF51_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF53	WT	SRA	PRJNA1570149	WF53_1.fq.gz;WF53_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF54	WT	SRA	PRJNA1570149	WF54_1.fq.gz;WF54_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF56	WT	SRA	PRJNA1570149	WF56_1.fq.gz;WF56_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF57	WT	SRA	PRJNA1570149	WF57_1.fq.gz;WF57_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF58	WT	SRA	PRJNA1570149	WF58_1.fq.gz;WF58_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF59	WT	SRA	PRJNA1570149	WF59_1.fq.gz;WF59_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF60	WT	SRA	PRJNA1570149	WF60_1.fq.gz;WF60_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF61	WT	SRA	PRJNA1570149	WF61_1.fq.gz;WF61_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF62	WT	SRA	PRJNA1570149	WF62_1.fq.gz;WF62_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF63	WT	SRA	PRJNA1570149	WF63_1.fq.gz;WF63_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF64	WT	SRA	PRJNA1570149	WF64_1.fq.gz;WF64_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF66	WT	SRA	PRJNA1570149	WF66_1.fq.gz;WF66_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF68	WT	SRA	PRJNA1570149	WF68_1.fq.gz;WF68_2.fq.gz
+gut species	metagenome_species_matrix.tsv	WF69	WT	SRA	PRJNA1570149	WF69_1.fq.gz;WF69_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF1	IFNAR_KO	SRA	PRJNA1570149	RF1_1.fq.gz;RF1_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF2	IFNAR_KO	SRA	PRJNA1570149	RF2_1.fq.gz;RF2_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF3	IFNAR_KO	SRA	PRJNA1570149	RF3_1.fq.gz;RF3_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF4	IFNAR_KO	SRA	PRJNA1570149	RF4_1.fq.gz;RF4_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF5	IFNAR_KO	SRA	PRJNA1570149	RF5_1.fq.gz;RF5_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF6	IFNAR_KO	SRA	PRJNA1570149	RF6_1.fq.gz;RF6_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF7	IFNAR_KO	SRA	PRJNA1570149	RF7_1.fq.gz;RF7_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF8	IFNAR_KO	SRA	PRJNA1570149	RF8_1.fq.gz;RF8_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF9	IFNAR_KO	SRA	PRJNA1570149	RF9_1.fq.gz;RF9_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF10	IFNAR_KO	SRA	PRJNA1570149	RF10_1.fq.gz;RF10_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF11	IFNAR_KO	SRA	PRJNA1570149	RF11_1.fq.gz;RF11_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF12	IFNAR_KO	SRA	PRJNA1570149	RF12_1.fq.gz;RF12_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF13	IFNAR_KO	SRA	PRJNA1570149	RF13_1.fq.gz;RF13_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF14	IFNAR_KO	SRA	PRJNA1570149	RF14_1.fq.gz;RF14_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF15	IFNAR_KO	SRA	PRJNA1570149	RF15_1.fq.gz;RF15_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF16	IFNAR_KO	SRA	PRJNA1570149	RF16_1.fq.gz;RF16_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF17	IFNAR_KO	SRA	PRJNA1570149	RF17_1.fq.gz;RF17_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF18	IFNAR_KO	SRA	PRJNA1570149	RF18_1.fq.gz;RF18_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF19	IFNAR_KO	SRA	PRJNA1570149	RF19_1.fq.gz;RF19_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF20	IFNAR_KO	SRA	PRJNA1570149	RF20_1.fq.gz;RF20_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF21	IFNAR_KO	SRA	PRJNA1570149	RF21_1.fq.gz;RF21_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF31	IFNAR_KO	SRA	PRJNA1570149	RF31_1.fq.gz;RF31_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF32	IFNAR_KO	SRA	PRJNA1570149	RF32_1.fq.gz;RF32_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF33	IFNAR_KO	SRA	PRJNA1570149	RF33_1.fq.gz;RF33_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF34	IFNAR_KO	SRA	PRJNA1570149	RF34_1.fq.gz;RF34_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF35	IFNAR_KO	SRA	PRJNA1570149	RF35_1.fq.gz;RF35_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF36	IFNAR_KO	SRA	PRJNA1570149	RF36_1.fq.gz;RF36_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF37	IFNAR_KO	SRA	PRJNA1570149	RF37_1.fq.gz;RF37_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF38	IFNAR_KO	SRA	PRJNA1570149	RF38_1.fq.gz;RF38_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF39	IFNAR_KO	SRA	PRJNA1570149	RF39_1.fq.gz;RF39_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF40	IFNAR_KO	SRA	PRJNA1570149	RF40_1.fq.gz;RF40_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF41	IFNAR_KO	SRA	PRJNA1570149	RF41_1.fq.gz;RF41_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF42	IFNAR_KO	SRA	PRJNA1570149	RF42_1.fq.gz;RF42_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF43	IFNAR_KO	SRA	PRJNA1570149	RF43_1.fq.gz;RF43_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF44	IFNAR_KO	SRA	PRJNA1570149	RF44_1.fq.gz;RF44_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF45	IFNAR_KO	SRA	PRJNA1570149	RF45_1.fq.gz;RF45_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF46	IFNAR_KO	SRA	PRJNA1570149	RF46_1.fq.gz;RF46_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF47	IFNAR_KO	SRA	PRJNA1570149	RF47_1.fq.gz;RF47_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF48	IFNAR_KO	SRA	PRJNA1570149	RF48_1.fq.gz;RF48_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF49	IFNAR_KO	SRA	PRJNA1570149	RF49_1.fq.gz;RF49_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF50	IFNAR_KO	SRA	PRJNA1570149	RF50_1.fq.gz;RF50_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF51	IFNAR_KO	SRA	PRJNA1570149	RF51_1.fq.gz;RF51_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF52	IFNAR_KO	SRA	PRJNA1570149	RF52_1.fq.gz;RF52_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF53	IFNAR_KO	SRA	PRJNA1570149	RF53_1.fq.gz;RF53_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF54	IFNAR_KO	SRA	PRJNA1570149	RF54_1.fq.gz;RF54_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF55	IFNAR_KO	SRA	PRJNA1570149	RF55_1.fq.gz;RF55_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF56	IFNAR_KO	SRA	PRJNA1570149	RF56_1.fq.gz;RF56_2.fq.gz
+gut species	metagenome_species_matrix.tsv	RF57	IFNAR_KO	SRA	PRJNA1570149	RF57_1.fq.gz;RF57_2.fq.gz
+lung metabolome	metab_lung_matrix.tsv	L1	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L1.mzML;WT_lung_NEG_L1.mzML;WT_lung_POS_L1.mzML
+lung metabolome	metab_lung_matrix.tsv	L2	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L2.mzML;WT_lung_NEG_L2.mzML;WT_lung_POS_L2.mzML
+lung metabolome	metab_lung_matrix.tsv	L4	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L4.mzML;WT_lung_NEG_L4.mzML;WT_lung_POS_L4.mzML
+lung metabolome	metab_lung_matrix.tsv	L6	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L6.mzML;WT_lung_NEG_L6.mzML;WT_lung_POS_L6.mzML
+lung metabolome	metab_lung_matrix.tsv	L7	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L7.mzML;WT_lung_NEG_L7.mzML;WT_lung_POS_L7.mzML
+lung metabolome	metab_lung_matrix.tsv	L8	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L8.mzML;WT_lung_NEG_L8.mzML;WT_lung_POS_L8.mzML
+lung metabolome	metab_lung_matrix.tsv	L9	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L9.mzML;WT_lung_NEG_L9.mzML;WT_lung_POS_L9.mzML
+lung metabolome	metab_lung_matrix.tsv	L11	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L11.mzML;WT_lung_NEG_L11.mzML;WT_lung_POS_L11.mzML
+lung metabolome	metab_lung_matrix.tsv	L12	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L12.mzML;WT_lung_NEG_L12.mzML;WT_lung_POS_L12.mzML
+lung metabolome	metab_lung_matrix.tsv	L13	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L13.mzML;WT_lung_NEG_L13.mzML;WT_lung_POS_L13.mzML
+lung metabolome	metab_lung_matrix.tsv	L14	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L14.mzML;WT_lung_NEG_L14.mzML;WT_lung_POS_L14.mzML
+lung metabolome	metab_lung_matrix.tsv	L16	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L16.mzML;WT_lung_NEG_L16.mzML;WT_lung_POS_L16.mzML
+lung metabolome	metab_lung_matrix.tsv	L17	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L17.mzML;WT_lung_NEG_L17.mzML;WT_lung_POS_L17.mzML
+lung metabolome	metab_lung_matrix.tsv	L18	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L18.mzML;WT_lung_NEG_L18.mzML;WT_lung_POS_L18.mzML
+lung metabolome	metab_lung_matrix.tsv	L19	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L19.mzML;WT_lung_NEG_L19.mzML;WT_lung_POS_L19.mzML
+lung metabolome	metab_lung_matrix.tsv	L21	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L21.mzML;WT_lung_NEG_L21.mzML;WT_lung_POS_L21.mzML
+lung metabolome	metab_lung_matrix.tsv	L22	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L22.mzML;WT_lung_NEG_L22.mzML;WT_lung_POS_L22.mzML
+lung metabolome	metab_lung_matrix.tsv	L24	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L24.mzML;WT_lung_NEG_L24.mzML;WT_lung_POS_L24.mzML
+lung metabolome	metab_lung_matrix.tsv	L26	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L26.mzML;WT_lung_NEG_L26.mzML;WT_lung_POS_L26.mzML
+lung metabolome	metab_lung_matrix.tsv	L27	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L27.mzML;WT_lung_NEG_L27.mzML;WT_lung_POS_L27.mzML
+lung metabolome	metab_lung_matrix.tsv	L28	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L28.mzML;WT_lung_NEG_L28.mzML;WT_lung_POS_L28.mzML
+lung metabolome	metab_lung_matrix.tsv	L31	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L31.mzML;WT_lung_NEG_L31.mzML;WT_lung_POS_L31.mzML
+lung metabolome	metab_lung_matrix.tsv	L32	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L32.mzML;WT_lung_NEG_L32.mzML;WT_lung_POS_L32.mzML
+lung metabolome	metab_lung_matrix.tsv	L34	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L34.mzML;WT_lung_NEG_L34.mzML;WT_lung_POS_L34.mzML
+lung metabolome	metab_lung_matrix.tsv	L35	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L35.mzML;WT_lung_NEG_L35.mzML;WT_lung_POS_L35.mzML
+lung metabolome	metab_lung_matrix.tsv	L36	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L36.mzML;WT_lung_NEG_L36.mzML;WT_lung_POS_L36.mzML
+lung metabolome	metab_lung_matrix.tsv	L38	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L38.mzML;WT_lung_NEG_L38.mzML;WT_lung_POS_L38.mzML
+lung metabolome	metab_lung_matrix.tsv	L39	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L39.mzML;WT_lung_NEG_L39.mzML;WT_lung_POS_L39.mzML
+lung metabolome	metab_lung_matrix.tsv	L40	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L40.mzML;WT_lung_NEG_L40.mzML;WT_lung_POS_L40.mzML
+lung metabolome	metab_lung_matrix.tsv	L41	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L41.mzML;WT_lung_NEG_L41.mzML;WT_lung_POS_L41.mzML
+lung metabolome	metab_lung_matrix.tsv	L44	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L44.mzML;WT_lung_NEG_L44.mzML;WT_lung_POS_L44.mzML
+lung metabolome	metab_lung_matrix.tsv	L45	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L45.mzML;WT_lung_NEG_L45.mzML;WT_lung_POS_L45.mzML
+lung metabolome	metab_lung_matrix.tsv	L46	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L46.mzML;WT_lung_NEG_L46.mzML;WT_lung_POS_L46.mzML
+lung metabolome	metab_lung_matrix.tsv	L47	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L47.mzML;WT_lung_NEG_L47.mzML;WT_lung_POS_L47.mzML
+lung metabolome	metab_lung_matrix.tsv	L48	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L48.mzML;WT_lung_NEG_L48.mzML;WT_lung_POS_L48.mzML
+lung metabolome	metab_lung_matrix.tsv	L50	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L50.mzML;WT_lung_NEG_L50.mzML;WT_lung_POS_L50.mzML
+lung metabolome	metab_lung_matrix.tsv	L51	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L51.mzML;WT_lung_NEG_L51.mzML;WT_lung_POS_L51.mzML
+lung metabolome	metab_lung_matrix.tsv	L53	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L53.mzML;WT_lung_NEG_L53.mzML;WT_lung_POS_L53.mzML
+lung metabolome	metab_lung_matrix.tsv	L54	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L54.mzML;WT_lung_NEG_L54.mzML;WT_lung_POS_L54.mzML
+lung metabolome	metab_lung_matrix.tsv	L56	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L56.mzML;WT_lung_NEG_L56.mzML;WT_lung_POS_L56.mzML
+lung metabolome	metab_lung_matrix.tsv	L57	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L57.mzML;WT_lung_NEG_L57.mzML;WT_lung_POS_L57.mzML
+lung metabolome	metab_lung_matrix.tsv	L58	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L58.mzML;WT_lung_NEG_L58.mzML;WT_lung_POS_L58.mzML
+lung metabolome	metab_lung_matrix.tsv	L59	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L59.mzML;WT_lung_NEG_L59.mzML;WT_lung_POS_L59.mzML
+lung metabolome	metab_lung_matrix.tsv	L60	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L60.mzML;WT_lung_NEG_L60.mzML;WT_lung_POS_L60.mzML
+lung metabolome	metab_lung_matrix.tsv	L61	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L61.mzML;WT_lung_NEG_L61.mzML;WT_lung_POS_L61.mzML
+lung metabolome	metab_lung_matrix.tsv	L62	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L62.mzML;WT_lung_NEG_L62.mzML;WT_lung_POS_L62.mzML
+lung metabolome	metab_lung_matrix.tsv	L63	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L63.mzML;WT_lung_NEG_L63.mzML;WT_lung_POS_L63.mzML
+lung metabolome	metab_lung_matrix.tsv	L64	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L64.mzML;WT_lung_NEG_L64.mzML;WT_lung_POS_L64.mzML
+lung metabolome	metab_lung_matrix.tsv	L66	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L66.mzML;WT_lung_NEG_L66.mzML;WT_lung_POS_L66.mzML
+lung metabolome	metab_lung_matrix.tsv	L68	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L68.mzML;WT_lung_NEG_L68.mzML;WT_lung_POS_L68.mzML
+lung metabolome	metab_lung_matrix.tsv	L69	WT	MetaboLights	MTBLS16687	WT_lung_HILIC_L69.mzML;WT_lung_NEG_L69.mzML;WT_lung_POS_L69.mzML
+lung metabolome	metab_lung_matrix.tsv	LF1	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF1.mzML;IFNAR_KO_lung_NEG_LF1.mzML;IFNAR_KO_lung_POS_LF1.mzML
+lung metabolome	metab_lung_matrix.tsv	LF2	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF2.mzML;IFNAR_KO_lung_NEG_LF2.mzML;IFNAR_KO_lung_POS_LF2.mzML
+lung metabolome	metab_lung_matrix.tsv	LF3	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF3.mzML;IFNAR_KO_lung_NEG_LF3.mzML;IFNAR_KO_lung_POS_LF3.mzML
+lung metabolome	metab_lung_matrix.tsv	LF4	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF4.mzML;IFNAR_KO_lung_NEG_LF4.mzML;IFNAR_KO_lung_POS_LF4.mzML
+lung metabolome	metab_lung_matrix.tsv	LF5	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF5.mzML;IFNAR_KO_lung_NEG_LF5.mzML;IFNAR_KO_lung_POS_LF5.mzML
+lung metabolome	metab_lung_matrix.tsv	LF6	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF6.mzML;IFNAR_KO_lung_NEG_LF6.mzML;IFNAR_KO_lung_POS_LF6.mzML
+lung metabolome	metab_lung_matrix.tsv	LF7	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF7.mzML;IFNAR_KO_lung_NEG_LF7.mzML;IFNAR_KO_lung_POS_LF7.mzML
+lung metabolome	metab_lung_matrix.tsv	LF8	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF8.mzML;IFNAR_KO_lung_NEG_LF8.mzML;IFNAR_KO_lung_POS_LF8.mzML
+lung metabolome	metab_lung_matrix.tsv	LF9	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF9.mzML;IFNAR_KO_lung_NEG_LF9.mzML;IFNAR_KO_lung_POS_LF9.mzML
+lung metabolome	metab_lung_matrix.tsv	LF10	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF10.mzML;IFNAR_KO_lung_NEG_LF10.mzML;IFNAR_KO_lung_POS_LF10.mzML
+lung metabolome	metab_lung_matrix.tsv	LF11	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF11.mzML;IFNAR_KO_lung_NEG_LF11.mzML;IFNAR_KO_lung_POS_LF11.mzML
+lung metabolome	metab_lung_matrix.tsv	LF12	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF12.mzML;IFNAR_KO_lung_NEG_LF12.mzML;IFNAR_KO_lung_POS_LF12.mzML
+lung metabolome	metab_lung_matrix.tsv	LF13	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF13.mzML;IFNAR_KO_lung_NEG_LF13.mzML;IFNAR_KO_lung_POS_LF13.mzML
+lung metabolome	metab_lung_matrix.tsv	LF14	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF14.mzML;IFNAR_KO_lung_NEG_LF14.mzML;IFNAR_KO_lung_POS_LF14.mzML
+lung metabolome	metab_lung_matrix.tsv	LF15	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF15.mzML;IFNAR_KO_lung_NEG_LF15.mzML;IFNAR_KO_lung_POS_LF15.mzML
+lung metabolome	metab_lung_matrix.tsv	LF16	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF16.mzML;IFNAR_KO_lung_NEG_LF16.mzML;IFNAR_KO_lung_POS_LF16.mzML
+lung metabolome	metab_lung_matrix.tsv	LF17	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF17.mzML;IFNAR_KO_lung_NEG_LF17.mzML;IFNAR_KO_lung_POS_LF17.mzML
+lung metabolome	metab_lung_matrix.tsv	LF18	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF18.mzML;IFNAR_KO_lung_NEG_LF18.mzML;IFNAR_KO_lung_POS_LF18.mzML
+lung metabolome	metab_lung_matrix.tsv	LF19	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF19.mzML;IFNAR_KO_lung_NEG_LF19.mzML;IFNAR_KO_lung_POS_LF19.mzML
+lung metabolome	metab_lung_matrix.tsv	LF20	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF20.mzML;IFNAR_KO_lung_NEG_LF20.mzML;IFNAR_KO_lung_POS_LF20.mzML
+lung metabolome	metab_lung_matrix.tsv	LF21	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF21.mzML;IFNAR_KO_lung_NEG_LF21.mzML;IFNAR_KO_lung_POS_LF21.mzML
+lung metabolome	metab_lung_matrix.tsv	LF31	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF31.mzML;IFNAR_KO_lung_NEG_LF31.mzML;IFNAR_KO_lung_POS_LF31.mzML
+lung metabolome	metab_lung_matrix.tsv	LF32	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF32.mzML;IFNAR_KO_lung_NEG_LF32.mzML;IFNAR_KO_lung_POS_LF32.mzML
+lung metabolome	metab_lung_matrix.tsv	LF33	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF33.mzML;IFNAR_KO_lung_NEG_LF33.mzML;IFNAR_KO_lung_POS_LF33.mzML
+lung metabolome	metab_lung_matrix.tsv	LF34	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF34.mzML;IFNAR_KO_lung_NEG_LF34.mzML;IFNAR_KO_lung_POS_LF34.mzML
+lung metabolome	metab_lung_matrix.tsv	LF35	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF35.mzML;IFNAR_KO_lung_NEG_LF35.mzML;IFNAR_KO_lung_POS_LF35.mzML
+lung metabolome	metab_lung_matrix.tsv	LF36	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF36.mzML;IFNAR_KO_lung_NEG_LF36.mzML;IFNAR_KO_lung_POS_LF36.mzML
+lung metabolome	metab_lung_matrix.tsv	LF37	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF37.mzML;IFNAR_KO_lung_NEG_LF37.mzML;IFNAR_KO_lung_POS_LF37.mzML
+lung metabolome	metab_lung_matrix.tsv	LF38	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF38.mzML;IFNAR_KO_lung_NEG_LF38.mzML;IFNAR_KO_lung_POS_LF38.mzML
+lung metabolome	metab_lung_matrix.tsv	LF39	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF39.mzML;IFNAR_KO_lung_NEG_LF39.mzML;IFNAR_KO_lung_POS_LF39.mzML
+lung metabolome	metab_lung_matrix.tsv	LF40	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF40.mzML;IFNAR_KO_lung_NEG_LF40.mzML;IFNAR_KO_lung_POS_LF40.mzML
+lung metabolome	metab_lung_matrix.tsv	LF41	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF41.mzML;IFNAR_KO_lung_NEG_LF41.mzML;IFNAR_KO_lung_POS_LF41.mzML
+lung metabolome	metab_lung_matrix.tsv	LF42	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF42.mzML;IFNAR_KO_lung_NEG_LF42.mzML;IFNAR_KO_lung_POS_LF42.mzML
+lung metabolome	metab_lung_matrix.tsv	LF43	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF43.mzML;IFNAR_KO_lung_NEG_LF43.mzML;IFNAR_KO_lung_POS_LF43.mzML
+lung metabolome	metab_lung_matrix.tsv	LF44	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF44.mzML;IFNAR_KO_lung_NEG_LF44.mzML;IFNAR_KO_lung_POS_LF44.mzML
+lung metabolome	metab_lung_matrix.tsv	LF45	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF45.mzML;IFNAR_KO_lung_NEG_LF45.mzML;IFNAR_KO_lung_POS_LF45.mzML
+lung metabolome	metab_lung_matrix.tsv	LF46	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF46.mzML;IFNAR_KO_lung_NEG_LF46.mzML;IFNAR_KO_lung_POS_LF46.mzML
+lung metabolome	metab_lung_matrix.tsv	LF47	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF47.mzML;IFNAR_KO_lung_NEG_LF47.mzML;IFNAR_KO_lung_POS_LF47.mzML
+lung metabolome	metab_lung_matrix.tsv	LF48	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF48.mzML;IFNAR_KO_lung_NEG_LF48.mzML;IFNAR_KO_lung_POS_LF48.mzML
+lung metabolome	metab_lung_matrix.tsv	LF49	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF49.mzML;IFNAR_KO_lung_NEG_LF49.mzML;IFNAR_KO_lung_POS_LF49.mzML
+lung metabolome	metab_lung_matrix.tsv	LF50	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF50.mzML;IFNAR_KO_lung_NEG_LF50.mzML;IFNAR_KO_lung_POS_LF50.mzML
+lung metabolome	metab_lung_matrix.tsv	LF51	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF51.mzML;IFNAR_KO_lung_NEG_LF51.mzML;IFNAR_KO_lung_POS_LF51.mzML
+lung metabolome	metab_lung_matrix.tsv	LF52	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF52.mzML;IFNAR_KO_lung_NEG_LF52.mzML;IFNAR_KO_lung_POS_LF52.mzML
+lung metabolome	metab_lung_matrix.tsv	LF53	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF53.mzML;IFNAR_KO_lung_NEG_LF53.mzML;IFNAR_KO_lung_POS_LF53.mzML
+lung metabolome	metab_lung_matrix.tsv	LF54	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF54.mzML;IFNAR_KO_lung_NEG_LF54.mzML;IFNAR_KO_lung_POS_LF54.mzML
+lung metabolome	metab_lung_matrix.tsv	LF55	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF55.mzML;IFNAR_KO_lung_NEG_LF55.mzML;IFNAR_KO_lung_POS_LF55.mzML
+lung metabolome	metab_lung_matrix.tsv	LF56	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF56.mzML;IFNAR_KO_lung_NEG_LF56.mzML;IFNAR_KO_lung_POS_LF56.mzML
+lung metabolome	metab_lung_matrix.tsv	LF57	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_lung_HILIC_LF57.mzML;IFNAR_KO_lung_NEG_LF57.mzML;IFNAR_KO_lung_POS_LF57.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P1	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P1.mzML;WT_plasma_NEG_P1.mzML;WT_plasma_POS_P1.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P2	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P2.mzML;WT_plasma_NEG_P2.mzML;WT_plasma_POS_P2.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P4	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P4.mzML;WT_plasma_NEG_P4.mzML;WT_plasma_POS_P4.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P6	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P6.mzML;WT_plasma_NEG_P6.mzML;WT_plasma_POS_P6.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P7	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P7.mzML;WT_plasma_NEG_P7.mzML;WT_plasma_POS_P7.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P8	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P8.mzML;WT_plasma_NEG_P8.mzML;WT_plasma_POS_P8.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P9	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P9.mzML;WT_plasma_NEG_P9.mzML;WT_plasma_POS_P9.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P11	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P11.mzML;WT_plasma_NEG_P11.mzML;WT_plasma_POS_P11.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P12	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P12.mzML;WT_plasma_NEG_P12.mzML;WT_plasma_POS_P12.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P13	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P13.mzML;WT_plasma_NEG_P13.mzML;WT_plasma_POS_P13.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P14	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P14.mzML;WT_plasma_NEG_P14.mzML;WT_plasma_POS_P14.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P16	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P16.mzML;WT_plasma_NEG_P16.mzML;WT_plasma_POS_P16.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P17	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P17.mzML;WT_plasma_NEG_P17.mzML;WT_plasma_POS_P17.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P18	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P18.mzML;WT_plasma_NEG_P18.mzML;WT_plasma_POS_P18.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P19	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P19.mzML;WT_plasma_NEG_P19.mzML;WT_plasma_POS_P19.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P21	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P21.mzML;WT_plasma_NEG_P21.mzML;WT_plasma_POS_P21.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P22	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P22.mzML;WT_plasma_NEG_P22.mzML;WT_plasma_POS_P22.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P24	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P24.mzML;WT_plasma_NEG_P24.mzML;WT_plasma_POS_P24.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P26	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P26.mzML;WT_plasma_NEG_P26.mzML;WT_plasma_POS_P26.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P27	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P27.mzML;WT_plasma_NEG_P27.mzML;WT_plasma_POS_P27.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P28	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P28.mzML;WT_plasma_NEG_P28.mzML;WT_plasma_POS_P28.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P31	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P31.mzML;WT_plasma_NEG_P31.mzML;WT_plasma_POS_P31.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P32	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P32.mzML;WT_plasma_NEG_P32.mzML;WT_plasma_POS_P32.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P34	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P34.mzML;WT_plasma_NEG_P34.mzML;WT_plasma_POS_P34.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P35	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P35.mzML;WT_plasma_NEG_P35.mzML;WT_plasma_POS_P35.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P36	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P36.mzML;WT_plasma_NEG_P36.mzML;WT_plasma_POS_P36.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P38	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P38.mzML;WT_plasma_NEG_P38.mzML;WT_plasma_POS_P38.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P39	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P39.mzML;WT_plasma_NEG_P39.mzML;WT_plasma_POS_P39.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P40	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P40.mzML;WT_plasma_NEG_P40.mzML;WT_plasma_POS_P40.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P41	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P41.mzML;WT_plasma_NEG_P41.mzML;WT_plasma_POS_P41.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P44	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P44.mzML;WT_plasma_NEG_P44.mzML;WT_plasma_POS_P44.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P45	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P45.mzML;WT_plasma_NEG_P45.mzML;WT_plasma_POS_P45.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P46	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P46.mzML;WT_plasma_NEG_P46.mzML;WT_plasma_POS_P46.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P47	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P47.mzML;WT_plasma_NEG_P47.mzML;WT_plasma_POS_P47.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P48	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P48.mzML;WT_plasma_NEG_P48.mzML;WT_plasma_POS_P48.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P50	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P50.mzML;WT_plasma_NEG_P50.mzML;WT_plasma_POS_P50.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P51	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P51.mzML;WT_plasma_NEG_P51.mzML;WT_plasma_POS_P51.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P53	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P53.mzML;WT_plasma_NEG_P53.mzML;WT_plasma_POS_P53.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P54	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P54.mzML;WT_plasma_NEG_P54.mzML;WT_plasma_POS_P54.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P56	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P56.mzML;WT_plasma_NEG_P56.mzML;WT_plasma_POS_P56.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P57	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P57.mzML;WT_plasma_NEG_P57.mzML;WT_plasma_POS_P57.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P58	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P58.mzML;WT_plasma_NEG_P58.mzML;WT_plasma_POS_P58.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P59	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P59.mzML;WT_plasma_NEG_P59.mzML;WT_plasma_POS_P59.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P60	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P60.mzML;WT_plasma_NEG_P60.mzML;WT_plasma_POS_P60.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P61	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P61.mzML;WT_plasma_NEG_P61.mzML;WT_plasma_POS_P61.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P62	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P62.mzML;WT_plasma_NEG_P62.mzML;WT_plasma_POS_P62.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P63	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P63.mzML;WT_plasma_NEG_P63.mzML;WT_plasma_POS_P63.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P64	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P64.mzML;WT_plasma_NEG_P64.mzML;WT_plasma_POS_P64.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P66	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P66.mzML;WT_plasma_NEG_P66.mzML;WT_plasma_POS_P66.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P68	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P68.mzML;WT_plasma_NEG_P68.mzML;WT_plasma_POS_P68.mzML
+plasma metabolome	metab_plasma_matrix.tsv	P69	WT	MetaboLights	MTBLS16687	WT_plasma_HILIC_P69.mzML;WT_plasma_NEG_P69.mzML;WT_plasma_POS_P69.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF1	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF1.mzML;IFNAR_KO_plasma_NEG_PF1.mzML;IFNAR_KO_plasma_POS_PF1.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF2	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF2.mzML;IFNAR_KO_plasma_NEG_PF2.mzML;IFNAR_KO_plasma_POS_PF2.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF3	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF3.mzML;IFNAR_KO_plasma_NEG_PF3.mzML;IFNAR_KO_plasma_POS_PF3.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF4	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF4.mzML;IFNAR_KO_plasma_NEG_PF4.mzML;IFNAR_KO_plasma_POS_PF4.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF5	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF5.mzML;IFNAR_KO_plasma_NEG_PF5.mzML;IFNAR_KO_plasma_POS_PF5.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF6	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF6.mzML;IFNAR_KO_plasma_NEG_PF6.mzML;IFNAR_KO_plasma_POS_PF6.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF7	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF7.mzML;IFNAR_KO_plasma_NEG_PF7.mzML;IFNAR_KO_plasma_POS_PF7.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF8	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF8.mzML;IFNAR_KO_plasma_NEG_PF8.mzML;IFNAR_KO_plasma_POS_PF8.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF9	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF9.mzML;IFNAR_KO_plasma_NEG_PF9.mzML;IFNAR_KO_plasma_POS_PF9.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF10	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF10.mzML;IFNAR_KO_plasma_NEG_PF10.mzML;IFNAR_KO_plasma_POS_PF10.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF11	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF11.mzML;IFNAR_KO_plasma_NEG_PF11.mzML;IFNAR_KO_plasma_POS_PF11.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF12	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF12.mzML;IFNAR_KO_plasma_NEG_PF12.mzML;IFNAR_KO_plasma_POS_PF12.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF13	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF13.mzML;IFNAR_KO_plasma_NEG_PF13.mzML;IFNAR_KO_plasma_POS_PF13.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF14	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF14.mzML;IFNAR_KO_plasma_NEG_PF14.mzML;IFNAR_KO_plasma_POS_PF14.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF15	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF15.mzML;IFNAR_KO_plasma_NEG_PF15.mzML;IFNAR_KO_plasma_POS_PF15.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF16	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF16.mzML;IFNAR_KO_plasma_NEG_PF16.mzML;IFNAR_KO_plasma_POS_PF16.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF17	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF17.mzML;IFNAR_KO_plasma_NEG_PF17.mzML;IFNAR_KO_plasma_POS_PF17.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF18	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF18.mzML;IFNAR_KO_plasma_NEG_PF18.mzML;IFNAR_KO_plasma_POS_PF18.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF19	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF19.mzML;IFNAR_KO_plasma_NEG_PF19.mzML;IFNAR_KO_plasma_POS_PF19.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF20	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF20.mzML;IFNAR_KO_plasma_NEG_PF20.mzML;IFNAR_KO_plasma_POS_PF20.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF21	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF21.mzML;IFNAR_KO_plasma_NEG_PF21.mzML;IFNAR_KO_plasma_POS_PF21.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF31	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF31.mzML;IFNAR_KO_plasma_NEG_PF31.mzML;IFNAR_KO_plasma_POS_PF31.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF32	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF32.mzML;IFNAR_KO_plasma_NEG_PF32.mzML;IFNAR_KO_plasma_POS_PF32.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF33	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF33.mzML;IFNAR_KO_plasma_NEG_PF33.mzML;IFNAR_KO_plasma_POS_PF33.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF34	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF34.mzML;IFNAR_KO_plasma_NEG_PF34.mzML;IFNAR_KO_plasma_POS_PF34.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF35	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF35.mzML;IFNAR_KO_plasma_NEG_PF35.mzML;IFNAR_KO_plasma_POS_PF35.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF36	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF36.mzML;IFNAR_KO_plasma_NEG_PF36.mzML;IFNAR_KO_plasma_POS_PF36.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF37	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF37.mzML;IFNAR_KO_plasma_NEG_PF37.mzML;IFNAR_KO_plasma_POS_PF37.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF38	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF38.mzML;IFNAR_KO_plasma_NEG_PF38.mzML;IFNAR_KO_plasma_POS_PF38.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF39	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF39.mzML;IFNAR_KO_plasma_NEG_PF39.mzML;IFNAR_KO_plasma_POS_PF39.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF40	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF40.mzML;IFNAR_KO_plasma_NEG_PF40.mzML;IFNAR_KO_plasma_POS_PF40.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF41	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF41.mzML;IFNAR_KO_plasma_NEG_PF41.mzML;IFNAR_KO_plasma_POS_PF41.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF42	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF42.mzML;IFNAR_KO_plasma_NEG_PF42.mzML;IFNAR_KO_plasma_POS_PF42.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF43	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF43.mzML;IFNAR_KO_plasma_NEG_PF43.mzML;IFNAR_KO_plasma_POS_PF43.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF44	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF44.mzML;IFNAR_KO_plasma_NEG_PF44.mzML;IFNAR_KO_plasma_POS_PF44.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF45	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF45.mzML;IFNAR_KO_plasma_NEG_PF45.mzML;IFNAR_KO_plasma_POS_PF45.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF46	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF46.mzML;IFNAR_KO_plasma_NEG_PF46.mzML;IFNAR_KO_plasma_POS_PF46.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF47	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF47.mzML;IFNAR_KO_plasma_NEG_PF47.mzML;IFNAR_KO_plasma_POS_PF47.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF48	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF48.mzML;IFNAR_KO_plasma_NEG_PF48.mzML;IFNAR_KO_plasma_POS_PF48.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF49	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF49.mzML;IFNAR_KO_plasma_NEG_PF49.mzML;IFNAR_KO_plasma_POS_PF49.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF50	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF50.mzML;IFNAR_KO_plasma_NEG_PF50.mzML;IFNAR_KO_plasma_POS_PF50.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF51	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF51.mzML;IFNAR_KO_plasma_NEG_PF51.mzML;IFNAR_KO_plasma_POS_PF51.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF52	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF52.mzML;IFNAR_KO_plasma_NEG_PF52.mzML;IFNAR_KO_plasma_POS_PF52.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF53	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF53.mzML;IFNAR_KO_plasma_NEG_PF53.mzML;IFNAR_KO_plasma_POS_PF53.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF54	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF54.mzML;IFNAR_KO_plasma_NEG_PF54.mzML;IFNAR_KO_plasma_POS_PF54.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF55	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF55.mzML;IFNAR_KO_plasma_NEG_PF55.mzML;IFNAR_KO_plasma_POS_PF55.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF56	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF56.mzML;IFNAR_KO_plasma_NEG_PF56.mzML;IFNAR_KO_plasma_POS_PF56.mzML
+plasma metabolome	metab_plasma_matrix.tsv	PF57	IFNAR_KO	MetaboLights	MTBLS16687	IFNAR_KO_plasma_HILIC_PF57.mzML;IFNAR_KO_plasma_NEG_PF57.mzML;IFNAR_KO_plasma_POS_PF57.mzML
+lung protein	raw_prot.tsv	L.1	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_1_S5_A1_1_7779.d.zip
+lung protein	raw_prot.tsv	L.2	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_2_S5_B1_1_7780.d.zip
+lung protein	raw_prot.tsv	L.4	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_4_S5_C1_1_7781.d.zip
+lung protein	raw_prot.tsv	L.6	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_6_S5_D1_1_7782.d.zip
+lung protein	raw_prot.tsv	L.7	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_7_S5_E1_1_7783.d.zip
+lung protein	raw_prot.tsv	L.8	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_8_S5_F1_1_7784.d.zip
+lung protein	raw_prot.tsv	L.09	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_09_S5_G1_1_7789.d.zip
+lung protein	raw_prot.tsv	L.11	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_11_S5_H1_1_7790.d.zip
+lung protein	raw_prot.tsv	L.12	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_12_S5_A2_1_7791.d.zip
+lung protein	raw_prot.tsv	L.13	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_13_S5_B2_1_7792.d.zip
+lung protein	raw_prot.tsv	L.14	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_14_S5_C2_1_7793.d.zip
+lung protein	raw_prot.tsv	L.16	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_16_S5_D2_1_7794.d.zip
+lung protein	raw_prot.tsv	L.17	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_17_S5_E2_1_7795.d.zip
+lung protein	raw_prot.tsv	L.18	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_18_S5_F2_1_7796.d.zip
+lung protein	raw_prot.tsv	L.19	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_19_S5_G2_1_7797.d.zip
+lung protein	raw_prot.tsv	L.21	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_21_S5_H2_1_7798.d.zip
+lung protein	raw_prot.tsv	L.22	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_22_S5_A3_1_7801.d.zip
+lung protein	raw_prot.tsv	L.24	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_24_S5_B3_1_7802.d.zip
+lung protein	raw_prot.tsv	L.26	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_26_S5_C3_1_7803.d.zip
+lung protein	raw_prot.tsv	L.27	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_27_S5_D3_1_7804.d.zip
+lung protein	raw_prot.tsv	L.28	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_28_S5_E3_1_7805.d.zip
+lung protein	raw_prot.tsv	L.31	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_31_S5_A5_1_7808.d.zip
+lung protein	raw_prot.tsv	L.32	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_32_S5_B5_1_7809.d.zip
+lung protein	raw_prot.tsv	L.34	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_34_S5_C5_1_7810.d.zip
+lung protein	raw_prot.tsv	L.66	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_66_S5_D8_1_7841.d.zip
+lung protein	raw_prot.tsv	L.68	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_68_S5_E8_1_7842.d.zip
+lung protein	raw_prot.tsv	L.69	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_69_S5_F8_1_7843.d.zip
+lung protein	raw_prot.tsv	L.35	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_35_S5_D5_1_7811.d.zip
+lung protein	raw_prot.tsv	L.36	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_36_S5_E5_1_7812.d.zip
+lung protein	raw_prot.tsv	L.38	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_38_S5_F5_1_7813.d.zip
+lung protein	raw_prot.tsv	L.39	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_39_S5_G5_1_7814.d.zip
+lung protein	raw_prot.tsv	L.40	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_40_S5_H5_1_7815.d.zip
+lung protein	raw_prot.tsv	L.41	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_41_S5_A6_1_7818.d.zip
+lung protein	raw_prot.tsv	L.44	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_44_S5_B6_1_7819.d.zip
+lung protein	raw_prot.tsv	L.45	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_45_S5_C6_1_7820.d.zip
+lung protein	raw_prot.tsv	L.46	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_46_S5_D6_1_7821.d.zip
+lung protein	raw_prot.tsv	L.47	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_47_S5_E6_1_7822.d.zip
+lung protein	raw_prot.tsv	L.48	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_48_S5_F6_1_7823.d.zip
+lung protein	raw_prot.tsv	L.50	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_50_S5_G6_1_7824.d.zip
+lung protein	raw_prot.tsv	L.51	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_51_S5_H6_1_7825.d.zip
+lung protein	raw_prot.tsv	L.53	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_53_S5_A7_1_7828.d.zip
+lung protein	raw_prot.tsv	L.54	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_54_S5_B7_1_7829.d.zip
+lung protein	raw_prot.tsv	L.56	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_56_S5_C7_1_7830.d.zip
+lung protein	raw_prot.tsv	L.57	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_57_S5_D7_1_7831.d.zip
+lung protein	raw_prot.tsv	L.58	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_58_S5_E7_1_7832.d.zip
+lung protein	raw_prot.tsv	L.59	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_59_S5_F7_1_7833.d.zip
+lung protein	raw_prot.tsv	L.60	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_60_S5_G7_1_7834.d.zip
+lung protein	raw_prot.tsv	L.61	WT	PRIDE	PXD088213	ME20251022_MH_200ng_Influenza_L_61_S2_A10_1_8034.d.zip
+lung protein	raw_prot.tsv	L.62	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_62_S5_A8_1_7838.d.zip
+lung protein	raw_prot.tsv	L.63	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_63_S5_B8_1_7839.d.zip
+lung protein	raw_prot.tsv	L.64	WT	PRIDE	PXD088213	ME20251006_MH_200ng_Influenza_L_64_S5_C8_1_7840.d.zip
+lung protein	raw_prot_ifnar.tsv	LF1	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF1_S3_A1_1_9286.d.zip
+lung protein	raw_prot_ifnar.tsv	LF2	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF2_S3_A2_1_9287.d.zip
+lung protein	raw_prot_ifnar.tsv	LF3	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF3_S3_A3_1_9288.d.zip
+lung protein	raw_prot_ifnar.tsv	LF4	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF4_S3_A4_1_9289.d.zip
+lung protein	raw_prot_ifnar.tsv	LF5	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF5_S3_A5_1_9290.d.zip
+lung protein	raw_prot_ifnar.tsv	LF6	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF6_S3_A6_1_9291.d.zip
+lung protein	raw_prot_ifnar.tsv	LF7	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF7_S3_A7_1_9294.d.zip
+lung protein	raw_prot_ifnar.tsv	LF8	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF8_S3_A8_1_9295.d.zip
+lung protein	raw_prot_ifnar.tsv	LF9	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF9_S3_A9_1_9296.d.zip
+lung protein	raw_prot_ifnar.tsv	LF10	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF10_S3_A10_1_9297.d.zip
+lung protein	raw_prot_ifnar.tsv	LF11	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF11_S3_A11_1_9298.d.zip
+lung protein	raw_prot_ifnar.tsv	LF12	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF12_S3_A12_1_9299.d.zip
+lung protein	raw_prot_ifnar.tsv	LF13	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF13_S3_B1_1_9302.d.zip
+lung protein	raw_prot_ifnar.tsv	LF14	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF14_S3_B2_1_9303.d.zip
+lung protein	raw_prot_ifnar.tsv	LF15	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF15_S3_B3_1_9304.d.zip
+lung protein	raw_prot_ifnar.tsv	LF16	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF16_S3_B4_1_9305.d.zip
+lung protein	raw_prot_ifnar.tsv	LF17	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF17_S3_B5_1_9306.d.zip
+lung protein	raw_prot_ifnar.tsv	LF18	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF18_S3_B6_1_9307.d.zip
+lung protein	raw_prot_ifnar.tsv	LF19	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF19_S3_B7_1_9310.d.zip
+lung protein	raw_prot_ifnar.tsv	LF20	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF20_S3_B8_1_9311.d.zip
+lung protein	raw_prot_ifnar.tsv	LF21	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF21_S3_B9_1_9312.d.zip
+lung protein	raw_prot_ifnar.tsv	LF31	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF31_S3_B10_1_9313.d.zip
+lung protein	raw_prot_ifnar.tsv	LF32	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF32_S3_B11_1_9314.d.zip
+lung protein	raw_prot_ifnar.tsv	LF33	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF33_S3_B12_1_9315.d.zip
+lung protein	raw_prot_ifnar.tsv	LF34	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF34_S3_C1_1_9318.d.zip
+lung protein	raw_prot_ifnar.tsv	LF35	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF35_S3_C2_1_9319.d.zip
+lung protein	raw_prot_ifnar.tsv	LF36	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF36_S3_C3_1_9320.d.zip
+lung protein	raw_prot_ifnar.tsv	LF37	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF37_S3_C4_1_9321.d.zip
+lung protein	raw_prot_ifnar.tsv	LF38	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF38_S3_C5_1_9322.d.zip
+lung protein	raw_prot_ifnar.tsv	LF39	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF39_S3_C6_1_9323.d.zip
+lung protein	raw_prot_ifnar.tsv	LF40	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF40_S3_C7_1_9326.d.zip
+lung protein	raw_prot_ifnar.tsv	LF41	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF41_S3_C8_1_9327.d.zip
+lung protein	raw_prot_ifnar.tsv	LF42	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF42_S3_C9_1_9328.d.zip
+lung protein	raw_prot_ifnar.tsv	LF43	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF43_S3_C10_1_9329.d.zip
+lung protein	raw_prot_ifnar.tsv	LF44	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF44_S3_C11_1_9330.d.zip
+lung protein	raw_prot_ifnar.tsv	LF45	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF45_S3_C12_1_9331.d.zip
+lung protein	raw_prot_ifnar.tsv	LF46	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF46_S3_D1_1_9334.d.zip
+lung protein	raw_prot_ifnar.tsv	LF47	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF47_S3_D2_1_9335.d.zip
+lung protein	raw_prot_ifnar.tsv	LF48	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF48_S3_D3_1_9336.d.zip
+lung protein	raw_prot_ifnar.tsv	LF49	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF49_S3_D4_1_9337.d.zip
+lung protein	raw_prot_ifnar.tsv	LF50	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF50_S3_D5_1_9338.d.zip
+lung protein	raw_prot_ifnar.tsv	LF51	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF51_S3_D6_1_9339.d.zip
+lung protein	raw_prot_ifnar.tsv	LF52	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF52_S3_D7_1_9342.d.zip
+lung protein	raw_prot_ifnar.tsv	LF53	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF53_S3_D8_1_9343.d.zip
+lung protein	raw_prot_ifnar.tsv	LF54	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF54_S3_D9_1_9344.d.zip
+lung protein	raw_prot_ifnar.tsv	LF55	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF55_S3_D10_1_9345.d.zip
+lung protein	raw_prot_ifnar.tsv	LF56	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF56_S3_D11_1_9346.d.zip
+lung protein	raw_prot_ifnar.tsv	LF57	IFNAR_KO	PRIDE	PXD088213	ME20260314_MH_Influenza_IFNARKO_LF57_S3_D12_1_9347.d.zip
