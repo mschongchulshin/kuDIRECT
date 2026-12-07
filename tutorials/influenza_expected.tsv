@@ -887,21 +887,6 @@ summary	gut_species	IFNAR_KO	difference transient	1 / 51 (2.0%)
 summary	gut_species	IFNAR_KO	difference undetermined	43 / 51 (84.3%)
 summary	gut_species	IFNAR_KO	response sustained	2 / 16 (12.5%)
 summary	gut_species	IFNAR_KO	response back to baseline	0 / 16 (0.0%)
-gene	lung_protein	WT	NPR2: change_point_a	2
-gene	lung_protein	WT	NPR2: change_point_b	2
-gene	lung_protein	WT	NPR2: layer_order_call	not significant
-gene	lung_protein	WT	NPR2: layer_order_q	1
-gene	lung_protein	WT	NPR2: same_sampling_interval_q	1
-gene	lung_protein	IFNAR_KO	NPR2: change_point_a	2
-gene	lung_protein	IFNAR_KO	NPR2: change_point_b	6
-gene	lung_protein	IFNAR_KO	NPR2: layer_order_call	not significant
-gene	lung_protein	IFNAR_KO	NPR2: layer_order_q	0.20096293628992884
-gene	lung_protein	IFNAR_KO	NPR2: same_sampling_interval_q	1
-gene	lung_protein	receptor	NPR2: change_point_a	
-gene	lung_protein	receptor	NPR2: change_point_b	2
-gene	lung_protein	receptor	NPR2: layer_order_call	not tested
-gene	lung_protein	receptor	NPR2: layer_order_q	
-gene	lung_protein	receptor	NPR2: same_sampling_interval_q	
 design	mln_rna	IFNAR_KO	30,000 TCID50, day 2	0
 design	mln_rna	IFNAR_KO	300 TCID50, day 2	0
 design	mln_rna	WT	30,000 TCID50, day 1	0
