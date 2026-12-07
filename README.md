@@ -61,7 +61,7 @@ is the part that holds the calls. `kudirect.validate_calls(res)` returns the ent
 string, and an empty list when all are allowed. The state `not tested` of the persistence call columns is allowed
 automatically for a result made with `persistence_margin=None`; `strict=False` allows it in any result. The same works for a second intervention (`test_second_intervention`), for
 the lag between layers (`test_lag_between_layers`, `test_lag_change`) and for the order of one feature between layers
-(`test_order_between_layers`). A step-by-step notebook is in `tutorials/kudirect_tutorial.ipynb`.
+(`test_order_between_layers`).
 
 ```python
 # a second intervention: does the knockout change the dose difference?
@@ -73,7 +73,40 @@ res2 = kudirect.test_second_intervention(X2[meta2.index], meta2, group_col="dose
 print(kudirect.calls(res2).head().to_string())
 ```
 
-A second notebook, `tutorials/kudirect_influenza.ipynb`, follows the influenza analysis of the paper with the layers that
+Two layers measured in the same animals: `join_layers` stacks them, `test_intervention` runs once on the stacked matrix,
+`test_lag_between_layers` dates each layer against the reference layer and `test_order_between_layers` tests the order of
+feature pairs. The simulated layer `taxa` responds two days after `rna`.
+
+```python
+import numpy as np
+
+def sim_layer(name, animals, delay, seed):
+    rng = np.random.default_rng(seed)
+    days = np.repeat(np.arange(1, 8), 6)
+    group = np.tile(["Low", "Low", "Low", "High", "High", "High"], 7)
+    ids = [f"{name}_{a}" for a in animals]
+    L = pd.DataFrame(rng.normal(size=(40, len(ids))), index=[f"f{i}" for i in range(40)], columns=ids)
+    L.loc[L.index[:30], np.array(ids)[(group == "High") & (days >= 2 + delay)]] += 4.0
+    return L, pd.DataFrame({"day": days, "group": group, "animal": [str(a) for a in animals]}, index=ids)
+
+animals = list(range(42))
+J, meta_j = kudirect.join_layers({"rna": sim_layer("rna", animals, 0, 1), "taxa": sim_layer("taxa", animals, 2, 2)},
+                                 id_col="animal", check_cols=["group", "day"])
+res_j = kudirect.test_intervention(J, meta_j, "group", control="Low", intervention="High", time_col="day")
+lag = kudirect.test_lag_between_layers(res_j, reference_layer="rna")
+print(lag[["layer", "lag", "lag_lo", "lag_hi", "lag_q", "lag_call"]].to_string())
+
+layer = J.attrs["layer"]
+A, B = J[[layer[i] == "rna" for i in J.index]], J[[layer[i] == "taxa" for i in J.index]]
+pairs = pd.DataFrame({"a": [f"rna:f{i}" for i in range(6)], "b": [f"taxa:f{i}" for i in range(6)]})
+order = kudirect.test_order_between_layers(A, B, meta_j, pairs, "group", control="Low", intervention="High",
+                                           time_col="day", n_boot=500)
+print(kudirect.calls(order)["layer_order_call"].value_counts().to_string())
+```
+
+The lag of `taxa` is about two days (`lag`), and the six pairs are called `B later`.
+
+The notebook `tutorials/kudirect_influenza.ipynb` follows the influenza analysis of the paper with the layers that
 you choose in a few form fields (separate analyses, the lag behind lung RNA and its change between the genotypes, the
 order of one gene between lung RNA and lung protein, and the effect modification by genotype). It compares the results
 with the reference outputs, counts the calls of the 15 values per layer and genotype, draws them as Fig. 5b,
@@ -85,7 +118,6 @@ run in a local copy of the repository, it reads the archive there.
 
 | Notebook | What it does | Open in Colab |
 |---|---|---|
-| `tutorials/kudirect_tutorial.ipynb` | the four tests step by step on the example data | [Colab](https://colab.research.google.com/github/mschongchulshin/kuDIRECT/blob/master/tutorials/kudirect_tutorial.ipynb) |
 | `tutorials/kudirect_influenza.ipynb` | the influenza analysis of the paper with the layers you choose; reads `kudirect_influenza_data.zip` from the folder data, or downloads it | [Colab](https://colab.research.google.com/github/mschongchulshin/kuDIRECT/blob/master/tutorials/kudirect_influenza.ipynb) |
 
 ## Command line
