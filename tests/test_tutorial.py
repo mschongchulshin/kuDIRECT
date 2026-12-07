@@ -22,7 +22,7 @@ def test_tutorial_notebook_runs_on_example_data(monkeypatch, capsys):
     monkeypatch.setattr(urllib.request, "urlopen", no_web)
     monkeypatch.chdir(NOTEBOOK.parent)
     cells = [c for c in json.loads(NOTEBOOK.read_text(encoding="utf-8"))["cells"] if c["cell_type"] == "code"]
-    assert len(cells) == 10
+    assert len(cells) == 14
     scope = {"__name__": "__tutorial__"}
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")                              # e.g. the Agg backend cannot show a figure
@@ -41,3 +41,9 @@ def test_tutorial_notebook_runs_on_example_data(monkeypatch, capsys):
     assert list(kudirect.calls(scope["order"]).columns) == ["layer_order_call"]
     assert scope["change"].set_index("layer").loc["taxa", "lag_changed_call"] == "lag changed"
     assert list(scope["calls2"].columns) == kudirect.CALL_COLUMNS["test_second_intervention"]
+    assert kudirect.validate_calls(scope["res30"]) == []
+    # the 30-replicate example returns the dated calls that three replicates do not return
+    calls30 = scope["calls30"]
+    assert calls30["divergence_time_call"].str.startswith("began in (").any()
+    assert calls30["onset_time_call"].str.startswith("began in (").any()
+    assert calls30["onset_divergence_order_call"].isin(["onset first", "divergence first"]).any()
