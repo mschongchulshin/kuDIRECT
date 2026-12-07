@@ -120,22 +120,6 @@ run in a local copy of the repository, it reads the archive there.
 |---|---|---|
 | `tutorials/kudirect_influenza.ipynb` | the influenza analysis of the paper with the layers you choose; reads `kudirect_influenza_data.zip` from the folder data, or downloads it | [Colab](https://colab.research.google.com/github/mschongchulshin/kuDIRECT/blob/master/tutorials/kudirect_influenza.ipynb) |
 
-## Data
-
-`data/kudirect_influenza_data.zip` holds the processed matrices and sample tables of the influenza experiment that the
-notebook reads. The raw data are in public repositories.
-
-| Layer | Matrix in the archive | Repository | Accession |
-|---|---|---|---|
-| lung RNA, blood RNA, lymph node RNA | `rna_lung_matrix.tsv`, `rna_pbmc_matrix.tsv`, `rna_mln_matrix.tsv` | GEO | GSE356615 |
-| gut species | `metagenome_species_matrix.tsv` | SRA | PRJNA1570149 |
-| lung protein | `raw_prot.tsv` (WT), `raw_prot_ifnar.tsv` (IFNAR-KO) | PRIDE | PXD088213 |
-| lung metabolome, plasma metabolome | `metab_lung_matrix.tsv`, `metab_plasma_matrix.tsv` | MetaboLights | MTBLS16687 |
-
-`data/raw_data_files.tsv` gives, for each sample column of these matrices, the repository, the accession and the names
-of the deposited raw files (paired FASTQ files, the three mzML files of the HILIC, positive and negative modes, or the
-zipped Bruker .d folder).
-
 ## Command line
 
 `kudirect first` runs `test_intervention()` and `kudirect second` runs `test_second_intervention()`. Both
@@ -345,3 +329,19 @@ Cite the repository and the version of the package used: kuDIRECT 0.9.7, https:/
 ## License
 
 MIT, see `LICENSE`.
+
+## Data
+
+`data/kudirect_influenza_data.zip` holds the processed matrices and sample tables of the influenza experiment that the
+notebook reads. The raw data are in public repositories.
+
+| Layer | Matrix in the archive | Repository | Accession |
+|---|---|---|---|
+| lung RNA, blood RNA, lymph node RNA | `rna_lung_matrix.tsv`, `rna_pbmc_matrix.tsv`, `rna_mln_matrix.tsv` | GEO | GSE356615 |
+| gut species | `metagenome_species_matrix.tsv` | SRA | PRJNA1570149 |
+| lung protein | `raw_prot.tsv` (WT), `raw_prot_ifnar.tsv` (IFNAR-KO) | PRIDE | PXD088213 |
+| lung metabolome, plasma metabolome | `metab_lung_matrix.tsv`, `metab_plasma_matrix.tsv` | MetaboLights | MTBLS16687 |
+
+`data/raw_data_files.tsv` gives, for each sample column of these matrices, the repository, the accession and the names
+of the deposited raw files (paired FASTQ files, the three mzML files of the HILIC, positive and negative modes, or the
+zipped Bruker .d folder).
