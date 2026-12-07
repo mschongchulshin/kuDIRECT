@@ -76,8 +76,8 @@ print(kudirect.calls(res2).head().to_string())
 A second notebook, `tutorials/kudirect_influenza.ipynb`, follows the influenza analysis of the paper with the layers that
 you choose in a few form fields (separate analyses, the lag behind lung RNA and its change between the genotypes, the
 order of one gene between lung RNA and lung protein, and the effect modification by genotype). It compares the results
-with the reference outputs, plots one feature per layer and the calls per layer, counts the calls of the 15 values per layer
-and genotype in the layout of Fig. 5b, and offers the call tables as one workbook.
+with the reference outputs, counts the calls of the 15 values per layer and genotype, draws them as Fig. 5b,
+and offers the call tables as one workbook.
 It runs in Google Colab and downloads the processed tables (`kudirect_influenza_data.zip`) from the folder data of this repository;
 run in a local copy of the repository, it reads the archive there.
 
