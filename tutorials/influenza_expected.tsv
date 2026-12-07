@@ -1,0 +1,910 @@
+analysis	layer	genotype	quantity	expected
+separate	lung_rna	WT	divergence_call: divergence	10051
+separate	lung_rna	WT	divergence_call: not significant	30701
+separate	lung_rna	IFNAR_KO	divergence_call: divergence	12644
+separate	lung_rna	IFNAR_KO	divergence_call: not significant	27216
+separate	lung_protein	WT	divergence_call: divergence	3524
+separate	lung_protein	WT	divergence_call: not significant	4674
+separate	lung_protein	IFNAR_KO	divergence_call: divergence	4410
+separate	lung_protein	IFNAR_KO	divergence_call: not significant	3788
+separate	blood_rna	WT	divergence_call: divergence	3853
+separate	blood_rna	WT	divergence_call: not significant	30947
+separate	blood_rna	IFNAR_KO	divergence_call: divergence	2296
+separate	blood_rna	IFNAR_KO	divergence_call: not significant	32734
+separate	mln_rna	IFNAR_KO	divergence_call: divergence	98
+separate	mln_rna	IFNAR_KO	divergence_call: not significant	37689
+separate	lung_metab	WT	divergence_call: divergence	1743
+separate	lung_metab	WT	divergence_call: not significant	3435
+separate	lung_metab	IFNAR_KO	divergence_call: divergence	823
+separate	lung_metab	IFNAR_KO	divergence_call: not significant	5330
+separate	plasma_metab	WT	divergence_call: divergence	1022
+separate	plasma_metab	WT	divergence_call: not significant	3935
+separate	plasma_metab	IFNAR_KO	divergence_call: divergence	776
+separate	plasma_metab	IFNAR_KO	divergence_call: not significant	4961
+separate	gut_species	WT	divergence_call: divergence	85
+separate	gut_species	WT	divergence_call: not significant	193
+separate	gut_species	IFNAR_KO	divergence_call: divergence	51
+separate	gut_species	IFNAR_KO	divergence_call: not significant	227
+separate	lung_rna	WT	difference_time_call: difference at t	10051
+separate	lung_rna	WT	difference_time_call: not significant at every t	4764
+separate	lung_rna	WT	difference_time_call: not tested	25937
+separate	lung_rna	IFNAR_KO	difference_time_call: difference at t	12644
+separate	lung_rna	IFNAR_KO	difference_time_call: not significant at every t	5893
+separate	lung_rna	IFNAR_KO	difference_time_call: not tested	21323
+separate	lung_protein	WT	difference_time_call: difference at t	3524
+separate	lung_protein	WT	difference_time_call: not significant at every t	1211
+separate	lung_protein	WT	difference_time_call: not tested	3463
+separate	lung_protein	IFNAR_KO	difference_time_call: difference at t	4410
+separate	lung_protein	IFNAR_KO	difference_time_call: not significant at every t	1086
+separate	lung_protein	IFNAR_KO	difference_time_call: not tested	2702
+separate	blood_rna	WT	difference_time_call: difference at t	3853
+separate	blood_rna	WT	difference_time_call: not significant at every t	4395
+separate	blood_rna	WT	difference_time_call: not tested	26552
+separate	blood_rna	IFNAR_KO	difference_time_call: difference at t	2296
+separate	blood_rna	IFNAR_KO	difference_time_call: not significant at every t	3834
+separate	blood_rna	IFNAR_KO	difference_time_call: not tested	28900
+separate	mln_rna	IFNAR_KO	difference_time_call: difference at t	98
+separate	mln_rna	IFNAR_KO	difference_time_call: not significant at every t	1009
+separate	mln_rna	IFNAR_KO	difference_time_call: not tested	36680
+separate	lung_metab	WT	difference_time_call: difference at t	1743
+separate	lung_metab	WT	difference_time_call: not significant at every t	841
+separate	lung_metab	WT	difference_time_call: not tested	2594
+separate	lung_metab	IFNAR_KO	difference_time_call: difference at t	823
+separate	lung_metab	IFNAR_KO	difference_time_call: not significant at every t	924
+separate	lung_metab	IFNAR_KO	difference_time_call: not tested	4406
+separate	plasma_metab	WT	difference_time_call: difference at t	1022
+separate	plasma_metab	WT	difference_time_call: not significant at every t	696
+separate	plasma_metab	WT	difference_time_call: not tested	3239
+separate	plasma_metab	IFNAR_KO	difference_time_call: difference at t	776
+separate	plasma_metab	IFNAR_KO	difference_time_call: not significant at every t	729
+separate	plasma_metab	IFNAR_KO	difference_time_call: not tested	4232
+separate	gut_species	WT	difference_time_call: difference at t	85
+separate	gut_species	WT	difference_time_call: not significant at every t	36
+separate	gut_species	WT	difference_time_call: not tested	157
+separate	gut_species	IFNAR_KO	difference_time_call: difference at t	51
+separate	gut_species	IFNAR_KO	difference_time_call: not significant at every t	29
+separate	gut_species	IFNAR_KO	difference_time_call: not tested	198
+separate	lung_rna	WT	pre_existing_call: pre-existing	0
+separate	lung_rna	WT	pre_existing_call: not significant	40752
+separate	lung_rna	IFNAR_KO	pre_existing_call: pre-existing	2
+separate	lung_rna	IFNAR_KO	pre_existing_call: not significant	39858
+separate	lung_protein	WT	pre_existing_call: pre-existing	1
+separate	lung_protein	WT	pre_existing_call: not significant	8197
+separate	lung_protein	IFNAR_KO	pre_existing_call: pre-existing	0
+separate	lung_protein	IFNAR_KO	pre_existing_call: not significant	8198
+separate	blood_rna	WT	pre_existing_call: pre-existing	0
+separate	blood_rna	WT	pre_existing_call: not significant	34800
+separate	blood_rna	IFNAR_KO	pre_existing_call: pre-existing	0
+separate	blood_rna	IFNAR_KO	pre_existing_call: not significant	35030
+separate	mln_rna	IFNAR_KO	pre_existing_call: pre-existing	0
+separate	mln_rna	IFNAR_KO	pre_existing_call: not significant	37787
+separate	lung_metab	WT	pre_existing_call: pre-existing	239
+separate	lung_metab	WT	pre_existing_call: not significant	4939
+separate	lung_metab	IFNAR_KO	pre_existing_call: pre-existing	92
+separate	lung_metab	IFNAR_KO	pre_existing_call: not significant	6061
+separate	plasma_metab	WT	pre_existing_call: pre-existing	93
+separate	plasma_metab	WT	pre_existing_call: not significant	4864
+separate	plasma_metab	IFNAR_KO	pre_existing_call: pre-existing	46
+separate	plasma_metab	IFNAR_KO	pre_existing_call: not significant	5691
+separate	gut_species	WT	pre_existing_call: pre-existing	24
+separate	gut_species	WT	pre_existing_call: not significant	254
+separate	gut_species	IFNAR_KO	pre_existing_call: pre-existing	18
+separate	gut_species	IFNAR_KO	pre_existing_call: not significant	260
+separate	lung_rna	WT	divergence_time_call: began in an interval	0
+separate	lung_rna	WT	divergence_time_call: at or before t_1	2
+separate	lung_rna	WT	divergence_time_call: not significant	14813
+separate	lung_rna	WT	divergence_time_call: not tested	25937
+separate	lung_rna	IFNAR_KO	divergence_time_call: began in an interval	0
+separate	lung_rna	IFNAR_KO	divergence_time_call: at or before t_1	12
+separate	lung_rna	IFNAR_KO	divergence_time_call: not significant	18525
+separate	lung_rna	IFNAR_KO	divergence_time_call: not tested	21323
+separate	lung_protein	WT	divergence_time_call: began in an interval	0
+separate	lung_protein	WT	divergence_time_call: at or before t_1	11
+separate	lung_protein	WT	divergence_time_call: not significant	4724
+separate	lung_protein	WT	divergence_time_call: not tested	3463
+separate	lung_protein	IFNAR_KO	divergence_time_call: began in an interval	0
+separate	lung_protein	IFNAR_KO	divergence_time_call: at or before t_1	0
+separate	lung_protein	IFNAR_KO	divergence_time_call: not significant	5496
+separate	lung_protein	IFNAR_KO	divergence_time_call: not tested	2702
+separate	blood_rna	WT	divergence_time_call: began in an interval	0
+separate	blood_rna	WT	divergence_time_call: at or before t_1	0
+separate	blood_rna	WT	divergence_time_call: not significant	8248
+separate	blood_rna	WT	divergence_time_call: not tested	26552
+separate	blood_rna	IFNAR_KO	divergence_time_call: began in an interval	0
+separate	blood_rna	IFNAR_KO	divergence_time_call: at or before t_1	0
+separate	blood_rna	IFNAR_KO	divergence_time_call: not significant	6130
+separate	blood_rna	IFNAR_KO	divergence_time_call: not tested	28900
+separate	mln_rna	IFNAR_KO	divergence_time_call: began in an interval	0
+separate	mln_rna	IFNAR_KO	divergence_time_call: at or before t_1	80
+separate	mln_rna	IFNAR_KO	divergence_time_call: not significant	1027
+separate	mln_rna	IFNAR_KO	divergence_time_call: not tested	36680
+separate	lung_metab	WT	divergence_time_call: began in an interval	2
+separate	lung_metab	WT	divergence_time_call: at or before t_1	124
+separate	lung_metab	WT	divergence_time_call: not significant	2458
+separate	lung_metab	WT	divergence_time_call: not tested	2594
+separate	lung_metab	IFNAR_KO	divergence_time_call: began in an interval	0
+separate	lung_metab	IFNAR_KO	divergence_time_call: at or before t_1	63
+separate	lung_metab	IFNAR_KO	divergence_time_call: not significant	1684
+separate	lung_metab	IFNAR_KO	divergence_time_call: not tested	4406
+separate	plasma_metab	WT	divergence_time_call: began in an interval	0
+separate	plasma_metab	WT	divergence_time_call: at or before t_1	71
+separate	plasma_metab	WT	divergence_time_call: not significant	1647
+separate	plasma_metab	WT	divergence_time_call: not tested	3239
+separate	plasma_metab	IFNAR_KO	divergence_time_call: began in an interval	0
+separate	plasma_metab	IFNAR_KO	divergence_time_call: at or before t_1	29
+separate	plasma_metab	IFNAR_KO	divergence_time_call: not significant	1476
+separate	plasma_metab	IFNAR_KO	divergence_time_call: not tested	4232
+separate	gut_species	WT	divergence_time_call: began in an interval	0
+separate	gut_species	WT	divergence_time_call: at or before t_1	4
+separate	gut_species	WT	divergence_time_call: not significant	117
+separate	gut_species	WT	divergence_time_call: not tested	157
+separate	gut_species	IFNAR_KO	divergence_time_call: began in an interval	0
+separate	gut_species	IFNAR_KO	divergence_time_call: at or before t_1	10
+separate	gut_species	IFNAR_KO	divergence_time_call: not significant	70
+separate	gut_species	IFNAR_KO	divergence_time_call: not tested	198
+separate	lung_rna	WT	onset_time_call: began in an interval	4294
+separate	lung_rna	WT	onset_time_call: not significant	10603
+separate	lung_rna	WT	onset_time_call: not tested	25855
+separate	lung_rna	IFNAR_KO	onset_time_call: began in an interval	3497
+separate	lung_rna	IFNAR_KO	onset_time_call: not significant	13030
+separate	lung_rna	IFNAR_KO	onset_time_call: not tested	23333
+separate	lung_protein	WT	onset_time_call: began in an interval	434
+separate	lung_protein	WT	onset_time_call: not significant	4392
+separate	lung_protein	WT	onset_time_call: not tested	3372
+separate	lung_protein	IFNAR_KO	onset_time_call: began in an interval	190
+separate	lung_protein	IFNAR_KO	onset_time_call: not significant	5218
+separate	lung_protein	IFNAR_KO	onset_time_call: not tested	2790
+separate	blood_rna	WT	onset_time_call: began in an interval	3728
+separate	blood_rna	WT	onset_time_call: not significant	6810
+separate	blood_rna	WT	onset_time_call: not tested	24262
+separate	blood_rna	IFNAR_KO	onset_time_call: began in an interval	7
+separate	blood_rna	IFNAR_KO	onset_time_call: not significant	7843
+separate	blood_rna	IFNAR_KO	onset_time_call: not tested	27180
+separate	mln_rna	IFNAR_KO	onset_time_call: began in an interval	895
+separate	mln_rna	IFNAR_KO	onset_time_call: not significant	9194
+separate	mln_rna	IFNAR_KO	onset_time_call: not tested	27698
+separate	lung_metab	WT	onset_time_call: began in an interval	50
+separate	lung_metab	WT	onset_time_call: not significant	1967
+separate	lung_metab	WT	onset_time_call: not tested	3161
+separate	lung_metab	IFNAR_KO	onset_time_call: began in an interval	47
+separate	lung_metab	IFNAR_KO	onset_time_call: not significant	1226
+separate	lung_metab	IFNAR_KO	onset_time_call: not tested	4880
+separate	plasma_metab	WT	onset_time_call: began in an interval	42
+separate	plasma_metab	WT	onset_time_call: not significant	1007
+separate	plasma_metab	WT	onset_time_call: not tested	3908
+separate	plasma_metab	IFNAR_KO	onset_time_call: began in an interval	7
+separate	plasma_metab	IFNAR_KO	onset_time_call: not significant	840
+separate	plasma_metab	IFNAR_KO	onset_time_call: not tested	4890
+separate	gut_species	WT	onset_time_call: began in an interval	0
+separate	gut_species	WT	onset_time_call: not significant	18
+separate	gut_species	WT	onset_time_call: not tested	260
+separate	gut_species	IFNAR_KO	onset_time_call: began in an interval	0
+separate	gut_species	IFNAR_KO	onset_time_call: not significant	16
+separate	gut_species	IFNAR_KO	onset_time_call: not tested	262
+separate	lung_rna	WT	onset_divergence_order_call: onset first	0
+separate	lung_rna	WT	onset_divergence_order_call: divergence first	0
+separate	lung_rna	WT	onset_divergence_order_call: same sampling interval	2485
+separate	lung_rna	WT	onset_divergence_order_call: not significant	9841
+separate	lung_rna	WT	onset_divergence_order_call: not tested	28426
+separate	lung_rna	IFNAR_KO	onset_divergence_order_call: onset first	0
+separate	lung_rna	IFNAR_KO	onset_divergence_order_call: divergence first	0
+separate	lung_rna	IFNAR_KO	onset_divergence_order_call: same sampling interval	1969
+separate	lung_rna	IFNAR_KO	onset_divergence_order_call: not significant	11897
+separate	lung_rna	IFNAR_KO	onset_divergence_order_call: not tested	25994
+separate	lung_protein	WT	onset_divergence_order_call: onset first	0
+separate	lung_protein	WT	onset_divergence_order_call: divergence first	0
+separate	lung_protein	WT	onset_divergence_order_call: same sampling interval	251
+separate	lung_protein	WT	onset_divergence_order_call: not significant	3321
+separate	lung_protein	WT	onset_divergence_order_call: not tested	4626
+separate	lung_protein	IFNAR_KO	onset_divergence_order_call: onset first	0
+separate	lung_protein	IFNAR_KO	onset_divergence_order_call: divergence first	0
+separate	lung_protein	IFNAR_KO	onset_divergence_order_call: same sampling interval	63
+separate	lung_protein	IFNAR_KO	onset_divergence_order_call: not significant	4099
+separate	lung_protein	IFNAR_KO	onset_divergence_order_call: not tested	4036
+separate	blood_rna	WT	onset_divergence_order_call: onset first	0
+separate	blood_rna	WT	onset_divergence_order_call: divergence first	0
+separate	blood_rna	WT	onset_divergence_order_call: same sampling interval	1075
+separate	blood_rna	WT	onset_divergence_order_call: not significant	5630
+separate	blood_rna	WT	onset_divergence_order_call: not tested	28095
+separate	blood_rna	IFNAR_KO	onset_divergence_order_call: onset first	0
+separate	blood_rna	IFNAR_KO	onset_divergence_order_call: divergence first	0
+separate	blood_rna	IFNAR_KO	onset_divergence_order_call: same sampling interval	18
+separate	blood_rna	IFNAR_KO	onset_divergence_order_call: not significant	4396
+separate	blood_rna	IFNAR_KO	onset_divergence_order_call: not tested	30616
+separate	mln_rna	IFNAR_KO	onset_divergence_order_call: onset first	0
+separate	mln_rna	IFNAR_KO	onset_divergence_order_call: divergence first	0
+separate	mln_rna	IFNAR_KO	onset_divergence_order_call: same sampling interval	57
+separate	mln_rna	IFNAR_KO	onset_divergence_order_call: not significant	659
+separate	mln_rna	IFNAR_KO	onset_divergence_order_call: not tested	37071
+separate	lung_metab	WT	onset_divergence_order_call: onset first	0
+separate	lung_metab	WT	onset_divergence_order_call: divergence first	0
+separate	lung_metab	WT	onset_divergence_order_call: same sampling interval	10
+separate	lung_metab	WT	onset_divergence_order_call: not significant	1443
+separate	lung_metab	WT	onset_divergence_order_call: not tested	3725
+separate	lung_metab	IFNAR_KO	onset_divergence_order_call: onset first	0
+separate	lung_metab	IFNAR_KO	onset_divergence_order_call: divergence first	0
+separate	lung_metab	IFNAR_KO	onset_divergence_order_call: same sampling interval	12
+separate	lung_metab	IFNAR_KO	onset_divergence_order_call: not significant	705
+separate	lung_metab	IFNAR_KO	onset_divergence_order_call: not tested	5436
+separate	plasma_metab	WT	onset_divergence_order_call: onset first	0
+separate	plasma_metab	WT	onset_divergence_order_call: divergence first	0
+separate	plasma_metab	WT	onset_divergence_order_call: same sampling interval	2
+separate	plasma_metab	WT	onset_divergence_order_call: not significant	738
+separate	plasma_metab	WT	onset_divergence_order_call: not tested	4217
+separate	plasma_metab	IFNAR_KO	onset_divergence_order_call: onset first	0
+separate	plasma_metab	IFNAR_KO	onset_divergence_order_call: divergence first	1
+separate	plasma_metab	IFNAR_KO	onset_divergence_order_call: same sampling interval	4
+separate	plasma_metab	IFNAR_KO	onset_divergence_order_call: not significant	579
+separate	plasma_metab	IFNAR_KO	onset_divergence_order_call: not tested	5153
+separate	gut_species	WT	onset_divergence_order_call: onset first	0
+separate	gut_species	WT	onset_divergence_order_call: divergence first	0
+separate	gut_species	WT	onset_divergence_order_call: same sampling interval	1
+separate	gut_species	WT	onset_divergence_order_call: not significant	7
+separate	gut_species	WT	onset_divergence_order_call: not tested	270
+separate	gut_species	IFNAR_KO	onset_divergence_order_call: onset first	0
+separate	gut_species	IFNAR_KO	onset_divergence_order_call: divergence first	1
+separate	gut_species	IFNAR_KO	onset_divergence_order_call: same sampling interval	0
+separate	gut_species	IFNAR_KO	onset_divergence_order_call: not significant	9
+separate	gut_species	IFNAR_KO	onset_divergence_order_call: not tested	268
+layer order	lung_protein	WT	layer_order_call: B later	0
+layer order	lung_protein	WT	layer_order_call: B earlier	0
+layer order	lung_protein	WT	layer_order_call: same sampling interval	77
+layer order	lung_protein	WT	layer_order_call: not significant	3433
+layer order	lung_protein	WT	layer_order_call: not tested	4423
+layer order	lung_protein	IFNAR_KO	layer_order_call: B later	0
+layer order	lung_protein	IFNAR_KO	layer_order_call: B earlier	0
+layer order	lung_protein	IFNAR_KO	layer_order_call: same sampling interval	9
+layer order	lung_protein	IFNAR_KO	layer_order_call: not significant	4384
+layer order	lung_protein	IFNAR_KO	layer_order_call: not tested	3540
+layer order	lung_protein	receptor	layer_order_call: B later	0
+layer order	lung_protein	receptor	layer_order_call: B earlier	0
+layer order	lung_protein	receptor	layer_order_call: same sampling interval	2
+layer order	lung_protein	receptor	layer_order_call: not significant	1510
+layer order	lung_protein	receptor	layer_order_call: not tested	6418
+separate	lung_rna	WT	difference_persistence_call: difference transient	189
+separate	lung_rna	WT	difference_persistence_call: difference persistent	2842
+separate	lung_rna	WT	difference_persistence_call: undetermined	7020
+separate	lung_rna	WT	difference_persistence_call: divergence not significant	30701
+separate	lung_rna	IFNAR_KO	difference_persistence_call: difference transient	123
+separate	lung_rna	IFNAR_KO	difference_persistence_call: difference persistent	4379
+separate	lung_rna	IFNAR_KO	difference_persistence_call: undetermined	8142
+separate	lung_rna	IFNAR_KO	difference_persistence_call: divergence not significant	27216
+separate	lung_protein	WT	difference_persistence_call: difference transient	29
+separate	lung_protein	WT	difference_persistence_call: difference persistent	885
+separate	lung_protein	WT	difference_persistence_call: undetermined	2610
+separate	lung_protein	WT	difference_persistence_call: divergence not significant	4674
+separate	lung_protein	IFNAR_KO	difference_persistence_call: difference transient	32
+separate	lung_protein	IFNAR_KO	difference_persistence_call: difference persistent	1174
+separate	lung_protein	IFNAR_KO	difference_persistence_call: undetermined	3204
+separate	lung_protein	IFNAR_KO	difference_persistence_call: divergence not significant	3788
+separate	blood_rna	WT	difference_persistence_call: difference transient	80
+separate	blood_rna	WT	difference_persistence_call: difference persistent	425
+separate	blood_rna	WT	difference_persistence_call: undetermined	3348
+separate	blood_rna	WT	difference_persistence_call: divergence not significant	30947
+separate	blood_rna	IFNAR_KO	difference_persistence_call: difference transient	3
+separate	blood_rna	IFNAR_KO	difference_persistence_call: difference persistent	135
+separate	blood_rna	IFNAR_KO	difference_persistence_call: undetermined	2158
+separate	blood_rna	IFNAR_KO	difference_persistence_call: divergence not significant	32734
+separate	mln_rna	IFNAR_KO	difference_persistence_call: difference transient	1
+separate	mln_rna	IFNAR_KO	difference_persistence_call: difference persistent	7
+separate	mln_rna	IFNAR_KO	difference_persistence_call: undetermined	90
+separate	mln_rna	IFNAR_KO	difference_persistence_call: divergence not significant	37689
+separate	lung_metab	WT	difference_persistence_call: difference transient	15
+separate	lung_metab	WT	difference_persistence_call: difference persistent	339
+separate	lung_metab	WT	difference_persistence_call: undetermined	1389
+separate	lung_metab	WT	difference_persistence_call: divergence not significant	3435
+separate	lung_metab	IFNAR_KO	difference_persistence_call: difference transient	7
+separate	lung_metab	IFNAR_KO	difference_persistence_call: difference persistent	74
+separate	lung_metab	IFNAR_KO	difference_persistence_call: undetermined	742
+separate	lung_metab	IFNAR_KO	difference_persistence_call: divergence not significant	5330
+separate	plasma_metab	WT	difference_persistence_call: difference transient	18
+separate	plasma_metab	WT	difference_persistence_call: difference persistent	66
+separate	plasma_metab	WT	difference_persistence_call: undetermined	938
+separate	plasma_metab	WT	difference_persistence_call: divergence not significant	3935
+separate	plasma_metab	IFNAR_KO	difference_persistence_call: difference transient	6
+separate	plasma_metab	IFNAR_KO	difference_persistence_call: difference persistent	53
+separate	plasma_metab	IFNAR_KO	difference_persistence_call: undetermined	717
+separate	plasma_metab	IFNAR_KO	difference_persistence_call: divergence not significant	4961
+separate	gut_species	WT	difference_persistence_call: difference transient	0
+separate	gut_species	WT	difference_persistence_call: difference persistent	9
+separate	gut_species	WT	difference_persistence_call: undetermined	76
+separate	gut_species	WT	difference_persistence_call: divergence not significant	193
+separate	gut_species	IFNAR_KO	difference_persistence_call: difference transient	1
+separate	gut_species	IFNAR_KO	difference_persistence_call: difference persistent	7
+separate	gut_species	IFNAR_KO	difference_persistence_call: undetermined	43
+separate	gut_species	IFNAR_KO	difference_persistence_call: divergence not significant	227
+separate	lung_rna	WT	response_persistence_call: response back to baseline	1
+separate	lung_rna	WT	response_persistence_call: response sustained	7196
+separate	lung_rna	WT	response_persistence_call: undetermined	7700
+separate	lung_rna	WT	response_persistence_call: onset not significant	25855
+separate	lung_rna	IFNAR_KO	response_persistence_call: response back to baseline	11
+separate	lung_rna	IFNAR_KO	response_persistence_call: response sustained	7861
+separate	lung_rna	IFNAR_KO	response_persistence_call: undetermined	8655
+separate	lung_rna	IFNAR_KO	response_persistence_call: onset not significant	23333
+separate	lung_protein	WT	response_persistence_call: response back to baseline	0
+separate	lung_protein	WT	response_persistence_call: response sustained	2537
+separate	lung_protein	WT	response_persistence_call: undetermined	2289
+separate	lung_protein	WT	response_persistence_call: onset not significant	3372
+separate	lung_protein	IFNAR_KO	response_persistence_call: response back to baseline	1
+separate	lung_protein	IFNAR_KO	response_persistence_call: response sustained	3008
+separate	lung_protein	IFNAR_KO	response_persistence_call: undetermined	2399
+separate	lung_protein	IFNAR_KO	response_persistence_call: onset not significant	2790
+separate	blood_rna	WT	response_persistence_call: response back to baseline	3
+separate	blood_rna	WT	response_persistence_call: response sustained	2713
+separate	blood_rna	WT	response_persistence_call: undetermined	7822
+separate	blood_rna	WT	response_persistence_call: onset not significant	24262
+separate	blood_rna	IFNAR_KO	response_persistence_call: response back to baseline	0
+separate	blood_rna	IFNAR_KO	response_persistence_call: response sustained	1508
+separate	blood_rna	IFNAR_KO	response_persistence_call: undetermined	6342
+separate	blood_rna	IFNAR_KO	response_persistence_call: onset not significant	27180
+separate	mln_rna	IFNAR_KO	response_persistence_call: response back to baseline	0
+separate	mln_rna	IFNAR_KO	response_persistence_call: response sustained	2475
+separate	mln_rna	IFNAR_KO	response_persistence_call: undetermined	7614
+separate	mln_rna	IFNAR_KO	response_persistence_call: onset not significant	27698
+separate	lung_metab	WT	response_persistence_call: response back to baseline	0
+separate	lung_metab	WT	response_persistence_call: response sustained	551
+separate	lung_metab	WT	response_persistence_call: undetermined	1466
+separate	lung_metab	WT	response_persistence_call: onset not significant	3161
+separate	lung_metab	IFNAR_KO	response_persistence_call: response back to baseline	1
+separate	lung_metab	IFNAR_KO	response_persistence_call: response sustained	294
+separate	lung_metab	IFNAR_KO	response_persistence_call: undetermined	978
+separate	lung_metab	IFNAR_KO	response_persistence_call: onset not significant	4880
+separate	plasma_metab	WT	response_persistence_call: response back to baseline	0
+separate	plasma_metab	WT	response_persistence_call: response sustained	170
+separate	plasma_metab	WT	response_persistence_call: undetermined	879
+separate	plasma_metab	WT	response_persistence_call: onset not significant	3908
+separate	plasma_metab	IFNAR_KO	response_persistence_call: response back to baseline	0
+separate	plasma_metab	IFNAR_KO	response_persistence_call: response sustained	89
+separate	plasma_metab	IFNAR_KO	response_persistence_call: undetermined	758
+separate	plasma_metab	IFNAR_KO	response_persistence_call: onset not significant	4890
+separate	gut_species	WT	response_persistence_call: response back to baseline	0
+separate	gut_species	WT	response_persistence_call: response sustained	2
+separate	gut_species	WT	response_persistence_call: undetermined	16
+separate	gut_species	WT	response_persistence_call: onset not significant	260
+separate	gut_species	IFNAR_KO	response_persistence_call: response back to baseline	0
+separate	gut_species	IFNAR_KO	response_persistence_call: response sustained	2
+separate	gut_species	IFNAR_KO	response_persistence_call: undetermined	14
+separate	gut_species	IFNAR_KO	response_persistence_call: onset not significant	262
+effect modification	lung_rna	IFNAR_KO vs WT	difference_changed_call: difference changed	6339
+effect modification	lung_rna	IFNAR_KO vs WT	difference_changed_call: not significant	32090
+effect modification	lung_protein	IFNAR_KO vs WT	difference_changed_call: difference changed	2865
+effect modification	lung_protein	IFNAR_KO vs WT	difference_changed_call: not significant	5333
+effect modification	blood_rna	IFNAR_KO vs WT	difference_changed_call: difference changed	943
+effect modification	blood_rna	IFNAR_KO vs WT	difference_changed_call: not significant	32133
+effect modification	lung_metab	IFNAR_KO vs WT	difference_changed_call: difference changed	542
+effect modification	lung_metab	IFNAR_KO vs WT	difference_changed_call: not significant	1862
+effect modification	plasma_metab	IFNAR_KO vs WT	difference_changed_call: difference changed	359
+effect modification	plasma_metab	IFNAR_KO vs WT	difference_changed_call: not significant	1971
+effect modification	gut_species	IFNAR_KO vs WT	difference_changed_call: difference changed	95
+effect modification	gut_species	IFNAR_KO vs WT	difference_changed_call: not significant	183
+effect modification	lung_rna	IFNAR_KO vs WT	changed_difference_time_call: changed difference at t	6339
+effect modification	lung_rna	IFNAR_KO vs WT	changed_difference_time_call: not significant at every t	76
+effect modification	lung_rna	IFNAR_KO vs WT	changed_difference_time_call: not tested	32014
+effect modification	lung_protein	IFNAR_KO vs WT	changed_difference_time_call: changed difference at t	2865
+effect modification	lung_protein	IFNAR_KO vs WT	changed_difference_time_call: not significant at every t	58
+effect modification	lung_protein	IFNAR_KO vs WT	changed_difference_time_call: not tested	5275
+effect modification	blood_rna	IFNAR_KO vs WT	changed_difference_time_call: changed difference at t	943
+effect modification	blood_rna	IFNAR_KO vs WT	changed_difference_time_call: not significant at every t	1
+effect modification	blood_rna	IFNAR_KO vs WT	changed_difference_time_call: not tested	32132
+effect modification	lung_metab	IFNAR_KO vs WT	changed_difference_time_call: changed difference at t	542
+effect modification	lung_metab	IFNAR_KO vs WT	changed_difference_time_call: not significant at every t	12
+effect modification	lung_metab	IFNAR_KO vs WT	changed_difference_time_call: not tested	1850
+effect modification	plasma_metab	IFNAR_KO vs WT	changed_difference_time_call: changed difference at t	359
+effect modification	plasma_metab	IFNAR_KO vs WT	changed_difference_time_call: not significant at every t	9
+effect modification	plasma_metab	IFNAR_KO vs WT	changed_difference_time_call: not tested	1962
+effect modification	gut_species	IFNAR_KO vs WT	changed_difference_time_call: changed difference at t	95
+effect modification	gut_species	IFNAR_KO vs WT	changed_difference_time_call: not significant at every t	1
+effect modification	gut_species	IFNAR_KO vs WT	changed_difference_time_call: not tested	182
+effect modification	lung_rna	IFNAR_KO vs WT	peak_time_call: peak later	81
+effect modification	lung_rna	IFNAR_KO vs WT	peak_time_call: peak earlier	36
+effect modification	lung_rna	IFNAR_KO vs WT	peak_time_call: not significant	1872
+effect modification	lung_rna	IFNAR_KO vs WT	peak_time_call: not tested	36440
+effect modification	lung_protein	IFNAR_KO vs WT	peak_time_call: peak later	24
+effect modification	lung_protein	IFNAR_KO vs WT	peak_time_call: peak earlier	9
+effect modification	lung_protein	IFNAR_KO vs WT	peak_time_call: not significant	334
+effect modification	lung_protein	IFNAR_KO vs WT	peak_time_call: not tested	7831
+effect modification	blood_rna	IFNAR_KO vs WT	peak_time_call: peak later	2
+effect modification	blood_rna	IFNAR_KO vs WT	peak_time_call: peak earlier	0
+effect modification	blood_rna	IFNAR_KO vs WT	peak_time_call: not significant	272
+effect modification	blood_rna	IFNAR_KO vs WT	peak_time_call: not tested	32802
+effect modification	lung_metab	IFNAR_KO vs WT	peak_time_call: peak later	4
+effect modification	lung_metab	IFNAR_KO vs WT	peak_time_call: peak earlier	14
+effect modification	lung_metab	IFNAR_KO vs WT	peak_time_call: not significant	28
+effect modification	lung_metab	IFNAR_KO vs WT	peak_time_call: not tested	2358
+effect modification	plasma_metab	IFNAR_KO vs WT	peak_time_call: peak later	1
+effect modification	plasma_metab	IFNAR_KO vs WT	peak_time_call: peak earlier	2
+effect modification	plasma_metab	IFNAR_KO vs WT	peak_time_call: not significant	27
+effect modification	plasma_metab	IFNAR_KO vs WT	peak_time_call: not tested	2300
+effect modification	gut_species	IFNAR_KO vs WT	peak_time_call: peak later	0
+effect modification	gut_species	IFNAR_KO vs WT	peak_time_call: peak earlier	1
+effect modification	gut_species	IFNAR_KO vs WT	peak_time_call: not significant	4
+effect modification	gut_species	IFNAR_KO vs WT	peak_time_call: not tested	273
+effect modification	lung_rna	IFNAR_KO vs WT	size_changed_call: size changed	1839
+effect modification	lung_rna	IFNAR_KO vs WT	size_changed_call: not significant	36590
+effect modification	lung_protein	IFNAR_KO vs WT	size_changed_call: size changed	560
+effect modification	lung_protein	IFNAR_KO vs WT	size_changed_call: not significant	7330
+effect modification	blood_rna	IFNAR_KO vs WT	size_changed_call: size changed	53
+effect modification	blood_rna	IFNAR_KO vs WT	size_changed_call: not significant	33023
+effect modification	lung_metab	IFNAR_KO vs WT	size_changed_call: size changed	23
+effect modification	lung_metab	IFNAR_KO vs WT	size_changed_call: not significant	2381
+effect modification	plasma_metab	IFNAR_KO vs WT	size_changed_call: size changed	4
+effect modification	plasma_metab	IFNAR_KO vs WT	size_changed_call: not significant	2326
+effect modification	gut_species	IFNAR_KO vs WT	size_changed_call: size changed	1
+effect modification	gut_species	IFNAR_KO vs WT	size_changed_call: not significant	277
+separate	lung_rna	WT	features tested	40752
+separate	lung_rna	IFNAR_KO	features tested	39860
+separate	lung_protein	WT	features tested	8198
+separate	lung_protein	IFNAR_KO	features tested	8198
+separate	blood_rna	WT	features tested	34800
+separate	blood_rna	IFNAR_KO	features tested	35030
+separate	mln_rna	IFNAR_KO	features tested	37787
+separate	lung_metab	WT	features tested	5178
+separate	lung_metab	IFNAR_KO	features tested	6153
+separate	plasma_metab	WT	features tested	4957
+separate	plasma_metab	IFNAR_KO	features tested	5737
+separate	gut_species	WT	features tested	278
+separate	gut_species	IFNAR_KO	features tested	278
+effect modification	lung_rna	IFNAR_KO vs WT	features tested	38429
+effect modification	lung_protein	IFNAR_KO vs WT	features tested	8198
+effect modification	blood_rna	IFNAR_KO vs WT	features tested	33076
+effect modification	lung_metab	IFNAR_KO vs WT	features tested	2404
+effect modification	plasma_metab	IFNAR_KO vs WT	features tested	2330
+effect modification	gut_species	IFNAR_KO vs WT	features tested	278
+layer order	lung_protein	WT	gene pairs	7933
+layer order	lung_protein	WT	gene pairs tested	3510
+layer order	lung_protein	IFNAR_KO	gene pairs	7933
+layer order	lung_protein	IFNAR_KO	gene pairs tested	4393
+layer order	lung_protein	receptor	gene pairs	7930
+layer order	lung_protein	receptor	gene pairs tested	1512
+lag	lung_protein	WT	features of the layer	3729
+lag	lung_protein	WT	features of lung RNA	14282
+lag	lung_protein	WT	lag (days)	-0.06777978179827288
+lag	lung_protein	WT	lag lower 95% (days)	-0.27346954680226554
+lag	lung_protein	WT	lag upper 95% (days)	0.1889054859825363
+lag	lung_protein	WT	lag q	1
+lag	lung_protein	WT	lag call	not significant
+lag	blood_rna	WT	features of the layer	8531
+lag	blood_rna	WT	features of lung RNA	14282
+lag	blood_rna	WT	lag (days)	-0.02366641328969482
+lag	blood_rna	WT	lag lower 95% (days)	-0.2029477855225744
+lag	blood_rna	WT	lag upper 95% (days)	0.17270004233780992
+lag	blood_rna	WT	lag q	1
+lag	blood_rna	WT	lag call	not significant
+lag	lung_metab	WT	features of the layer	903
+lag	lung_metab	WT	features of lung RNA	14282
+lag	lung_metab	WT	lag (days)	0.48431855630559706
+lag	lung_metab	WT	lag lower 95% (days)	0.09596499343963404
+lag	lung_metab	WT	lag upper 95% (days)	0.6343557194352379
+lag	lung_metab	WT	lag q	1
+lag	lung_metab	WT	lag call	not significant
+lag	plasma_metab	WT	features of the layer	699
+lag	plasma_metab	WT	features of lung RNA	14282
+lag	plasma_metab	WT	lag (days)	0.2844319545740883
+lag	plasma_metab	WT	lag lower 95% (days)	-0.12606963666392537
+lag	plasma_metab	WT	lag upper 95% (days)	0.45947826335974273
+lag	plasma_metab	WT	lag q	1
+lag	plasma_metab	WT	lag call	not significant
+lag	gut_species	WT	features of the layer	77
+lag	gut_species	WT	features of lung RNA	14282
+lag	gut_species	WT	lag (days)	-0.10501288874171755
+lag	gut_species	WT	lag lower 95% (days)	-0.42753568228233163
+lag	gut_species	WT	lag upper 95% (days)	0.45522967834115924
+lag	gut_species	WT	lag q	1
+lag	gut_species	WT	lag call	not significant
+lag	lung_protein	IFNAR_KO	features of the layer	4633
+lag	lung_protein	IFNAR_KO	features of lung RNA	17692
+lag	lung_protein	IFNAR_KO	lag (days)	1.0207923434615245
+lag	lung_protein	IFNAR_KO	lag lower 95% (days)	0.5764978197522285
+lag	lung_protein	IFNAR_KO	lag upper 95% (days)	1.0682847250818817
+lag	lung_protein	IFNAR_KO	lag q	1
+lag	lung_protein	IFNAR_KO	lag call	not significant
+lag	blood_rna	IFNAR_KO	features of the layer	7275
+lag	blood_rna	IFNAR_KO	features of lung RNA	17692
+lag	blood_rna	IFNAR_KO	lag (days)	0.23243947609363172
+lag	blood_rna	IFNAR_KO	lag lower 95% (days)	-0.12520344351639914
+lag	blood_rna	IFNAR_KO	lag upper 95% (days)	0.5246585918012021
+lag	blood_rna	IFNAR_KO	lag q	1
+lag	blood_rna	IFNAR_KO	lag call	not significant
+lag	lung_metab	IFNAR_KO	features of the layer	549
+lag	lung_metab	IFNAR_KO	features of lung RNA	17692
+lag	lung_metab	IFNAR_KO	lag (days)	0.3114646491130086
+lag	lung_metab	IFNAR_KO	lag lower 95% (days)	0.06088209139975839
+lag	lung_metab	IFNAR_KO	lag upper 95% (days)	0.46004829505403316
+lag	lung_metab	IFNAR_KO	lag q	1
+lag	lung_metab	IFNAR_KO	lag call	not significant
+lag	plasma_metab	IFNAR_KO	features of the layer	512
+lag	plasma_metab	IFNAR_KO	features of lung RNA	17692
+lag	plasma_metab	IFNAR_KO	lag (days)	0.09469088331327602
+lag	plasma_metab	IFNAR_KO	lag lower 95% (days)	-0.46167851066665155
+lag	plasma_metab	IFNAR_KO	lag upper 95% (days)	0.34477462801579695
+lag	plasma_metab	IFNAR_KO	lag q	1
+lag	plasma_metab	IFNAR_KO	lag call	not significant
+lag	gut_species	IFNAR_KO	features of the layer	69
+lag	gut_species	IFNAR_KO	features of lung RNA	17692
+lag	gut_species	IFNAR_KO	lag (days)	0.38956060347728355
+lag	gut_species	IFNAR_KO	lag lower 95% (days)	-0.14450057898844448
+lag	gut_species	IFNAR_KO	lag upper 95% (days)	0.6076359803408264
+lag	gut_species	IFNAR_KO	lag q	1
+lag	gut_species	IFNAR_KO	lag call	not significant
+lag change	lung_protein	IFNAR_KO vs WT	lag in WT (days)	-0.06777978179827288
+lag change	lung_protein	IFNAR_KO vs WT	lag in IFNAR-KO (days)	1.0207923434615245
+lag change	lung_protein	IFNAR_KO vs WT	change of lag (days)	1.0885721252597973
+lag change	lung_protein	IFNAR_KO vs WT	change lower 95% (days)	0.5580203662851762
+lag change	lung_protein	IFNAR_KO vs WT	change upper 95% (days)	1.2509925426657504
+lag change	lung_protein	IFNAR_KO vs WT	features in the smallest set	3729
+lag change	lung_protein	IFNAR_KO vs WT	change q	1
+lag change	lung_protein	IFNAR_KO vs WT	lag change call	not significant
+lag change	blood_rna	IFNAR_KO vs WT	lag in WT (days)	-0.02366641328969482
+lag change	blood_rna	IFNAR_KO vs WT	lag in IFNAR-KO (days)	0.23243947609363172
+lag change	blood_rna	IFNAR_KO vs WT	change of lag (days)	0.25610588938332657
+lag change	blood_rna	IFNAR_KO vs WT	change lower 95% (days)	-0.1688634812898837
+lag change	blood_rna	IFNAR_KO vs WT	change upper 95% (days)	0.6196888778391054
+lag change	blood_rna	IFNAR_KO vs WT	features in the smallest set	7275
+lag change	blood_rna	IFNAR_KO vs WT	change q	1
+lag change	blood_rna	IFNAR_KO vs WT	lag change call	lag unchanged*
+lag change	lung_metab	IFNAR_KO vs WT	lag in WT (days)	0.48431855630559706
+lag change	lung_metab	IFNAR_KO vs WT	lag in IFNAR-KO (days)	0.3114646491130086
+lag change	lung_metab	IFNAR_KO vs WT	change of lag (days)	-0.17285390719258847
+lag change	lung_metab	IFNAR_KO vs WT	change lower 95% (days)	-0.41022623870977576
+lag change	lung_metab	IFNAR_KO vs WT	change upper 95% (days)	0.25519766220295487
+lag change	lung_metab	IFNAR_KO vs WT	features in the smallest set	549
+lag change	lung_metab	IFNAR_KO vs WT	change q	1
+lag change	lung_metab	IFNAR_KO vs WT	lag change call	lag unchanged*
+lag change	plasma_metab	IFNAR_KO vs WT	lag in WT (days)	0.2844319545740883
+lag change	plasma_metab	IFNAR_KO vs WT	lag in IFNAR-KO (days)	0.09469088331327602
+lag change	plasma_metab	IFNAR_KO vs WT	change of lag (days)	-0.1897410712608123
+lag change	plasma_metab	IFNAR_KO vs WT	change lower 95% (days)	-0.7071604789680253
+lag change	plasma_metab	IFNAR_KO vs WT	change upper 95% (days)	0.3451685354159188
+lag change	plasma_metab	IFNAR_KO vs WT	features in the smallest set	512
+lag change	plasma_metab	IFNAR_KO vs WT	change q	1
+lag change	plasma_metab	IFNAR_KO vs WT	lag change call	lag unchanged*
+lag change	gut_species	IFNAR_KO vs WT	lag in WT (days)	-0.10501288874171755
+lag change	gut_species	IFNAR_KO vs WT	lag in IFNAR-KO (days)	0.38956060347728355
+lag change	gut_species	IFNAR_KO vs WT	change of lag (days)	0.4945734922190011
+lag change	gut_species	IFNAR_KO vs WT	change lower 95% (days)	-0.366541587010217
+lag change	gut_species	IFNAR_KO vs WT	change upper 95% (days)	0.8489347047137289
+lag change	gut_species	IFNAR_KO vs WT	features in the smallest set	69
+lag change	gut_species	IFNAR_KO vs WT	change q	1
+lag change	gut_species	IFNAR_KO vs WT	lag change call	lag unchanged*
+design	blood_rna	IFNAR_KO	30,000 TCID50, day 1	3
+design	blood_rna	IFNAR_KO	30,000 TCID50, day 2	3
+design	blood_rna	IFNAR_KO	30,000 TCID50, day 3	3
+design	blood_rna	IFNAR_KO	30,000 TCID50, day 4	3
+design	blood_rna	IFNAR_KO	30,000 TCID50, day 5	3
+design	blood_rna	IFNAR_KO	30,000 TCID50, day 6	3
+design	blood_rna	IFNAR_KO	30,000 TCID50, day 7	3
+design	blood_rna	IFNAR_KO	300 TCID50, day 1	3
+design	blood_rna	IFNAR_KO	300 TCID50, day 2	3
+design	blood_rna	IFNAR_KO	300 TCID50, day 3	3
+design	blood_rna	IFNAR_KO	300 TCID50, day 4	3
+design	blood_rna	IFNAR_KO	300 TCID50, day 5	3
+design	blood_rna	IFNAR_KO	300 TCID50, day 6	3
+design	blood_rna	IFNAR_KO	300 TCID50, day 7	3
+design	blood_rna	WT	30,000 TCID50, day 1	3
+design	blood_rna	WT	30,000 TCID50, day 2	3
+design	blood_rna	WT	30,000 TCID50, day 3	3
+design	blood_rna	WT	30,000 TCID50, day 4	3
+design	blood_rna	WT	30,000 TCID50, day 5	3
+design	blood_rna	WT	30,000 TCID50, day 6	3
+design	blood_rna	WT	30,000 TCID50, day 7	3
+design	blood_rna	WT	300 TCID50, day 1	3
+design	blood_rna	WT	300 TCID50, day 2	3
+design	blood_rna	WT	300 TCID50, day 3	3
+design	blood_rna	WT	300 TCID50, day 4	3
+design	blood_rna	WT	300 TCID50, day 5	3
+design	blood_rna	WT	300 TCID50, day 6	3
+design	blood_rna	WT	300 TCID50, day 7	3
+design	gut_species	IFNAR_KO	30,000 TCID50, day 1	3
+design	gut_species	IFNAR_KO	30,000 TCID50, day 2	3
+design	gut_species	IFNAR_KO	30,000 TCID50, day 3	3
+design	gut_species	IFNAR_KO	30,000 TCID50, day 4	3
+design	gut_species	IFNAR_KO	30,000 TCID50, day 5	3
+design	gut_species	IFNAR_KO	30,000 TCID50, day 6	3
+design	gut_species	IFNAR_KO	30,000 TCID50, day 7	3
+design	gut_species	IFNAR_KO	300 TCID50, day 1	3
+design	gut_species	IFNAR_KO	300 TCID50, day 2	3
+design	gut_species	IFNAR_KO	300 TCID50, day 3	3
+design	gut_species	IFNAR_KO	300 TCID50, day 4	3
+design	gut_species	IFNAR_KO	300 TCID50, day 5	3
+design	gut_species	IFNAR_KO	300 TCID50, day 6	3
+design	gut_species	IFNAR_KO	300 TCID50, day 7	3
+design	gut_species	WT	30,000 TCID50, day 1	3
+design	gut_species	WT	30,000 TCID50, day 2	3
+design	gut_species	WT	30,000 TCID50, day 3	3
+design	gut_species	WT	30,000 TCID50, day 4	3
+design	gut_species	WT	30,000 TCID50, day 5	3
+design	gut_species	WT	30,000 TCID50, day 6	3
+design	gut_species	WT	30,000 TCID50, day 7	3
+design	gut_species	WT	300 TCID50, day 1	3
+design	gut_species	WT	300 TCID50, day 2	3
+design	gut_species	WT	300 TCID50, day 3	3
+design	gut_species	WT	300 TCID50, day 4	3
+design	gut_species	WT	300 TCID50, day 5	3
+design	gut_species	WT	300 TCID50, day 6	3
+design	gut_species	WT	300 TCID50, day 7	3
+design	lung_metab	IFNAR_KO	30,000 TCID50, day 1	3
+design	lung_metab	IFNAR_KO	30,000 TCID50, day 2	2
+design	lung_metab	IFNAR_KO	30,000 TCID50, day 3	2
+design	lung_metab	IFNAR_KO	30,000 TCID50, day 4	3
+design	lung_metab	IFNAR_KO	30,000 TCID50, day 5	3
+design	lung_metab	IFNAR_KO	30,000 TCID50, day 6	3
+design	lung_metab	IFNAR_KO	30,000 TCID50, day 7	3
+design	lung_metab	IFNAR_KO	300 TCID50, day 1	3
+design	lung_metab	IFNAR_KO	300 TCID50, day 2	3
+design	lung_metab	IFNAR_KO	300 TCID50, day 3	3
+design	lung_metab	IFNAR_KO	300 TCID50, day 4	3
+design	lung_metab	IFNAR_KO	300 TCID50, day 5	3
+design	lung_metab	IFNAR_KO	300 TCID50, day 6	3
+design	lung_metab	IFNAR_KO	300 TCID50, day 7	3
+design	lung_metab	WT	30,000 TCID50, day 1	3
+design	lung_metab	WT	30,000 TCID50, day 2	3
+design	lung_metab	WT	30,000 TCID50, day 3	3
+design	lung_metab	WT	30,000 TCID50, day 4	3
+design	lung_metab	WT	30,000 TCID50, day 5	3
+design	lung_metab	WT	30,000 TCID50, day 6	3
+design	lung_metab	WT	30,000 TCID50, day 7	3
+design	lung_metab	WT	300 TCID50, day 1	3
+design	lung_metab	WT	300 TCID50, day 2	3
+design	lung_metab	WT	300 TCID50, day 3	3
+design	lung_metab	WT	300 TCID50, day 4	3
+design	lung_metab	WT	300 TCID50, day 5	3
+design	lung_metab	WT	300 TCID50, day 6	3
+design	lung_metab	WT	300 TCID50, day 7	3
+design	lung_protein	IFNAR_KO	30,000 TCID50, day 1	3
+design	lung_protein	IFNAR_KO	30,000 TCID50, day 2	2
+design	lung_protein	IFNAR_KO	30,000 TCID50, day 3	2
+design	lung_protein	IFNAR_KO	30,000 TCID50, day 4	3
+design	lung_protein	IFNAR_KO	30,000 TCID50, day 5	3
+design	lung_protein	IFNAR_KO	30,000 TCID50, day 6	3
+design	lung_protein	IFNAR_KO	30,000 TCID50, day 7	3
+design	lung_protein	IFNAR_KO	300 TCID50, day 1	3
+design	lung_protein	IFNAR_KO	300 TCID50, day 2	3
+design	lung_protein	IFNAR_KO	300 TCID50, day 3	3
+design	lung_protein	IFNAR_KO	300 TCID50, day 4	3
+design	lung_protein	IFNAR_KO	300 TCID50, day 5	3
+design	lung_protein	IFNAR_KO	300 TCID50, day 6	3
+design	lung_protein	IFNAR_KO	300 TCID50, day 7	3
+design	lung_protein	WT	30,000 TCID50, day 1	3
+design	lung_protein	WT	30,000 TCID50, day 2	3
+design	lung_protein	WT	30,000 TCID50, day 3	3
+design	lung_protein	WT	30,000 TCID50, day 4	3
+design	lung_protein	WT	30,000 TCID50, day 5	3
+design	lung_protein	WT	30,000 TCID50, day 6	3
+design	lung_protein	WT	30,000 TCID50, day 7	3
+design	lung_protein	WT	300 TCID50, day 1	3
+design	lung_protein	WT	300 TCID50, day 2	3
+design	lung_protein	WT	300 TCID50, day 3	3
+design	lung_protein	WT	300 TCID50, day 4	3
+design	lung_protein	WT	300 TCID50, day 5	3
+design	lung_protein	WT	300 TCID50, day 6	3
+design	lung_protein	WT	300 TCID50, day 7	3
+design	lung_rna	IFNAR_KO	30,000 TCID50, day 1	3
+design	lung_rna	IFNAR_KO	30,000 TCID50, day 2	2
+design	lung_rna	IFNAR_KO	30,000 TCID50, day 3	2
+design	lung_rna	IFNAR_KO	30,000 TCID50, day 4	3
+design	lung_rna	IFNAR_KO	30,000 TCID50, day 5	3
+design	lung_rna	IFNAR_KO	30,000 TCID50, day 6	3
+design	lung_rna	IFNAR_KO	30,000 TCID50, day 7	3
+design	lung_rna	IFNAR_KO	300 TCID50, day 1	3
+design	lung_rna	IFNAR_KO	300 TCID50, day 2	3
+design	lung_rna	IFNAR_KO	300 TCID50, day 3	3
+design	lung_rna	IFNAR_KO	300 TCID50, day 4	3
+design	lung_rna	IFNAR_KO	300 TCID50, day 5	3
+design	lung_rna	IFNAR_KO	300 TCID50, day 6	3
+design	lung_rna	IFNAR_KO	300 TCID50, day 7	3
+design	lung_rna	WT	30,000 TCID50, day 1	3
+design	lung_rna	WT	30,000 TCID50, day 2	3
+design	lung_rna	WT	30,000 TCID50, day 3	3
+design	lung_rna	WT	30,000 TCID50, day 4	3
+design	lung_rna	WT	30,000 TCID50, day 5	3
+design	lung_rna	WT	30,000 TCID50, day 6	3
+design	lung_rna	WT	30,000 TCID50, day 7	3
+design	lung_rna	WT	300 TCID50, day 1	3
+design	lung_rna	WT	300 TCID50, day 2	3
+design	lung_rna	WT	300 TCID50, day 3	3
+design	lung_rna	WT	300 TCID50, day 4	3
+design	lung_rna	WT	300 TCID50, day 5	3
+design	lung_rna	WT	300 TCID50, day 6	3
+design	lung_rna	WT	300 TCID50, day 7	3
+design	mln_rna	IFNAR_KO	30,000 TCID50, day 1	3
+design	mln_rna	IFNAR_KO	30,000 TCID50, day 3	3
+design	mln_rna	IFNAR_KO	30,000 TCID50, day 4	3
+design	mln_rna	IFNAR_KO	30,000 TCID50, day 5	3
+design	mln_rna	IFNAR_KO	30,000 TCID50, day 6	3
+design	mln_rna	IFNAR_KO	30,000 TCID50, day 7	3
+design	mln_rna	IFNAR_KO	300 TCID50, day 1	3
+design	mln_rna	IFNAR_KO	300 TCID50, day 3	3
+design	mln_rna	IFNAR_KO	300 TCID50, day 4	3
+design	mln_rna	IFNAR_KO	300 TCID50, day 5	3
+design	mln_rna	IFNAR_KO	300 TCID50, day 6	3
+design	mln_rna	IFNAR_KO	300 TCID50, day 7	3
+design	mln_rna	WT	30,000 TCID50, day 2	3
+design	mln_rna	WT	30,000 TCID50, day 3	3
+design	mln_rna	WT	30,000 TCID50, day 4	3
+design	mln_rna	WT	30,000 TCID50, day 5	3
+design	mln_rna	WT	30,000 TCID50, day 6	3
+design	mln_rna	WT	30,000 TCID50, day 7	3
+design	mln_rna	WT	300 TCID50, day 3	3
+design	mln_rna	WT	300 TCID50, day 4	3
+design	mln_rna	WT	300 TCID50, day 5	3
+design	mln_rna	WT	300 TCID50, day 6	3
+design	mln_rna	WT	300 TCID50, day 7	3
+design	plasma_metab	IFNAR_KO	30,000 TCID50, day 1	3
+design	plasma_metab	IFNAR_KO	30,000 TCID50, day 2	3
+design	plasma_metab	IFNAR_KO	30,000 TCID50, day 3	3
+design	plasma_metab	IFNAR_KO	30,000 TCID50, day 4	3
+design	plasma_metab	IFNAR_KO	30,000 TCID50, day 5	3
+design	plasma_metab	IFNAR_KO	30,000 TCID50, day 6	3
+design	plasma_metab	IFNAR_KO	30,000 TCID50, day 7	3
+design	plasma_metab	IFNAR_KO	300 TCID50, day 1	3
+design	plasma_metab	IFNAR_KO	300 TCID50, day 2	3
+design	plasma_metab	IFNAR_KO	300 TCID50, day 3	3
+design	plasma_metab	IFNAR_KO	300 TCID50, day 4	3
+design	plasma_metab	IFNAR_KO	300 TCID50, day 5	3
+design	plasma_metab	IFNAR_KO	300 TCID50, day 6	3
+design	plasma_metab	IFNAR_KO	300 TCID50, day 7	3
+design	plasma_metab	WT	30,000 TCID50, day 1	3
+design	plasma_metab	WT	30,000 TCID50, day 2	3
+design	plasma_metab	WT	30,000 TCID50, day 3	3
+design	plasma_metab	WT	30,000 TCID50, day 4	3
+design	plasma_metab	WT	30,000 TCID50, day 5	3
+design	plasma_metab	WT	30,000 TCID50, day 6	3
+design	plasma_metab	WT	30,000 TCID50, day 7	3
+design	plasma_metab	WT	300 TCID50, day 1	3
+design	plasma_metab	WT	300 TCID50, day 2	3
+design	plasma_metab	WT	300 TCID50, day 3	3
+design	plasma_metab	WT	300 TCID50, day 4	3
+design	plasma_metab	WT	300 TCID50, day 5	3
+design	plasma_metab	WT	300 TCID50, day 6	3
+design	plasma_metab	WT	300 TCID50, day 7	3
+summary	lung_rna	WT	features tested	40,752
+summary	lung_rna	WT	divergence	10,051 / 40,752 (24.7%)
+summary	lung_rna	WT	pre-existing difference	0 / 40,752 (0.0%)
+summary	lung_rna	WT	divergence time began in an interval	0 / 10,051 (0.0%)
+summary	lung_rna	WT	divergence time at or before t_1	2 / 10,051 (0.0%)
+summary	lung_rna	WT	difference persistent	2,842 / 10,051 (28.3%)
+summary	lung_rna	WT	difference transient	189 / 10,051 (1.9%)
+summary	lung_rna	WT	difference undetermined	7,020 / 10,051 (69.8%)
+summary	lung_rna	WT	response sustained	7,196 / 14,897 (48.3%)
+summary	lung_rna	WT	response back to baseline	1 / 14,897 (0.0%)
+summary	lung_rna	IFNAR_KO	features tested	39,860
+summary	lung_rna	IFNAR_KO	divergence	12,644 / 39,860 (31.7%)
+summary	lung_rna	IFNAR_KO	pre-existing difference	2 / 39,860 (0.0%)
+summary	lung_rna	IFNAR_KO	divergence time began in an interval	0 / 12,644 (0.0%)
+summary	lung_rna	IFNAR_KO	divergence time at or before t_1	12 / 12,644 (0.1%)
+summary	lung_rna	IFNAR_KO	difference persistent	4,379 / 12,644 (34.6%)
+summary	lung_rna	IFNAR_KO	difference transient	123 / 12,644 (1.0%)
+summary	lung_rna	IFNAR_KO	difference undetermined	8,142 / 12,644 (64.4%)
+summary	lung_rna	IFNAR_KO	response sustained	7,861 / 16,527 (47.6%)
+summary	lung_rna	IFNAR_KO	response back to baseline	11 / 16,527 (0.1%)
+summary	lung_protein	WT	features tested	8,198
+summary	lung_protein	WT	divergence	3,524 / 8,198 (43.0%)
+summary	lung_protein	WT	pre-existing difference	1 / 8,198 (0.0%)
+summary	lung_protein	WT	divergence time began in an interval	0 / 3,524 (0.0%)
+summary	lung_protein	WT	divergence time at or before t_1	11 / 3,524 (0.3%)
+summary	lung_protein	WT	difference persistent	885 / 3,524 (25.1%)
+summary	lung_protein	WT	difference transient	29 / 3,524 (0.8%)
+summary	lung_protein	WT	difference undetermined	2,610 / 3,524 (74.1%)
+summary	lung_protein	WT	response sustained	2,537 / 4,826 (52.6%)
+summary	lung_protein	WT	response back to baseline	0 / 4,826 (0.0%)
+summary	lung_protein	IFNAR_KO	features tested	8,198
+summary	lung_protein	IFNAR_KO	divergence	4,410 / 8,198 (53.8%)
+summary	lung_protein	IFNAR_KO	pre-existing difference	0 / 8,198 (0.0%)
+summary	lung_protein	IFNAR_KO	divergence time began in an interval	0 / 4,410 (0.0%)
+summary	lung_protein	IFNAR_KO	divergence time at or before t_1	0 / 4,410 (0.0%)
+summary	lung_protein	IFNAR_KO	difference persistent	1,174 / 4,410 (26.6%)
+summary	lung_protein	IFNAR_KO	difference transient	32 / 4,410 (0.7%)
+summary	lung_protein	IFNAR_KO	difference undetermined	3,204 / 4,410 (72.7%)
+summary	lung_protein	IFNAR_KO	response sustained	3,008 / 5,408 (55.6%)
+summary	lung_protein	IFNAR_KO	response back to baseline	1 / 5,408 (0.0%)
+summary	blood_rna	WT	features tested	34,800
+summary	blood_rna	WT	divergence	3,853 / 34,800 (11.1%)
+summary	blood_rna	WT	pre-existing difference	0 / 34,800 (0.0%)
+summary	blood_rna	WT	divergence time began in an interval	0 / 3,853 (0.0%)
+summary	blood_rna	WT	divergence time at or before t_1	0 / 3,853 (0.0%)
+summary	blood_rna	WT	difference persistent	425 / 3,853 (11.0%)
+summary	blood_rna	WT	difference transient	80 / 3,853 (2.1%)
+summary	blood_rna	WT	difference undetermined	3,348 / 3,853 (86.9%)
+summary	blood_rna	WT	response sustained	2,713 / 10,538 (25.7%)
+summary	blood_rna	WT	response back to baseline	3 / 10,538 (0.0%)
+summary	blood_rna	IFNAR_KO	features tested	35,030
+summary	blood_rna	IFNAR_KO	divergence	2,296 / 35,030 (6.6%)
+summary	blood_rna	IFNAR_KO	pre-existing difference	0 / 35,030 (0.0%)
+summary	blood_rna	IFNAR_KO	divergence time began in an interval	0 / 2,296 (0.0%)
+summary	blood_rna	IFNAR_KO	divergence time at or before t_1	0 / 2,296 (0.0%)
+summary	blood_rna	IFNAR_KO	difference persistent	135 / 2,296 (5.9%)
+summary	blood_rna	IFNAR_KO	difference transient	3 / 2,296 (0.1%)
+summary	blood_rna	IFNAR_KO	difference undetermined	2,158 / 2,296 (94.0%)
+summary	blood_rna	IFNAR_KO	response sustained	1,508 / 7,850 (19.2%)
+summary	blood_rna	IFNAR_KO	response back to baseline	0 / 7,850 (0.0%)
+summary	mln_rna	IFNAR_KO	features tested	37,787
+summary	mln_rna	IFNAR_KO	divergence	98 / 37,787 (0.3%)
+summary	mln_rna	IFNAR_KO	pre-existing difference	0 / 37,787 (0.0%)
+summary	mln_rna	IFNAR_KO	divergence time began in an interval	0 / 98 (0.0%)
+summary	mln_rna	IFNAR_KO	divergence time at or before t_1	80 / 98 (81.6%)
+summary	mln_rna	IFNAR_KO	difference persistent	7 / 98 (7.1%)
+summary	mln_rna	IFNAR_KO	difference transient	1 / 98 (1.0%)
+summary	mln_rna	IFNAR_KO	difference undetermined	90 / 98 (91.8%)
+summary	mln_rna	IFNAR_KO	response sustained	2,475 / 10,089 (24.5%)
+summary	mln_rna	IFNAR_KO	response back to baseline	0 / 10,089 (0.0%)
+summary	lung_metab	WT	features tested	5,178
+summary	lung_metab	WT	divergence	1,743 / 5,178 (33.7%)
+summary	lung_metab	WT	pre-existing difference	239 / 5,178 (4.6%)
+summary	lung_metab	WT	divergence time began in an interval	2 / 1,743 (0.1%)
+summary	lung_metab	WT	divergence time at or before t_1	124 / 1,743 (7.1%)
+summary	lung_metab	WT	difference persistent	339 / 1,743 (19.4%)
+summary	lung_metab	WT	difference transient	15 / 1,743 (0.9%)
+summary	lung_metab	WT	difference undetermined	1,389 / 1,743 (79.7%)
+summary	lung_metab	WT	response sustained	551 / 2,017 (27.3%)
+summary	lung_metab	WT	response back to baseline	0 / 2,017 (0.0%)
+summary	lung_metab	IFNAR_KO	features tested	6,153
+summary	lung_metab	IFNAR_KO	divergence	823 / 6,153 (13.4%)
+summary	lung_metab	IFNAR_KO	pre-existing difference	92 / 6,153 (1.5%)
+summary	lung_metab	IFNAR_KO	divergence time began in an interval	0 / 823 (0.0%)
+summary	lung_metab	IFNAR_KO	divergence time at or before t_1	63 / 823 (7.7%)
+summary	lung_metab	IFNAR_KO	difference persistent	74 / 823 (9.0%)
+summary	lung_metab	IFNAR_KO	difference transient	7 / 823 (0.9%)
+summary	lung_metab	IFNAR_KO	difference undetermined	742 / 823 (90.2%)
+summary	lung_metab	IFNAR_KO	response sustained	294 / 1,273 (23.1%)
+summary	lung_metab	IFNAR_KO	response back to baseline	1 / 1,273 (0.1%)
+summary	plasma_metab	WT	features tested	4,957
+summary	plasma_metab	WT	divergence	1,022 / 4,957 (20.6%)
+summary	plasma_metab	WT	pre-existing difference	93 / 4,957 (1.9%)
+summary	plasma_metab	WT	divergence time began in an interval	0 / 1,022 (0.0%)
+summary	plasma_metab	WT	divergence time at or before t_1	71 / 1,022 (6.9%)
+summary	plasma_metab	WT	difference persistent	66 / 1,022 (6.5%)
+summary	plasma_metab	WT	difference transient	18 / 1,022 (1.8%)
+summary	plasma_metab	WT	difference undetermined	938 / 1,022 (91.8%)
+summary	plasma_metab	WT	response sustained	170 / 1,049 (16.2%)
+summary	plasma_metab	WT	response back to baseline	0 / 1,049 (0.0%)
+summary	plasma_metab	IFNAR_KO	features tested	5,737
+summary	plasma_metab	IFNAR_KO	divergence	776 / 5,737 (13.5%)
+summary	plasma_metab	IFNAR_KO	pre-existing difference	46 / 5,737 (0.8%)
+summary	plasma_metab	IFNAR_KO	divergence time began in an interval	0 / 776 (0.0%)
+summary	plasma_metab	IFNAR_KO	divergence time at or before t_1	29 / 776 (3.7%)
+summary	plasma_metab	IFNAR_KO	difference persistent	53 / 776 (6.8%)
+summary	plasma_metab	IFNAR_KO	difference transient	6 / 776 (0.8%)
+summary	plasma_metab	IFNAR_KO	difference undetermined	717 / 776 (92.4%)
+summary	plasma_metab	IFNAR_KO	response sustained	89 / 847 (10.5%)
+summary	plasma_metab	IFNAR_KO	response back to baseline	0 / 847 (0.0%)
+summary	gut_species	WT	features tested	278
+summary	gut_species	WT	divergence	85 / 278 (30.6%)
+summary	gut_species	WT	pre-existing difference	24 / 278 (8.6%)
+summary	gut_species	WT	divergence time began in an interval	0 / 85 (0.0%)
+summary	gut_species	WT	divergence time at or before t_1	4 / 85 (4.7%)
+summary	gut_species	WT	difference persistent	9 / 85 (10.6%)
+summary	gut_species	WT	difference transient	0 / 85 (0.0%)
+summary	gut_species	WT	difference undetermined	76 / 85 (89.4%)
+summary	gut_species	WT	response sustained	2 / 18 (11.1%)
+summary	gut_species	WT	response back to baseline	0 / 18 (0.0%)
+summary	gut_species	IFNAR_KO	features tested	278
+summary	gut_species	IFNAR_KO	divergence	51 / 278 (18.3%)
+summary	gut_species	IFNAR_KO	pre-existing difference	18 / 278 (6.5%)
+summary	gut_species	IFNAR_KO	divergence time began in an interval	0 / 51 (0.0%)
+summary	gut_species	IFNAR_KO	divergence time at or before t_1	10 / 51 (19.6%)
+summary	gut_species	IFNAR_KO	difference persistent	7 / 51 (13.7%)
+summary	gut_species	IFNAR_KO	difference transient	1 / 51 (2.0%)
+summary	gut_species	IFNAR_KO	difference undetermined	43 / 51 (84.3%)
+summary	gut_species	IFNAR_KO	response sustained	2 / 16 (12.5%)
+summary	gut_species	IFNAR_KO	response back to baseline	0 / 16 (0.0%)
+gene	lung_protein	WT	NPR2: change_point_a	2
+gene	lung_protein	WT	NPR2: change_point_b	2
+gene	lung_protein	WT	NPR2: layer_order_call	not significant
+gene	lung_protein	WT	NPR2: layer_order_q	1
+gene	lung_protein	WT	NPR2: same_sampling_interval_q	1
+gene	lung_protein	IFNAR_KO	NPR2: change_point_a	2
+gene	lung_protein	IFNAR_KO	NPR2: change_point_b	6
+gene	lung_protein	IFNAR_KO	NPR2: layer_order_call	not significant
+gene	lung_protein	IFNAR_KO	NPR2: layer_order_q	0.20096293628992884
+gene	lung_protein	IFNAR_KO	NPR2: same_sampling_interval_q	1
+gene	lung_protein	receptor	NPR2: change_point_a	
+gene	lung_protein	receptor	NPR2: change_point_b	2
+gene	lung_protein	receptor	NPR2: layer_order_call	not tested
+gene	lung_protein	receptor	NPR2: layer_order_q	
+gene	lung_protein	receptor	NPR2: same_sampling_interval_q	
+design	mln_rna	IFNAR_KO	30,000 TCID50, day 2	0
+design	mln_rna	IFNAR_KO	300 TCID50, day 2	0
+design	mln_rna	WT	30,000 TCID50, day 1	0
+design	mln_rna	WT	300 TCID50, day 1	0
+design	mln_rna	WT	300 TCID50, day 2	0
+effect modification	lung_protein	IFNAR_KO vs WT	size_changed_call: not tested	308

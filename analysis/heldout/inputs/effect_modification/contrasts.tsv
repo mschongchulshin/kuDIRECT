@@ -1,0 +1,4 @@
+cid	gse	intervention	second_intervention	n_samples	n_features
+GSE71766_flu_by_rv	GSE71766	influenza H1N1 (ctrl = absent, trt = present)	rhinovirus RV16 (L1 = absent, L2 = present)	180	1000
+GSE71766_rv_by_flu	GSE71766	rhinovirus RV16 (ctrl = absent, trt = present)	influenza H1N1 (L1 = absent, L2 = present)	180	1000
+GSE26600_mam_by_mgmt	GSE26600	methylazoxymethanol (ctrl = vehicle)	genotype (L1 = wild-type, L2 = mgmt-/-)	94	1000

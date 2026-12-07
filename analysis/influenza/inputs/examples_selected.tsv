@@ -1,0 +1,16 @@
+value	test	layer	genotype	feature_id	name	named	call
+divergence at any time point	Divergence test	lung_protein	WT	Q64345	Ifit3	True	divergence
+time points with a difference	Divergence test	gut_species	IFNAR_KO	g__Enterococcus;s__Enterococcus_faecalis	Enterococcus_faecalis	True	difference at 3, 4, 5, 6, 7
+pre-existing difference	Divergence test	lung_metab	IFNAR_KO	MW0063386	Bovinic acid	True	pre-existing
+divergence time	Change point test	lung_protein	WT	Q2EMV9	Parp14	True	not significant
+onset time	Change point test	lung_protein	WT	Q64345	Ifit3	True	began in (1, 2]
+order of onset and divergence	Change point test	gut_species	WT	g__Staphylococcus;s__Staphylococcus_xylosus	Staphylococcus_xylosus	True	same sampling interval
+lag between omics layers	Change point test	lung_protein	IFNAR_KO	lung_protein	lung_protein	True	lag
+lag changed by a second intervention	Change point test	lung_protein	IFNAR_KO vs WT	lung_protein	lung_protein	True	lag changed
+order of one feature between layers	Change point test	lung_rna vs lung_protein	WT	ENSMUSG00000046805 / A1L314	MPEG1	True	same sampling interval
+difference transient or persistent	Persistence test	lung_rna	WT	ENSMUSG00000068323	Slc4a5	True	difference persistent
+response back to baseline or sustained	Persistence test	lung_protein	WT	P0DOV2	Ifi204	True	response sustained
+difference changed by a second intervention	Effect modification test	lung_rna	WT vs IFNAR_KO	ENSMUSG00000004952	Rasa4	True	difference changed
+time points of the changed difference	Effect modification test	plasma_metab	WT vs IFNAR_KO	MW0158168	Trp-His-Trp	True	changed difference at 2, 3, 4, 5, 6, 7
+peak time of the difference changed	Effect modification test	lung_protein	WT vs IFNAR_KO	Q9WVC3	Cav2	True	peak later
+size of the difference changed	Effect modification test	lung_protein	WT vs IFNAR_KO	Q8K4Z3	Naxe	True	size changed

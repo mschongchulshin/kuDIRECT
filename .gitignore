@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv*/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+*pytest_cache*/
+pytest-of-*/
+.pytest_tmp/
+# executed notebook copies, editor and system files, logs
+*_executed.ipynb
+*.nbconvert.ipynb
+Untitled*.ipynb
+.vscode/
+.idea/
+Thumbs.db
+*.log
+*.tmp

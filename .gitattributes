@@ -1,0 +1,2 @@
+# The inputs and records under analysis/ have recorded hashes: they are stored byte for byte, without line-end conversion.
+analysis/** -text

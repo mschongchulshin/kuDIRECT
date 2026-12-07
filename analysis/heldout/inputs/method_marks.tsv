@@ -1,0 +1,151 @@
+row	method	mark
+Divergence at any time point	kuDIRECT	2
+Divergence at any time point	limma	2
+Divergence at any time point	edgeR	2
+Divergence at any time point	DESeq2	2
+Divergence at any time point	cpam	2
+Divergence at any time point	DEtime	3
+Divergence at any time point	maSigPro	3
+Divergence at any time point	ImpulseDE2	2
+Divergence at any time point	Trendy	0
+Divergence at any time point	splineTimeR	2
+Time points with a difference	kuDIRECT	2
+Time points with a difference	limma	2
+Time points with a difference	edgeR	2
+Time points with a difference	DESeq2	2
+Time points with a difference	cpam	0
+Time points with a difference	DEtime	0
+Time points with a difference	maSigPro	0
+Time points with a difference	ImpulseDE2	0
+Time points with a difference	Trendy	0
+Time points with a difference	splineTimeR	0
+Pre-existing difference	kuDIRECT	2
+Pre-existing difference	limma	2
+Pre-existing difference	edgeR	2
+Pre-existing difference	DESeq2	2
+Pre-existing difference	cpam	0
+Pre-existing difference	DEtime	0
+Pre-existing difference	maSigPro	3
+Pre-existing difference	ImpulseDE2	0
+Pre-existing difference	Trendy	0
+Pre-existing difference	splineTimeR	0
+Divergence time	kuDIRECT	2
+Divergence time	limma	1
+Divergence time	edgeR	1
+Divergence time	DESeq2	1
+Divergence time	cpam	3
+Divergence time	DEtime	3
+Divergence time	maSigPro	0
+Divergence time	ImpulseDE2	0
+Divergence time	Trendy	0
+Divergence time	splineTimeR	0
+Onset time	kuDIRECT	2
+Onset time	limma	1
+Onset time	edgeR	1
+Onset time	DESeq2	1
+Onset time	cpam	3
+Onset time	DEtime	0
+Onset time	maSigPro	0
+Onset time	ImpulseDE2	3
+Onset time	Trendy	3
+Onset time	splineTimeR	0
+Order of onset and divergence	kuDIRECT	2
+Order of onset and divergence	limma	1
+Order of onset and divergence	edgeR	1
+Order of onset and divergence	DESeq2	1
+Order of onset and divergence	cpam	1
+Order of onset and divergence	DEtime	0
+Order of onset and divergence	maSigPro	0
+Order of onset and divergence	ImpulseDE2	0
+Order of onset and divergence	Trendy	0
+Order of onset and divergence	splineTimeR	0
+Lag between omics layers	kuDIRECT	2
+Lag between omics layers	limma	1
+Lag between omics layers	edgeR	1
+Lag between omics layers	DESeq2	1
+Lag between omics layers	cpam	1
+Lag between omics layers	DEtime	1
+Lag between omics layers	maSigPro	0
+Lag between omics layers	ImpulseDE2	0
+Lag between omics layers	Trendy	0
+Lag between omics layers	splineTimeR	0
+Lag changed by a second intervention	kuDIRECT	2
+Lag changed by a second intervention	limma	1
+Lag changed by a second intervention	edgeR	1
+Lag changed by a second intervention	DESeq2	1
+Lag changed by a second intervention	cpam	1
+Lag changed by a second intervention	DEtime	1
+Lag changed by a second intervention	maSigPro	0
+Lag changed by a second intervention	ImpulseDE2	0
+Lag changed by a second intervention	Trendy	0
+Lag changed by a second intervention	splineTimeR	0
+Order of one feature between layers	kuDIRECT	2
+Order of one feature between layers	limma	1
+Order of one feature between layers	edgeR	1
+Order of one feature between layers	DESeq2	1
+Order of one feature between layers	cpam	0
+Order of one feature between layers	DEtime	0
+Order of one feature between layers	maSigPro	0
+Order of one feature between layers	ImpulseDE2	0
+Order of one feature between layers	Trendy	0
+Order of one feature between layers	splineTimeR	0
+Difference transient or persistent	kuDIRECT	2
+Difference transient or persistent	limma	1
+Difference transient or persistent	edgeR	1
+Difference transient or persistent	DESeq2	1
+Difference transient or persistent	cpam	3
+Difference transient or persistent	DEtime	0
+Difference transient or persistent	maSigPro	0
+Difference transient or persistent	ImpulseDE2	0
+Difference transient or persistent	Trendy	0
+Difference transient or persistent	splineTimeR	0
+Response back to baseline or sustained	kuDIRECT	2
+Response back to baseline or sustained	limma	1
+Response back to baseline or sustained	edgeR	1
+Response back to baseline or sustained	DESeq2	1
+Response back to baseline or sustained	cpam	3
+Response back to baseline or sustained	DEtime	0
+Response back to baseline or sustained	maSigPro	0
+Response back to baseline or sustained	ImpulseDE2	2
+Response back to baseline or sustained	Trendy	3
+Response back to baseline or sustained	splineTimeR	0
+Difference changed by a second intervention	kuDIRECT	2
+Difference changed by a second intervention	limma	2
+Difference changed by a second intervention	edgeR	2
+Difference changed by a second intervention	DESeq2	2
+Difference changed by a second intervention	cpam	0
+Difference changed by a second intervention	DEtime	0
+Difference changed by a second intervention	maSigPro	3
+Difference changed by a second intervention	ImpulseDE2	0
+Difference changed by a second intervention	Trendy	0
+Difference changed by a second intervention	splineTimeR	0
+Time points of the changed difference	kuDIRECT	2
+Time points of the changed difference	limma	2
+Time points of the changed difference	edgeR	2
+Time points of the changed difference	DESeq2	2
+Time points of the changed difference	cpam	0
+Time points of the changed difference	DEtime	0
+Time points of the changed difference	maSigPro	0
+Time points of the changed difference	ImpulseDE2	0
+Time points of the changed difference	Trendy	0
+Time points of the changed difference	splineTimeR	0
+Peak time of the difference changed	kuDIRECT	2
+Peak time of the difference changed	limma	1
+Peak time of the difference changed	edgeR	1
+Peak time of the difference changed	DESeq2	1
+Peak time of the difference changed	cpam	1
+Peak time of the difference changed	DEtime	0
+Peak time of the difference changed	maSigPro	0
+Peak time of the difference changed	ImpulseDE2	0
+Peak time of the difference changed	Trendy	0
+Peak time of the difference changed	splineTimeR	0
+Size of the difference changed	kuDIRECT	2
+Size of the difference changed	limma	1
+Size of the difference changed	edgeR	1
+Size of the difference changed	DESeq2	1
+Size of the difference changed	cpam	0
+Size of the difference changed	DEtime	0
+Size of the difference changed	maSigPro	0
+Size of the difference changed	ImpulseDE2	0
+Size of the difference changed	Trendy	0
+Size of the difference changed	splineTimeR	0

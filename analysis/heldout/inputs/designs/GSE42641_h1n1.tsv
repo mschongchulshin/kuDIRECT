@@ -1,0 +1,57 @@
+gsm	group	contrast_group	time	replicate	analysed_d0	analysed_d1	analysed_d2	analysed_d3	analysed_d4	analysed_d5	analysed_d6	analysed_d7	analysed_d8	analysed_d9	analysed_d10	analysed_d11	analysed_d12	analysed_d13	analysed_d14	analysed_d15	analysed_d16	analysed_d17	analysed_d18	analysed_d19
+GSM1047011	sham	control	24.0	1	0	0	1	1	1	1	1	1	0	0	0	0	0	1	0	1	1	0	0	0
+GSM1047015	h1n1 influenza a tx91 (10^6pfu)	case	24.0	1	0	1	0	0	1	0	1	1	1	0	0	0	0	1	1	0	1	1	1	0
+GSM1047016	sham	control	24.0	2	0	1	0	0	1	1	0	0	0	1	1	1	0	1	1	0	1	0	0	1
+GSM1047020	h1n1 influenza a tx91 (10^6pfu)	case	24.0	2	0	1	0	0	1	1	0	0	0	0	1	1	1	0	0	0	0	1	0	1
+GSM1047021	sham	control	24.0	3	1	1	1	0	0	0	0	1	0	1	0	1	1	0	0	0	0	0	1	0
+GSM1047025	h1n1 influenza a tx91 (10^6pfu)	case	24.0	3	1	0	1	1	1	1	1	0	0	0	0	0	0	1	0	1	0	0	1	1
+GSM1047026	sham	control	24.0	4	0	0	0	0	0	1	0	0	1	0	1	0	0	0	0	1	0	1	0	0
+GSM1047030	h1n1 influenza a tx91 (10^6pfu)	case	24.0	4	1	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0	0	0
+GSM1047032	sham	control	72.0	1	0	0	0	1	0	1	0	1	0	0	0	0	0	0	1	0	1	0	0	0
+GSM1047036	h1n1 influenza a tx91 (10^6pfu)	case	72.0	1	0	1	0	0	1	0	0	1	1	1	0	1	0	0	1	0	1	0	0	1
+GSM1047037	sham	control	240.0	1	1	1	0	0	0	1	0	0	1	1	0	0	1	0	0	0	1	1	0	1
+GSM1047041	h1n1 influenza a tx91 (10^6pfu)	case	240.0	1	0	0	1	1	0	1	1	1	1	1	1	0	1	0	0	0	0	1	1	0
+GSM1047042	sham	control	240.0	2	1	0	1	0	1	1	0	0	0	0	1	1	0	1	0	1	0	0	1	0
+GSM1047045	h1n1 influenza a tx91 (10^6pfu)	case	240.0	2	1	0	0	1	1	0	0	1	0	0	0	1	0	1	1	0	1	0	1	0
+GSM1047046	sham	control	72.0	2	0	1	1	0	0	1	0	0	1	0	0	1	0	1	0	0	0	0	0	0
+GSM1047050	h1n1 influenza a tx91 (10^6pfu)	case	72.0	2	0	1	0	0	0	0	1	0	0	0	0	0	1	0	1	1	0	1	1	0
+GSM1047051	sham	control	24.0	5	1	0	1	1	1	0	1	0	1	0	0	0	1	1	1	0	0	1	0	1
+GSM1047055	h1n1 influenza a tx91 (10^6pfu)	case	24.0	5	1	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	1	0	1
+GSM1047056	sham	control	24.0	6	1	0	0	0	0	0	1	0	1	0	1	0	0	0	0	1	1	0	1	1
+GSM1047060	h1n1 influenza a tx91 (10^6pfu)	case	24.0	6	0	1	1	1	0	0	0	1	0	1	0	0	1	0	0	0	1	0	1	0
+GSM1047061	sham	control	72.0	3	1	1	0	1	1	1	0	0	1	1	1	0	1	0	0	1	0	1	0	1
+GSM1047065	h1n1 influenza a tx91 (10^6pfu)	case	72.0	3	1	1	1	1	1	0	1	1	0	1	0	0	0	0	1	0	1	1	0	0
+GSM1047066	sham	control	240.0	3	0	0	1	1	1	0	0	1	0	0	0	0	1	0	1	1	0	1	0	1
+GSM1047070	h1n1 influenza a tx91 (10^6pfu)	case	240.0	3	0	1	0	0	0	1	0	1	0	1	0	1	1	0	1	0	0	1	0	0
+GSM1047071	sham	control	72.0	4	1	1	1	0	1	0	0	0	0	0	1	0	1	1	1	0	1	0	0	0
+GSM1047075	h1n1 influenza a tx91 (10^6pfu)	case	72.0	4	1	0	1	1	0	1	1	0	0	1	0	0	1	0	0	1	0	1	1	1
+GSM1047076	sham	control	24.0	7	0	1	0	1	0	0	0	1	0	1	0	1	1	0	1	0	0	1	1	0
+GSM1047080	h1n1 influenza a tx91 (10^6pfu)	case	24.0	7	0	0	1	1	0	0	0	1	1	1	0	0	0	0	1	0	0	0	0	0
+GSM1047081	sham	control	240.0	4	0	1	1	0	0	1	0	1	1	1	0	0	0	0	1	0	1	0	1	0
+GSM1047085	h1n1 influenza a tx91 (10^6pfu)	case	240.0	4	0	1	0	0	1	0	1	0	0	0	0	0	1	1	0	1	1	0	0	0
+GSM1047086	sham	control	240.0	5	1	0	0	1	0	0	1	0	1	1	1	1	1	1	1	0	1	0	1	0
+GSM1047090	h1n1 influenza a tx91 (10^6pfu)	case	240.0	5	1	0	1	1	0	0	1	0	1	0	1	1	0	1	0	0	0	0	0	1
+GSM1047091	sham	control	240.0	6	0	0	0	0	0	0	1	0	0	0	1	0	0	1	0	0	0	0	0	0
+GSM1047095	h1n1 influenza a tx91 (10^6pfu)	case	240.0	6	0	0	1	0	1	1	0	0	0	1	0	0	0	0	0	1	0	0	1	1
+GSM1047096	sham	control	72.0	5	1	0	1	1	0	0	1	1	0	1	1	1	0	1	1	1	0	1	1	1
+GSM1047100	h1n1 influenza a tx91 (10^6pfu)	case	72.0	5	1	0	1	0	0	1	0	1	1	0	1	1	0	1	0	1	0	0	0	0
+GSM1047101	sham	control	240.0	7	0	1	0	1	1	0	1	1	0	0	0	1	0	0	0	1	0	1	0	1
+GSM1047105	h1n1 influenza a tx91 (10^6pfu)	case	240.0	7	1	1	0	0	0	0	0	0	1	0	1	0	0	0	1	1	1	1	0	1
+GSM1047106	sham	control	72.0	6	0	0	0	0	0	0	1	1	1	1	0	1	0	0	0	1	0	0	1	0
+GSM1047110	h1n1 influenza a tx91 (10^6pfu)	case	72.0	6	0	0	0	1	0	1	0	0	1	0	1	1	1	1	0	0	0	0	0	0
+GSM1047111	sham	control	48.0	1	1	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0
+GSM1047114	h1n1 influenza a tx91 (10^6pfu)	case	48.0	1	0	1	0	0	0	0	0	1	0	0	1	0	1	0	1	1	0	0	1	0
+GSM1047115	sham	control	48.0	2	0	1	0	0	0	1	0	1	0	1	0	0	1	0	0	0	0	0	0	1
+GSM1047118	h1n1 influenza a tx91 (10^6pfu)	case	48.0	2	1	1	1	0	0	0	0	0	0	1	1	0	0	1	1	1	0	0	1	0
+GSM1047119	sham	control	48.0	3	0	0	0	0	1	1	1	0	1	0	0	1	0	1	1	1	0	0	0	0
+GSM1047122	h1n1 influenza a tx91 (10^6pfu)	case	48.0	3	1	0	0	1	1	1	1	1	0	0	0	1	0	1	0	0	1	0	0	0
+GSM1047123	sham	control	48.0	4	0	1	1	1	0	0	1	0	0	0	1	0	1	1	0	0	1	1	0	0
+GSM1047126	h1n1 influenza a tx91 (10^6pfu)	case	48.0	4	1	1	0	0	1	1	1	0	1	1	0	1	0	0	0	0	1	1	1	1
+GSM1047127	sham	control	72.0	7	0	0	0	0	1	0	1	0	0	0	0	0	1	0	0	0	1	1	1	1
+GSM1047131	h1n1 influenza a tx91 (10^6pfu)	case	72.0	7	0	0	0	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	1	1
+GSM1047132	sham	control	48.0	5	1	0	1	0	0	1	0	1	1	1	1	1	1	1	1	1	0	0	1	1
+GSM1047135	h1n1 influenza a tx91 (10^6pfu)	case	48.0	5	0	0	1	1	0	0	1	1	0	0	0	0	1	0	1	0	1	1	0	1
+GSM1047141	sham	control	48.0	6	0	0	0	1	0	0	1	0	1	1	1	0	0	0	1	0	0	0	0	0
+GSM1047144	h1n1 influenza a tx91 (10^6pfu)	case	48.0	6	0	0	0	1	1	0	0	0	1	1	1	1	0	0	0	0	0	1	0	1
+GSM1047145	sham	control	48.0	7	1	1	0	1	1	0	0	1	0	0	0	1	0	0	0	1	1	1	1	1
+GSM1047148	h1n1 influenza a tx91 (10^6pfu)	case	48.0	7	0	0	1	0	0	1	0	0	1	0	0	0	1	1	0	1	0	0	0	0

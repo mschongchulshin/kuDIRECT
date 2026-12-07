@@ -1,0 +1,33 @@
+# Pinned Python environment of the analyses of the paper: the drivers under analysis/ and the tests. These are the
+# versions with which the tables and figures of the paper were produced
+# (Python 3.12.10). The package itself accepts the wider ranges of pyproject.toml.
+#
+#   python -m venv .venv
+#   .venv/bin/python -m pip install -r requirements-analysis.txt     (Windows: .venv\Scripts\python)
+#   .venv/bin/python -m pip install --no-deps -e .
+#
+# The R version and the R packages of the comparison methods are given in analysis/benchmark/README.md and in
+# analysis/heldout/inputs/R_sessionInfo.txt.
+numpy==2.5.3
+pandas==2.3.3
+scipy==1.18.1
+openpyxl==3.1.5
+matplotlib==3.11.2
+pillow==12.3.0
+pytest==9.1.1
+# dependencies of the packages above, at the versions of the same environment
+contourpy==1.4.0
+colorama==0.4.6; sys_platform == "win32"
+cycler==0.12.1
+et_xmlfile==2.0.0
+fonttools==4.65.0
+iniconfig==2.3.1
+kiwisolver==1.5.1
+packaging==26.3
+pluggy==1.7.0
+pygments==2.21.0
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+pytz==2026.3.post1
+six==1.17.0
+tzdata==2026.4

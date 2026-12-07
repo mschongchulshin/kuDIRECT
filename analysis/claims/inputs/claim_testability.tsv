@@ -1,0 +1,78 @@
+row	paper	dataset	judgement	testable	genes	claim_type	claimed_time	reason_or_note
+2	PMC3022823	GSE21059	B	no			1 h vs 4 h	protein (Western) precedence, not transcript
+3	PMC3629368	GSE39304	A	no			peak times	BALF protein and NK cell counts
+5	PMC3541408	GSE52428	B	no			~53 h	global blood signature, no named genes
+6	PMC3689799	GSE21659	B	no				cluster-level
+7	PMC3689799	GSE21659	A	no				cluster-level
+8	PMC3689799	GSE21659	B	yes	Pa_1_18880; Pa_3_1720	onset+transient	early (30 min), transient	locus IDs; check probe mapping
+9	PMC4030454	GSE45042	A	yes	IFNB1; IFNA5; IFNL1	onset	MERS-CoV no IFN induction before 12 h	compare onset interval with the claimed time
+10	PMC4030454	GSE45042	A	no			ISG delay	ISG set and viral titre; pathway-level
+11	PMC4030454	GSE45042	A	partly	MX1; OAS2; IFIT1; IFIT2; IFIT3	onset	ISGs delayed 24 to 48 h (SARS-CoV)	named ISGs from the neighbouring sentence
+12	PMC4030454	GSE45042	A	no				consequence for infection, not testable
+13	PMC4575446	GSE58593	B	no				photosystem gene sets
+15	PMC4575446	GSE58593	B	no				photosystem gene sets
+17	PMC3229612	GSE33263	B	no				causal claim on cell type, evidence in row 18
+18	PMC3229612	GSE33263	A	yes	CXCL10; IL29; IL6; CCL4	onset+order	3 to 7 h in Calu-3; CXCL10 and IL29 earlier than IL6 and CCL4	order between named genes from the Fig. 5B legend
+20	PMC4447251	GSE33266	A	no	IFNB1		day 2 in TRIF-/- mice	TRIF-/- data (GSE68820) not in our 80
+21	PMC4447251	GSE33266	A	no	CXCL10		day 4 in TRIF-/- mice	TRIF-/- data not in our 80
+22	PMC3663187	GSE45042	A	no				global response dynamics
+23	PMC3663187	GSE45042	A	no				global response dynamics
+24	PMC4522970	GSE56677	B	no				strain against strain
+25	PMC5132176	GSE89483	B	yes	hsa-miR-574-5p	onset	24 h (early)	
+26	PMC4234419	GSE43274	A	no				global; platform has contig IDs only
+27	PMC4234419	GSE43274	B	no				platform has contig IDs only
+28	PMC4234419	GSE43274	B	no				normative statement
+30	PMC8952434	GSE185149	B	no				pathway-level
+31	PMC9406351	GSE185149	B	no				pathway-level
+33	PMC3342169	GSE34716	B	no				cluster against serum antibody (protein)
+34	PMC2099445	GSE7018	A	yes	tgfb1	onset	late up-regulation	trout gene symbol; check probe mapping
+35	PMC2099445	GSE7018	A	no				cluster-level
+36	PMC4701666	GSE72514	A	yes	Myoz1	onset	significant only at 72 h and 7 d	
+39	Stemmer 2007	GSE5923	B	no				p53 pathway, genes not named in the sentence
+41	David 2009	GSE17431	B	no				MMP and TIMP families, not named
+42	Christiansen 2011	GSE26679	B	no				GO categories; mutant against wild type
+43	Christiansen 2011	GSE26679	B	no				mutant against wild type
+44	Brandes 2013	GSE42641	A	no				module-level
+48	Sims 2013	GSE33267	B	no				mutant virus against wild-type virus
+47	Sims 2013	GSE33267	A	no				mutant virus against wild-type virus
+49	Li 2011 H5N1	GSE28166	A	no				module-level
+50	Li 2011 H5N1	GSE28166	A	no				module-level
+51	Li 2011 H5N1	GSE28166	A	no				keratin gene set, module-level
+52	Luisier 2014	GSE60684	B	yes	Hells; Mcm6; Esco2 (S phase); Ccnb2; Cdc20; Cdk1 (mitosis)	order+transient	S-phase genes from day 1 before mitotic genes near day 7	named genes from the neighbouring sentence
+55	Johnson 2018	GSE100374	B	yes	ISG15; CXCL10; ISG20; HES4; IRF7; APOBEC3A; IFNB1; IFNL1	onset	beginning at 8 to 16 h	
+56	Johnson 2018	GSE100374	A	no				IFN bioassay against IRF3 phosphorylation
+58	Wade 2008	GSE10032	A	no				histone acetylation (protein) against TUNEL
+59	Wade 2008	GSE10032	B	yes	H1f0	onset+transient	highest at 4 and 8 h	
+60	Hagan 2019	GSE120717	A	no				flow cytometry
+61	Baghdoyan 2005	GSE1370	A	check	Id2; MYC	order	Id2 follows c-myc	c-myc timing is qPCR; check that GSE1370 has a time course
+62	Baghdoyan 2005	GSE1370	B	check	Id2	onset	18 to 24 h	same check
+63	Caldo 2004	GSE14930	A	no				compatible against incompatible strain
+64	Xi 2009	GSE14930	B	no				no named genes
+65	Shapira 2009	GSE19392	A	partly	IFNB1 before IRG cluster	order	IRGs delayed behind IFNB induction	IRGs as a cluster; IFNB1 named
+66	Zambon 2005	GSE2413	A	check	genes with CRE sites	onset	within 2 h	gene set; control is the 0 h baseline
+67	Zambon 2005	GSE2413	A	check	Crem (Icer)	onset	within 2 h	check that our contrast has a treated and an untreated group
+68	Zambon 2005	GSE2413	A	check	Gadd45a	onset	2 h	same check
+69	Zambon 2005	GSE2413	A	no				gene set
+71	Zambon 2005	GSE2413	B	no				circadian network, gene set
+73	Munding 2010	GSE24686	A	no				deletion strains against wild type
+74	Munding 2010	GSE24686	A	no				deletion strains; RT-qPCR
+75	Munding 2010	GSE24686	B	no				general conclusion
+77	Gewurz 2011	GSE29297	A	no				cluster-level
+78	Hiolski 2014	GSE34716	B	no				pathway-level
+79	Hiolski 2014	GSE34716	A	yes	gria2a	onset+transient	down at 2 weeks, short-term	zebrafish symbol; check probe mapping
+80	Ditt 2006	GSE4116	B	no				absence of a pathway response
+81	Blanding 2007	GSE4509	A	no				functional categories
+83	Blanding 2007	GSE4509	B	no				time point as switch, global
+84	Blanding 2007	GSE4509	A	no				functional categories
+85	Brown 2016	GSE72076	A	yes	Lcn2	onset+transient	up >25-fold in the first 48 h then declining	
+86	Brown 2016	GSE72076	B	yes	RT1-Ba; RT1-Bb; RT1-Da; RT1-DMb	onset	peak at 3 h	
+88	Brown 2016	GSE72076	B	yes	Ddx60; Ns5atp9; Tmem173; Tlr2	onset+transient	first 3 to 24 h, then decline	
+89	Brown 2016	GSE72076	A	no				M1 then M2 programmes, gene sets
+90	Brown 2016	GSE72076	A	no				in situ staining against histology
+91	Brown 2016	GSE72076	B	partly	RT1 genes; Mrc1; Cd163	persistence	sustained MHC response	
+93	Lahousse 2006	GSE4514	A	yes	Map2k4; Sh3md2	onset	early (from 2 h)	
+94	Lahousse 2006	GSE4514	A	yes	Sdc4; Itga6; Cyr61	order	hours before germ-cell DNA fragmentation (12 h)	onset before 12 h
+95	Lahousse 2006	GSE4514	A	yes	Thbs1	onset	robust and early (from 2 h)	
+96	Lahousse 2006	GSE4514	A	yes	Tnf	onset	trend at 3 h	
+97	Lahousse 2006	GSE4514	B	no				immediate early gene family
+98	Lahousse 2006	GSE4514	A	yes	Nfkbia; Nfkbiz; Tnfaip3	onset	2 h	

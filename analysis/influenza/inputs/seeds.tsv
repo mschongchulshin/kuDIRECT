@@ -1,0 +1,19 @@
+script	what	draws	seed	text_in_script
+analysis/influenza/steps/fit_omics_layers.py	separate and joint analyses (test_intervention, INTERVENTION_KW): change point draws	200	0	n_boot=200, seed=0)
+analysis/influenza/steps/fit_omics_layers.py	lag behind lung RNA (test_lag_between_layers): resamples of the features	300	0	n_boot=300, seed=0, fdr=0.05
+analysis/influenza/steps/fit_omics_layers.py	first-significant-day rows of joint_lag_vs_lung_rna.tsv (hl_sample_ci): resamples of 50,000 feature pairs	300	0	def hl_sample_ci(a, b, seed=0, n_boot=300, n_pairs=50000):
+analysis/influenza/steps/summarize_cross_layer_agreement.py	joint_lag_vs_lung_rna.tsv rewritten: first-significant-day rows (hl_ci)	300	0	def hl_ci(a, b, seed=0, n_boot=300, n_pairs=50000):
+analysis/influenza/steps/summarize_cross_layer_agreement.py	joint_lag_vs_lung_rna.tsv rewritten: lag behind lung RNA (test_lag_between_layers)	300	0	n_boot=300, seed=0, fdr=0.05
+analysis/influenza/steps/joint_lag_difference.py	lag change between the genotypes (test_lag_change)	2000	20261012	n_boot=2000, seed=20261012
+analysis/influenza/steps/joint_genotype_shift.py	shift of the change points of one layer between the genotypes	2000	11	MARGIN, ALPHA, B, SEED = 1.0, 0.05, 2000, 11
+analysis/influenza/steps/joint_genotype_shift.py	lag change without the change points on day 1 (test_lag_change)	2000	20261012	n_boot=2000, seed=20261012
+analysis/influenza/steps/test_lung_layer_order.py	order of one feature between lung RNA and lung protein (test_order_between_layers)	2000	0	fdr=0.05, n_boot=2000, seed=0, min_reps=2
+analysis/influenza/steps/fit_atlas.py	layer order (test_order_between_layers), as test_lung_layer_order.py	2000	0	fdr=0.05, n_boot=2000, seed=0, min_reps=2
+analysis/influenza/steps/fit_atlas.py	lag behind lung RNA (test_lag_between_layers)	300	0	n_boot=300, seed=0, fdr=0.05
+analysis/influenza/steps/fit_atlas.py	lag change (test_lag_change)	2000	20261012	n_boot=2000, seed=20261012
+analysis/influenza/steps/lag_variants.py	lags of the day-1 and library-GC variants (test_lag_between_layers; also matched=False and matched=True)	300	0	def lag_table(r, genotype, source, n_boot=300, seed=0, days=DAYS, variants=VARIANTS):
+analysis/influenza/steps/lag_variants.py	lag changes of the day-1 and library-GC variants (test_lag_change)	2000	20261012	def lagchange_table(ra, rb, source, n_boot=2000, seed=20261012, days=DAYS, variants=VARIANTS):
+src/kudirect/api.py	effect modification test (test_second_intervention, package defaults): permutations and seed	0	0	n_perm=0, seed=0, pool_variance=None
+src/kudirect/api.py	effect modification test (test_second_intervention, package defaults): change point draws	200		"timing='change_point', n_boot=200, ci=0.9"
+analysis/influenza/steps/gc_adjusted.py	library-GC correction: reference GC 49.0% and reference spliced-read share 35.0%			"(""gc_adjusted"", ""GC"", 49.0), (""splice_adjusted"", ""splice_pct"", 35.0)"
+analysis/influenza/steps/gc_adjusted.py	library-GC correction: the 40 analysed IFNAR-KO lung RNA libraries			assert len(mk) == 40

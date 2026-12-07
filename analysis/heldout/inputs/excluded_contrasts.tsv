@@ -1,0 +1,4 @@
+cid	reason
+GSE5923_eker	genotype contrast pooling three treatments in each group
+GSE26400_vancomycin	technical replicates of two-colour log ratios with a partner strain that changes within a cell
+GSE120717_yes	repeated measures split within cell, subjects in both halves

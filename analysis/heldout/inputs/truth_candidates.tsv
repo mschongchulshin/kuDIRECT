@@ -1,0 +1,6 @@
+dataset	factor	control	treated	stratum	n_time_at_n8	n_min	axis	in_analysis
+GSE47963	infection code	mock	batsrbd		7	8	randomised	True
+GSE47963	infection code	mock	dorf6		7	8	randomised	True
+GSE47963	infection code	mock	h1n1		7	8	randomised	True
+GSE47963	infection code	mock	icsars		7	8	randomised	True
+GSE5923	genotype	wild type	eker		4	8	non-randomised	False
