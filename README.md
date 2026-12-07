@@ -114,7 +114,7 @@ and offers the call tables as one workbook.
 It runs in Google Colab and downloads the processed tables (`kudirect_influenza_data.zip`) from the folder data of this repository;
 run in a local copy of the repository, it reads the archive there.
 
-## Tutorials
+## Tutorial
 
 | Notebook | What it does | Open in Colab |
 |---|---|---|
