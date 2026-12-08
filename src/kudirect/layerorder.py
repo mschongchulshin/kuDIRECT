@@ -311,7 +311,7 @@ def _test_order_between_layers(matrix_a, matrix_b, meta, pairs, group_col, contr
     same_sampling_interval_p BH family and cannot receive same sampling interval. Order is unchanged.
     change_point_a and change_point_b are dated by the rule of the draws: with draw_rule="threshold" the first time
     point at which the fitted series of the difference exceeds the threshold (NaN if it never does), with
-    draw_rule="penalty" the change point at change_point_penalty. They are not the divergence_change_point of
+    draw_rule="penalty" the change point of the fitted series at change_point_penalty (NaN if it has none). They are not the divergence_change_point of
     test_intervention, and the change point that decides which pairs are tested and which are left-censored is the
     change point at the default penalty. These times, their nominal intervals and residual_correlation are
     descriptive estimates.
@@ -440,14 +440,14 @@ def _test_order_between_layers(matrix_a, matrix_b, meta, pairs, group_col, contr
         left_censored[row] = any(f["pre_q"][i] < fdr or f["change_point"][i] <= times[0]
                                  for f, i in ((fa, ia), (fb, ib)))
         for label, f, i in (("a", fa, ia), ("b", fb, ib)):
-            # the point estimate follows the rule that dates the draws: with "threshold" the first time point at which
-            # the fitted series exceeds the threshold, with "penalty" the change point at change_point_penalty;
-            # NaN when the series never reaches it
+            # the point estimate dates the fitted series by the rule that dates the draws: with "threshold" the first
+            # time point at which it exceeds the threshold, with "penalty" its change point at change_point_penalty;
+            # NaN when it has none
             if f["q"][i] < fdr:
                 if draw_rule == "threshold":
                     point = _draw_times(f["centre"][i][None], f["threshold"][i], times)[1][0]
                 else:
-                    point = _change_point(f["Z"][i][None], times, change_point_penalty)[0]
+                    point = _change_point(f["centre"][i][None], times, change_point_penalty)[0]
                 out.iloc[row, out.columns.get_loc("change_point_" + label)] = point if np.isfinite(point) else np.nan
         ra, rb = fa["residual"][ia], fb["residual"][ib]
         ok = np.isfinite(ra) & np.isfinite(rb)

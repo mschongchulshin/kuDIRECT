@@ -21,7 +21,7 @@ result reads as a table of statements. The criteria, the null and alternative hy
 every call are those of the specification in the paper (Methods; Supplementary Table 1 lists the 15 values with their calls,
 null hypotheses, statistics and error control).
 
-The analyses of the paper are at the tag `v0.9.8`.
+The analyses of the paper are at the tag `v0.9.9`.
 
 ## Install
 
@@ -330,7 +330,7 @@ columns and the other columns and attrs of a result.
 
 ## Cite
 
-Cite the repository and the version of the package used: kuDIRECT 0.9.8, https://github.com/mschongchulshin/kuDIRECT
+Cite the repository and the version of the package used: kuDIRECT 0.9.9, https://github.com/mschongchulshin/kuDIRECT
 
 ## License
 
