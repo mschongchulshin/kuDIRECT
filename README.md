@@ -21,7 +21,7 @@ result reads as a table of statements. The criteria, the null and alternative hy
 every call are those of the specification in the paper (Methods; Supplementary Table 1 lists the 15 values with their calls,
 null hypotheses, statistics and error control).
 
-The analyses of the paper are at the tag `v0.9.7`.
+The analyses of the paper are at the tag `v0.9.8`.
 
 ## Install
 
@@ -217,6 +217,12 @@ beyond the margin, with the guard of matched detectability, and its BH q `lag_ch
 `lag_changed_unguarded_p` is the one-sided P that the change of the lag lies beyond the margin, without the guard.
 `lag_difference_p` is the two-sided P of the change of the lag against zero, without a margin and without the guard.
 
+The three timing tests read three times of a feature. `test_intervention()` dates the divergence by the change point
+(`divergence_change_point`), the lag tests read the half-peak time (`half_peak_time`) by default, and
+`test_order_between_layers()` dates each feature, its interval and its draws by the first time point at which the
+difference exceeds the threshold of the draws (`change_point_a`, `change_point_b`, NaN if the fitted difference never
+exceeds it), so `b_minus_a` and its interval follow the same rule as the call.
+
 `size_changed_call` reads "not tested" for a feature without a size P (a missing value at a time point). Replicates needed hold the observed effects, the posterior residual variances, the prior degrees of
 freedom and the shapes of the draws fixed, shrink every standard error by sqrt(n_obs / n), n_obs the harmonic mean of the
 group sizes (the replicates needed equation of the Methods), and let the residual degrees of freedom grow as those of n replicates per cell (`docs/usage.md`, Replicates needed). Where a paired order test needs a P below the resolution of
@@ -324,7 +330,7 @@ columns and the other columns and attrs of a result.
 
 ## Cite
 
-Cite the repository and the version of the package used: kuDIRECT 0.9.7, https://github.com/mschongchulshin/kuDIRECT
+Cite the repository and the version of the package used: kuDIRECT 0.9.8, https://github.com/mschongchulshin/kuDIRECT
 
 ## License
 

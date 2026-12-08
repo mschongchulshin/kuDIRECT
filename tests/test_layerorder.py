@@ -138,6 +138,8 @@ def test_ambiguous_draws_count_against_both_orders(monkeypatch):
     ends = iter([(1., 4.), (2., 5.)])
 
     def ambiguous(Z, threshold, times):
+        if len(Z) == 1:                     # the point estimate of a feature, not a draw
+            return _draw_times(Z, threshold, times)
         lo, hi = next(ends)
         return np.full(len(Z), lo), np.full(len(Z), hi)
 
@@ -171,6 +173,49 @@ def test_penalty_draw_rule(monkeypatch):
     assert result.loc["null", "layer_order_call"] == "not tested"
     assert result.attrs["draw_rule"] == "penalty"
     assert result.attrs["change_point_penalty"] == 2.
+
+
+def _uneven_design():
+    # Unequal spacing as in a stress time course: A steps at 1 h, B rises slowly from 0.5 h. The change point of B at
+    # the fixed penalty falls at 1 h, before the time at which its difference exceeds the threshold of the draws.
+    rng = np.random.default_rng(3)
+    times = [0.5, 1, 3, 6, 12, 24]
+    meta = pd.DataFrame([(g, t, r) for g in ("ref", "alt") for t in times for r in range(3)],
+                        columns=["group", "day", "rep"])
+    meta.index = [f"s{i}" for i in range(len(meta))]
+    A = pd.DataFrame(rng.normal(0, .3, (40, len(meta))), index=[f"a{i}" for i in range(40)], columns=meta.index)
+    B = pd.DataFrame(rng.normal(0, .3, (40, len(meta))), index=[f"b{i}" for i in range(40)], columns=meta.index)
+    alt, t = (meta.group == "alt").to_numpy(), meta.day.to_numpy()
+    for k in range(6):
+        A.iloc[k] += 4 * alt * (t >= 1)
+        B.iloc[k] += alt * np.clip((t - .5) * .35, 0, 8)
+    pairs = pd.DataFrame({"a": [f"a{k}" for k in range(6)], "b": [f"b{k}" for k in range(6)]},
+                         index=[f"p{k}" for k in range(6)])
+    return A, B, meta, pairs
+
+
+def test_point_estimates_follow_the_rule_of_the_call_on_an_uneven_grid():
+    result = _run(*_uneven_design(), n_boot=500)
+    assert (result.layer_order_call == "B later").all()
+    np.testing.assert_equal(result.b_minus_a.to_numpy(), (result.change_point_b - result.change_point_a).to_numpy())
+    assert (result.b_minus_a > 0).all()
+
+
+def test_penalty_point_estimate_uses_the_given_penalty(monkeypatch):
+    points = []
+
+    def cp(Z, times, penalty):
+        found = _change_point(Z, times, penalty)
+        if Z.shape[0] == 1:
+            points.append((penalty, found[0]))
+        return found
+
+    monkeypatch.setattr("kudirect.layerorder._change_point", cp)
+    result = _run(*_design(), draw_rule="penalty", change_point_penalty=2.)
+    assert points and {penalty for penalty, _ in points} == {2.}
+    tested = result.change_point_a.notna() | result.change_point_b.notna()
+    found = [value for _, value in points]
+    np.testing.assert_equal(result.loc[tested, ["change_point_a", "change_point_b"]].to_numpy().ravel(), found)
 
 
 @pytest.mark.parametrize("penalty", [3.84, 2.])

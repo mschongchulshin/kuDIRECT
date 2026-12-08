@@ -63,7 +63,7 @@ from .api import (test_intervention, test_second_intervention, test_lag_between_
 from .callcols import calls, validate_calls, CALL_COLUMNS
 from . import extra
 
-__version__ = "0.9.7"
+__version__ = "0.9.8"
 __all__ = ["test_intervention", "test_second_intervention", "test_lag_between_layers", "test_lag_change",
            "test_order_between_layers", "join_layers", "calls", "validate_calls", "CALL_COLUMNS", "FDR",
            "FirstTimePointWarning", "SubjectWarning", "__version__"]

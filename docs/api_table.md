@@ -203,7 +203,7 @@ once per time point, with the time point in place of t.
 | | attrs `time_fallback` | True when the lag was read from `divergence_change_point` because a result had no half-peak time |
 | | attrs `pool_variance`, `resampling` | the variance model of the result (in `test_lag_change` of the two results); `"samples"` when samples were resampled (absent with `resampling="features"`) |
 | `test_order_between_layers` | `a`, `b` | the feature of layer A and the feature of layer B of the pair |
-| | `change_point_a`, `change_point_b` with `_lo`, `_hi` | the change point estimates of the two features with their intervals |
+| | `change_point_a`, `change_point_b` with `_lo`, `_hi` | the time at which the difference of each feature begins, dated by the rule of the draws (`draw_rule="threshold"`: the first time point at which the fitted difference exceeds the threshold, NaN if it never does), with their intervals; not the `divergence_change_point` of `test_intervention` |
 | | `residual_correlation` | residual correlation of the two features of the pair, used for the paired draws |
 | | attrs `fdr`, `n_boot`, `seed`, `second_col`, `second_control`, `second_intervention`, `draw_rule`, `draw_threshold`, `change_point_penalty`, `pool_variance` | the arguments of the analysis, `pool_variance` as used |
 | `join_layers` | attrs `layer` of the returned matrix | maps each row to its layer |

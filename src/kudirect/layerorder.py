@@ -309,8 +309,12 @@ def _test_order_between_layers(matrix_a, matrix_b, meta, pairs, group_col, contr
     Pairs in which a difference at the first time point has BH q < fdr or a fitted change point lies
     at or before the first time point are left-censored: they are excluded from the
     same_sampling_interval_p BH family and cannot receive same sampling interval. Order is unchanged.
-    The change points, their nominal intervals and residual_correlation are descriptive
-    estimates.
+    change_point_a and change_point_b are dated by the rule of the draws: with draw_rule="threshold" the first time
+    point at which the fitted series of the difference exceeds the threshold (NaN if it never does), with
+    draw_rule="penalty" the change point at change_point_penalty. They are not the divergence_change_point of
+    test_intervention, and the change point that decides which pairs are tested and which are left-censored is the
+    change point at the default penalty. These times, their nominal intervals and residual_correlation are
+    descriptive estimates.
     order_refine=True redraws candidate order and same-interval probabilities
     with at least 40,000 independent draws. False uses only n_boot draws.
     Descriptive timing intervals always use the first n_boot draws.
@@ -325,7 +329,7 @@ def _test_order_between_layers(matrix_a, matrix_b, meta, pairs, group_col, contr
     n_needed : False (default), True, "up" or "down". Appends layer_order_n_needed (with _normal and _reason)
     for pairs whose call is "not significant" or "not tested" (kudirect._replicates.add_layer_order). Also
     returned: `b_minus_a` (change_point_b - change_point_a) with `b_minus_a_lo`, `b_minus_a_hi`, the 5% and 95% points
-    of the difference of the two change points over the first-pass n_boot paired draws (the level of the change point
+    of the difference of the two times over the first-pass n_boot paired draws (the level of the change point
     intervals),
     `layer_a_screen_p`, `layer_b_screen_p` and `layer_a_screen_q`, `layer_b_screen_q` (the screen P and BH q of each layer that enter the call)
     and `layer_order_reason` for a "not tested" pair.
@@ -436,8 +440,15 @@ def _test_order_between_layers(matrix_a, matrix_b, meta, pairs, group_col, contr
         left_censored[row] = any(f["pre_q"][i] < fdr or f["change_point"][i] <= times[0]
                                  for f, i in ((fa, ia), (fb, ib)))
         for label, f, i in (("a", fa, ia), ("b", fb, ib)):
-            out.iloc[row, out.columns.get_loc("change_point_" + label)] = (f["change_point"][i] if f["q"][i] < fdr
-                                                                           else np.nan)
+            # the point estimate follows the rule that dates the draws: with "threshold" the first time point at which
+            # the fitted series exceeds the threshold, with "penalty" the change point at change_point_penalty;
+            # NaN when the series never reaches it
+            if f["q"][i] < fdr:
+                if draw_rule == "threshold":
+                    point = _draw_times(f["centre"][i][None], f["threshold"][i], times)[1][0]
+                else:
+                    point = _change_point(f["Z"][i][None], times, change_point_penalty)[0]
+                out.iloc[row, out.columns.get_loc("change_point_" + label)] = point if np.isfinite(point) else np.nan
         ra, rb = fa["residual"][ia], fb["residual"][ib]
         ok = np.isfinite(ra) & np.isfinite(rb)
         corr = (np.corrcoef(ra[ok], rb[ok])[0, 1]
@@ -512,7 +523,7 @@ def _test_order_between_layers(matrix_a, matrix_b, meta, pairs, group_col, contr
     remaining = tested & ~ordered & ~left_censored
     out.loc[remaining, "same_sampling_interval_q"] = bh(out.loc[remaining, "same_sampling_interval_p"].to_numpy())
     out.loc[remaining & (out.same_sampling_interval_q < fdr), "layer_order_call"] = "same sampling interval"
-    # the difference of the two change points with the interval of its paired draws, the screen P and q of
+    # the difference of the two times with the interval of its paired draws, the screen P and q of
     # each layer, and the reason of each "not tested" pair
     out["b_minus_a"] = out["change_point_b"] - out["change_point_a"]
     out["b_minus_a_lo"], out["b_minus_a_hi"] = diff_lo, diff_hi
