@@ -201,6 +201,22 @@ def test_point_estimates_follow_the_rule_of_the_call_on_an_uneven_grid():
     assert (result.b_minus_a > 0).all()
 
 
+def test_no_point_estimate_without_the_admitting_change_point(monkeypatch):
+    def cp(Z, times, penalty):
+        found = _change_point(Z, times, penalty)
+        if Z.shape[0] == 40:                # the fit of a layer: feature 0 of each layer has no change point
+            found = found.copy()
+            found[0] = np.nan
+        return found
+
+    monkeypatch.setattr("kudirect.layerorder._change_point", cp)
+    result = _run(*_design())
+    assert result.loc["p0", "layer_order_call"] == "not tested"
+    assert "no change point in layer A" in result.loc["p0", "layer_order_reason"]
+    assert np.isnan(result.loc["p0", ["change_point_a", "change_point_b", "b_minus_a"]].astype(float)).all()
+    assert result.loc["p1", ["change_point_a", "change_point_b"]].notna().all()
+
+
 def test_penalty_point_estimate_uses_the_given_penalty(monkeypatch):
     points = []
 

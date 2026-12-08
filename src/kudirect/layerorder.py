@@ -442,8 +442,8 @@ def _test_order_between_layers(matrix_a, matrix_b, meta, pairs, group_col, contr
         for label, f, i in (("a", fa, ia), ("b", fb, ib)):
             # the point estimate dates the fitted series by the rule that dates the draws: with "threshold" the first
             # time point at which it exceeds the threshold, with "penalty" its change point at change_point_penalty;
-            # NaN when it has none
-            if f["q"][i] < fdr:
+            # NaN when it has none, and NaN for a feature without the change point that admits it to the test
+            if f["q"][i] < fdr and np.isfinite(f["change_point"][i]):
                 if draw_rule == "threshold":
                     point = _draw_times(f["centre"][i][None], f["threshold"][i], times)[1][0]
                 else:
