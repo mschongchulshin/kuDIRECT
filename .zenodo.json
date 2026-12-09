@@ -1,0 +1,19 @@
+{
+  "title": "kuDIRECT: Kinetic Understanding of Designed-Intervention Responses with Error-Controlled Tests",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Shin, Hongchul", "affiliation": "Department of Biotechnology, College of Life Sciences and Biotechnology, Korea University, Seoul 02841, Republic of Korea; National Research Laboratory for Convergence Degradation Biology, Korea University, Seoul 02841, Republic of Korea"},
+    {"name": "Choi, Jayoung", "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, U.S.A."},
+    {"name": "Lee, Seungrae", "affiliation": "Department of Biotechnology, College of Life Sciences and Biotechnology, Korea University, Seoul 02841, Republic of Korea; National Research Laboratory for Convergence Degradation Biology, Korea University, Seoul 02841, Republic of Korea"},
+    {"name": "Okonkwo, Chukwudumebi", "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, U.S.A."},
+    {"name": "Yang, Alina Xiaoyu", "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, U.S.A."},
+    {"name": "Zhu, Zeyu", "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, U.S.A."},
+    {"name": "Ashenberg, Orr", "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, U.S.A."},
+    {"name": "Xavier, Ramnik", "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, U.S.A."},
+    {"name": "Hwang, Kwang Yeon", "affiliation": "Department of Biotechnology, College of Life Sciences and Biotechnology, Korea University, Seoul 02841, Republic of Korea; National Research Laboratory for Convergence Degradation Biology, Korea University, Seoul 02841, Republic of Korea"},
+    {"name": "Hung, Deborah T", "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, U.S.A."},
+    {"name": "Song, Moon Jung", "affiliation": "Department of Biotechnology, College of Life Sciences and Biotechnology, Korea University, Seoul 02841, Republic of Korea; National Research Laboratory for Convergence Degradation Biology, Korea University, Seoul 02841, Republic of Korea"},
+    {"name": "Hwang, Seungmin", "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, U.S.A."}
+  ]
+}
